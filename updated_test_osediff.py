@@ -2,10 +2,10 @@ import os
 import sys
 from pathlib import Path
 
-SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parents[1]
-sys.path.insert(0, str(REPO_ROOT))
-sys.path.insert(0, str(SCRIPT_DIR))
+PROJECT_DIR = Path(__file__).resolve().parent
+OSEDIFF_DIR = PROJECT_DIR / "notebooks" / "OSEDiff"
+sys.path.insert(0, str(PROJECT_DIR))
+sys.path.insert(0, str(OSEDIFF_DIR))
 import glob
 import argparse
 import torch
@@ -14,7 +14,7 @@ import torchvision.transforms.functional as F
 import numpy as np
 from PIL import Image
 
-from osediff import OSEDiff_test
+from updated_osediff import OSEDiff_test
 from my_utils.wavelet_color_fix import adain_color_fix, wavelet_color_fix
 
 from ram.models.ram_lora import ram
