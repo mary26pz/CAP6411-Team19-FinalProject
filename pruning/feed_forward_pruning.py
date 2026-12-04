@@ -1,3 +1,5 @@
+import math
+
 import torch
 import torch.nn as nn
 
@@ -12,14 +14,21 @@ def prune_geglu_ffn(ff, ratio=0.20, alignment=32):
     Input and output dimensions remain unchanged.
     """
 
-    if not 0 <= ratio < 1:
+    if not math.isfinite(ratio) or not 0 <= ratio < 1:
         raise ValueError("ratio must be in [0, 1)")
+
+    if not isinstance(alignment, int) or alignment < 1:
+        raise ValueError("alignment must be a positive integer")
 
     if ratio == 0:
         return 0
 
-    proj_in = ff.net[0].proj
-    proj_out = ff.net[2]
+    layers = getattr(ff, "net", None)
+    if layers is None or len(layers) < 3:
+        return 0
+
+    proj_in = getattr(layers[0], "proj", None)
+    proj_out = layers[2]
 
     if not isinstance(proj_in, nn.Linear):
         return 0
@@ -30,7 +39,7 @@ def prune_geglu_ffn(ff, ratio=0.20, alignment=32):
     hidden_dim = proj_out.in_features
 
     # GEGLU has separate value and gate projections.
-    if proj_in.out_features != 2 * hidden_dim:
+    if hidden_dim == 0 or proj_in.out_features != 2 * hidden_dim:
         return 0
 
     device = proj_in.weight.device
@@ -52,12 +61,13 @@ def prune_geglu_ffn(ff, ratio=0.20, alignment=32):
     ) * output_score
 
     # Retain hardware-friendly dimensions.
-    keep_count = int(hidden_dim * (1 - ratio))
-    keep_count = max(
-        alignment,
-        (keep_count // alignment) * alignment
-    )
+    keep_count = max(1, int(hidden_dim * (1 - ratio)))
+    if hidden_dim >= alignment:
+        keep_count = max(alignment, (keep_count // alignment) * alignment)
     keep_count = min(keep_count, hidden_dim)
+
+    if keep_count == hidden_dim:
+        return 0
 
     keep_indices = torch.topk(
         importance,
@@ -103,11 +113,18 @@ def prune_geglu_ffn(ff, ratio=0.20, alignment=32):
     if proj_out.bias is not None:
         new_proj_out.bias.copy_(proj_out.bias)
 
+    new_proj_in.weight.requires_grad_(proj_in.weight.requires_grad)
+    new_proj_out.weight.requires_grad_(proj_out.weight.requires_grad)
+    if proj_in.bias is not None:
+        new_proj_in.bias.requires_grad_(proj_in.bias.requires_grad)
+    if proj_out.bias is not None:
+        new_proj_out.bias.requires_grad_(proj_out.bias.requires_grad)
+
     new_proj_in.train(proj_in.training)
     new_proj_out.train(proj_out.training)
 
-    ff.net[0].proj = new_proj_in
-    ff.net[2] = new_proj_out
+    layers[0].proj = new_proj_in
+    layers[2] = new_proj_out
 
     return hidden_dim - keep_count
 
@@ -118,24 +135,24 @@ def count_parameters(model):
     return sum(p.numel() for p in model.parameters())
 
 
-def prune_unet_ffn(unet, ratio=0.20, region="all"):
+def prune_unet_ffn(unet, ratio=0.20, region="all", alignment=32):
 
     before = count_parameters(unet)
+    total_removed = 0
 
     for name, module in list(unet.named_modules()):
-
-        if module.__class__.__name__ != "FeedForward":
-            continue
 
         if region != "all" and not name.startswith(region):
             continue
 
         removed = prune_geglu_ffn(
             module,
-            ratio=ratio
+            ratio=ratio,
+            alignment=alignment,
         )
 
         if removed > 0:
+            total_removed += removed
             print(f"{name}: removed {removed} neurons")
 
     after = count_parameters(unet)
@@ -143,8 +160,9 @@ def prune_unet_ffn(unet, ratio=0.20, region="all"):
     print(f"Original parameters: {before:,}")
     print(f"Pruned parameters:   {after:,}")
 
-    reduction = 100 * (before - after) / before
+    reduction = 100 * (before - after) / before if before else 0.0
 
     print(f"Parameter reduction: {reduction:.2f}%")
+    print(f"Total FFN neurons removed: {total_removed}")
 
     return unet
