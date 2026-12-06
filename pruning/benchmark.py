@@ -115,7 +115,7 @@ def run_pruning_benchmarks(
         if not hr_dir.is_dir():
             raise NotADirectoryError(f"HR directory does not exist: {hr_dir}")
 
-    results_dir = output_root / "pruning_metrics"
+    results_dir = PROJECT_DIR / "results" / "pruning-metrics"
     results_dir.mkdir(parents=True, exist_ok=True)
     variant_metrics = []
     output_dirs = {}
@@ -188,12 +188,12 @@ def run_pruning_benchmarks(
             row = {
                 "pruning_percent": percent,
                 "image": input_file.name,
-                "psnr_vs_baseline_db": psnr,
+                "psnr_vs_baseline": psnr,
                 "ssim_vs_baseline": ssim,
             }
             if hr_image is not None:
                 hr_psnr, hr_ssim = _compare_images(hr_image, prediction)
-                row["psnr_vs_hr_db"] = hr_psnr
+                row["psnr_vs_hr"] = hr_psnr
                 row["ssim_vs_hr"] = hr_ssim
             quality_rows.append(row)
 
@@ -227,12 +227,67 @@ def run_pruning_benchmarks(
                 "Execution time (s)": data["process_wall_seconds"],
             }
         )
-    summary = pd.DataFrame(summary_rows).merge(
+    summary = pd.DataFrame(summary_rows)
+    baseline = summary.loc[summary["pruning_percent"] == 0].iloc[0]
+    reduction_columns = {
+        "Overall model size (MiB)": "Model reduction (%)",
+        "U-Net size (MiB)": "U-Net reduction (%)",
+        "Peak allocated GPU memory (MiB)": "Allocated reduction (%)",
+        "Peak reserved GPU memory (MiB)": "Reserved reduction (%)",
+        "Inference latency (ms)": "Latency reduction (%)",
+        "Execution time (s)": "Run time reduction (%)",
+    }
+    for metric, reduction in reduction_columns.items():
+        baseline_value = baseline[metric]
+        summary[reduction] = (
+            (baseline_value - summary[metric]) / baseline_value * 100
+        )
+    summary = summary.merge(
         quality_summary,
         on="pruning_percent",
         how="left",
     )
-    summary = summary.drop(columns=["pruning_percent"])
+    summary = summary.drop(columns=["pruning_percent"]).rename(
+        columns={
+            "Overall model size (MiB)": "Model MiB",
+            "Model reduction (%)": "Model reduction %",
+            "U-Net size (MiB)": "U-Net MiB",
+            "U-Net reduction (%)": "U-Net reduction %",
+            "Peak allocated GPU memory (MiB)": "Allocated MiB",
+            "Allocated reduction (%)": "Allocated reduction %",
+            "Peak reserved GPU memory (MiB)": "Reserved MiB",
+            "Reserved reduction (%)": "Reserved reduction %",
+            "Inference latency (ms)": "Latency ms",
+            "Latency reduction (%)": "Latency reduction %",
+            "Execution time (s)": "Run sec",
+            "Run time reduction (%)": "Run reduction %",
+            "psnr_vs_baseline": "PSNR vs baseline",
+            "ssim_vs_baseline": "SSIM vs baseline",
+            "psnr_vs_hr": "PSNR vs HR",
+            "ssim_vs_hr": "SSIM vs HR",
+        }
+    )
+    summary = summary.round(2)
+    columns = [
+        "Pruning",
+        "Model MiB",
+        "Model reduction %",
+        "U-Net MiB",
+        "U-Net reduction %",
+        "Allocated MiB",
+        "Allocated reduction %",
+        "Reserved MiB",
+        "Reserved reduction %",
+        "Latency ms",
+        "Latency reduction %",
+        "Run sec",
+        "Run reduction %",
+        "PSNR vs baseline",
+        "SSIM vs baseline",
+    ]
+    if "PSNR vs HR" in summary.columns:
+        columns.extend(["PSNR vs HR", "SSIM vs HR"])
+    summary = summary[columns]
     summary.to_csv(results_dir / "summary.csv", index=False)
     with (results_dir / "benchmark_metrics.json").open("w") as metrics_file:
         json.dump(variant_metrics, metrics_file, indent=2)

@@ -1,0 +1,138 @@
+[
+  {
+    "pruning_ratio": 0.0,
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "torch": "2.7.1+cu128",
+    "warmup": 2,
+    "repeats": 5,
+    "seed": 42,
+    "images": [
+      {
+        "input_shape": [
+          1,
+          3,
+          512,
+          512
+        ],
+        "prompt": "stone, stand, ,",
+        "latency_ms": [
+          270.41612600078224,
+          278.7811150010384,
+          276.66576900082873,
+          275.83638100077223,
+          273.32273600040935
+        ],
+        "median_latency_ms": 275.83638100077223,
+        "peak_allocated_bytes": 4281476608,
+        "peak_reserved_bytes": 5647630336
+      }
+    ],
+    "model_tensor_bytes": 2579905470,
+    "unet_tensor_bytes": 1731821448,
+    "pruning_percent": 0,
+    "process_wall_seconds": 30.539795418000722,
+    "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_0"
+  },
+  {
+    "pruning_ratio": 0.05,
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "torch": "2.7.1+cu128",
+    "warmup": 2,
+    "repeats": 5,
+    "seed": 42,
+    "images": [
+      {
+        "input_shape": [
+          1,
+          3,
+          512,
+          512
+        ],
+        "prompt": "stone, stand, ,",
+        "latency_ms": [
+          280.5426319991966,
+          264.76160299898766,
+          271.86217599955853,
+          265.90282100005425,
+          266.186144999665
+        ],
+        "median_latency_ms": 266.186144999665,
+        "peak_allocated_bytes": 4261822464,
+        "peak_reserved_bytes": 5620367360
+      }
+    ],
+    "model_tensor_bytes": 2565027006,
+    "unet_tensor_bytes": 1716942984,
+    "pruning_percent": 5,
+    "process_wall_seconds": 31.49374724699919,
+    "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_5"
+  },
+  {
+    "pruning_ratio": 0.1,
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "torch": "2.7.1+cu128",
+    "warmup": 2,
+    "repeats": 5,
+    "seed": 42,
+    "images": [
+      {
+        "input_shape": [
+          1,
+          3,
+          512,
+          512
+        ],
+        "prompt": "stone, stand, ,",
+        "latency_ms": [
+          261.07423600115,
+          256.74808000076155,
+          254.43262599947047,
+          254.88790400049766,
+          255.05270199937513
+        ],
+        "median_latency_ms": 255.05270199937513,
+        "peak_allocated_bytes": 4245339136,
+        "peak_reserved_bytes": 5601492992
+      }
+    ],
+    "model_tensor_bytes": 2550148542,
+    "unet_tensor_bytes": 1702064520,
+    "pruning_percent": 10,
+    "process_wall_seconds": 29.46300844899997,
+    "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_10"
+  },
+  {
+    "pruning_ratio": 0.2,
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "torch": "2.7.1+cu128",
+    "warmup": 2,
+    "repeats": 5,
+    "seed": 42,
+    "images": [
+      {
+        "input_shape": [
+          1,
+          3,
+          512,
+          512
+        ],
+        "prompt": "stone, stand, ,",
+        "latency_ms": [
+          253.00695999976597,
+          252.87845400089282,
+          253.59327799924358,
+          255.20911199964758,
+          253.5340599988558
+        ],
+        "median_latency_ms": 253.5340599988558,
+        "peak_allocated_bytes": 4215099904,
+        "peak_reserved_bytes": 5572132864
+      }
+    ],
+    "model_tensor_bytes": 2520391614,
+    "unet_tensor_bytes": 1672307592,
+    "pruning_percent": 20,
+    "process_wall_seconds": 31.3962293780005,
+    "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_20"
+  }
+]
