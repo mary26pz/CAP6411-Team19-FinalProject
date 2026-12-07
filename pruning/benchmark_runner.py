@@ -47,7 +47,6 @@ def main():
     parser.add_argument("--quality-input-dir", type=Path, required=True)
     parser.add_argument("--quality-output-dir", type=Path, required=True)
     parser.add_argument("--quality-baseline-dir", type=Path, required=True)
-    parser.add_argument("--hr-dir", type=Path)
     args, inference_args = parser.parse_known_args()
 
     if not torch.cuda.is_available():
@@ -141,9 +140,6 @@ def main():
                 "image": input_path.name,
                 "lpips_vs_baseline": float(lpips_metric(baseline, prediction).item()),
             }
-            if args.hr_dir is not None:
-                hr = load_image_tensor(args.hr_dir / input_path.name, torch.device("cuda"))
-                quality["lpips_vs_hr"] = float(lpips_metric(hr, prediction).item())
             metrics["quality"].append(quality)
     args.metrics.write_text(json.dumps(metrics, indent=2))
 

@@ -78,7 +78,6 @@ def _compare_images(reference, prediction):
 
 def run_pruning_benchmarks(
     osediff_dir,
-    hr_dir=None,
     warmup=2,
     repeats=5,
     seed=42,
@@ -110,10 +109,6 @@ def run_pruning_benchmarks(
     input_files = sorted(input_dir.glob("*.png"))
     if not input_files:
         raise FileNotFoundError(f"No PNG inputs found in {input_dir}")
-    if hr_dir is not None:
-        hr_dir = Path(hr_dir).resolve()
-        if not hr_dir.is_dir():
-            raise NotADirectoryError(f"HR directory does not exist: {hr_dir}")
 
     results_dir = PROJECT_DIR / "results" / "pruning-metrics"
     results_dir.mkdir(parents=True, exist_ok=True)
@@ -166,8 +161,6 @@ def run_pruning_benchmarks(
             "--prune_ffn_alignment",
             "32",
         ]
-        if hr_dir is not None:
-            command.extend(["--hr-dir", str(hr_dir)])
         start = time.perf_counter()
         subprocess.run(command, cwd=osediff_dir, check=True)
         elapsed_seconds = time.perf_counter() - start
@@ -196,7 +189,6 @@ def run_pruning_benchmarks(
 
     for input_file in input_files:
         baseline_image = _load_rgb(baseline_dir / input_file.name)
-        hr_image = _load_rgb(hr_dir / input_file.name) if hr_dir else None
         for percent, output_dir in output_dirs.items():
             prediction = _load_rgb(output_dir / input_file.name)
             psnr, ssim = _compare_images(baseline_image, prediction)
@@ -208,11 +200,6 @@ def run_pruning_benchmarks(
             }
             lpips_metrics = lpips_by_key[(percent, input_file.name)]
             row["lpips_vs_baseline"] = lpips_metrics["lpips_vs_baseline"]
-            if hr_image is not None:
-                hr_psnr, hr_ssim = _compare_images(hr_image, prediction)
-                row["psnr_vs_hr"] = hr_psnr
-                row["ssim_vs_hr"] = hr_ssim
-                row["lpips_vs_hr"] = lpips_metrics["lpips_vs_hr"]
             quality_rows.append(row)
 
     quality = pd.DataFrame(quality_rows)
@@ -282,9 +269,6 @@ def run_pruning_benchmarks(
             "psnr_vs_baseline": "PSNR vs baseline",
             "ssim_vs_baseline": "SSIM vs baseline",
             "lpips_vs_baseline": "LPIPS vs baseline",
-            "psnr_vs_hr": "PSNR vs HR",
-            "ssim_vs_hr": "SSIM vs HR",
-            "lpips_vs_hr": "LPIPS vs HR",
         }
     )
     summary = summary.round(2)
@@ -306,8 +290,6 @@ def run_pruning_benchmarks(
         "SSIM vs baseline",
         "LPIPS vs baseline",
     ]
-    if "PSNR vs HR" in summary.columns:
-        columns.extend(["PSNR vs HR", "SSIM vs HR", "LPIPS vs HR"])
     summary = summary[columns]
     summary.to_csv(results_dir / "summary.csv", index=False)
     with (results_dir / "benchmark_metrics.json").open("w") as metrics_file:
