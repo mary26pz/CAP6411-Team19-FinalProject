@@ -11,6 +11,8 @@ Team 19 | Topic 28
 - Farhan Mahbub
 - Aisha Fathalla
 
+**Project Repository:** [GitHub – CAP6411 Team 19](https://github.com/mary26pz/CAP6411-Team19-FinalProject)
+
 ## 1. Project Overview
 
 This project investigates the quality-efficiency trade-offs
@@ -355,10 +357,10 @@ deployment is claimed. PSNR improves on 95/100 and SSIM on 98/100 scenes, not un
 - **Final100 OSEDiff and combined results are pending**; pilot values and
   preparation checks are not substitutes.
 
-## 8. Final Report
+## 8. Final Report and Source Code
 
-The final CVPR-formatted project report will be uploaded
-to this repository upon completion.
+- [Download Final Project Report (PDF)](Final_Report.pdf)
+- [Download Source Code (ZIP)](https://github.com/mary26pz/CAP6411-Team19-FinalProject/archive/refs/heads/main.zip)
 
 ## 9. References and Acknowledgments
 
