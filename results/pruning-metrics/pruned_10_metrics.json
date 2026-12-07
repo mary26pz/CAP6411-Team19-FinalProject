@@ -1,0 +1,40 @@
+{
+  "pruning_ratio": 0.1,
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "torch": "2.7.1+cu128",
+  "warmup": 2,
+  "repeats": 5,
+  "seed": 42,
+  "images": [
+    {
+      "input_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "stone, stand, ,",
+      "latency_ms": [
+        249.9749159997009,
+        258.99335099984455,
+        252.2391720003725,
+        253.47151599999052,
+        253.04426200000307
+      ],
+      "median_latency_ms": 253.04426200000307,
+      "peak_allocated_bytes": 4245339136,
+      "peak_reserved_bytes": 5601492992
+    }
+  ],
+  "model_tensor_bytes": 2550148542,
+  "unet_tensor_bytes": 1702064520,
+  "quality": [
+    {
+      "image": "0801_pch_00001.png",
+      "lpips_vs_baseline": 0.1567768156528473
+    }
+  ],
+  "pruning_percent": 10,
+  "process_wall_seconds": 35.215508201000375,
+  "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_10"
+}
