@@ -495,14 +495,8 @@ deployment is claimed. PSNR improves on 95/100 and SSIM on 98/100 scenes, not un
 
 ## 8. Final Report and Source Code
 
-The approved report is included below. LaTeX and private report drafts are kept
-outside this repository. The source ZIP link tracks **published main**, not
-uncommitted local changes. To build a ZIP of the reviewed local publication set,
-see [reproduction and source packaging](docs/reproduction.md).
-
 - [Download Final Project Report (PDF)](Final_Report.pdf)
 - [Download Source Code (ZIP)](https://github.com/mary26pz/CAP6411-Team19-FinalProject/archive/refs/heads/main.zip)
-- [Evaluation branch source ZIP](https://github.com/mary26pz/CAP6411-Team19-FinalProject/archive/refs/heads/aisha/evaluation.zip) — includes this checkpoint after publication; main remains separate.
 
 ## 9. References and Acknowledgments
 
