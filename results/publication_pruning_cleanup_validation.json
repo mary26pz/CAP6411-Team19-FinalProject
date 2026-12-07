@@ -10,6 +10,7 @@
     "resume rejects failed partial stage",
     "resume rejects modified raw measurements",
     "semantic validation rejects negative timing independently of checksum",
+    "resume rejects partial scoring stage",
     "failure shows actual traceback tail; full log preserved and overwrite refused",
     "copied-evidence export records actual path, executed runner/sources and verified file checksums; no pycache",
     "all script/notebook syntax valid; imported original evidence byte-identical"

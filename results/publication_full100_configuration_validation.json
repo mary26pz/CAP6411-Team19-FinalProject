@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "pair_identities_and_dimensions": 100,
+  "bundle_checksums_validated": true,
+  "syntax_validated": true,
+  "method_config_probes": [
+    {
+      "method": "pruning",
+      "ratio": 0.0,
+      "label": "pruned_0",
+      "establishes_prompts": true
+    },
+    {
+      "method": "packed_int8",
+      "ratio": 0.0,
+      "label": "packed_int8",
+      "establishes_prompts": false
+    },
+    {
+      "method": "pruning",
+      "ratio": 0.05,
+      "label": "pruned_5",
+      "establishes_prompts": false
+    },
+    {
+      "method": "pruning",
+      "ratio": 0.1,
+      "label": "pruned_10",
+      "establishes_prompts": false
+    },
+    {
+      "method": "pruning",
+      "ratio": 0.2,
+      "label": "pruned_20",
+      "establishes_prompts": false
+    }
+  ],
+  "mary_packed_function_bodies_match_archive_and_module_branch": true,
+  "small_cpu_packed_linear_check_passed": true,
+  "partial_resume_rejected": true,
+  "colab_or_model_execution_validated": false,
+  "note": "Configuration probes stop before subprocess. CPU linear check is not full-model validation."
+}

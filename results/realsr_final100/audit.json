@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "pairs": 100,
+  "predictions": 200,
+  "raw_timings": 3000,
+  "saved_metrics_recomputed": true,
+  "bicubic_exact": true,
+  "span_quality_wins": {
+    "psnr_y_db": 95,
+    "ssim_y": 98
+  },
+  "manifest_sha256": "2d7c6c42f1b6094910efc48a2354fdbd5a1bad00e24e98584e28e48d444447e9",
+  "pilot_evidence_preserved": true,
+  "gpu_inference_rerun": false
+}

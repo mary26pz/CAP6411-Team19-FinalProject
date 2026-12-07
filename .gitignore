@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local superseded evaluation backups; original evidence remains on disk.
+docs/pruning_cleanup_previous/
+
+# Superseded cleanup test reports; final validated reports are versioned.
+/results/pruning_cleanup_validation.json
+/results/pruning_cleanup_variant_return_validation.json
+
+# Report drafts are local-only outside TEAM; guard against accidental copies.
+/report/
+/report_drafts/

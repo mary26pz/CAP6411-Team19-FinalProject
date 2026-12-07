@@ -1,0 +1,1902 @@
+[
+  {
+    "filename": "Canon_001_LR4.png",
+    "hr_sha256": "93aa7efa55fa00d2162900c9c4609313558aec44a61901e90e3fe3b2b12180a4",
+    "span_median_ms": 10.152187503990717,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.03380584716797,
+        "ssim_y": 0.853291716039762,
+        "lpips": 0.38564032316207886,
+        "prediction_sha256": "ab960dc46aec9da4200fd7315a621dc4301bf3df5b00bb45b218646c8daa1a4a"
+      },
+      "span": {
+        "psnr_y_db": 28.54947280883789,
+        "ssim_y": 0.8659640120257371,
+        "lpips": 0.35577231645584106,
+        "prediction_sha256": "d39fc8a4f22d0010e8158faf405a714e96cdea149cd76dbefd93e401d3b7d394"
+      }
+    }
+  },
+  {
+    "filename": "Canon_002_LR4.png",
+    "hr_sha256": "d20b3f5daad3a02b8e20e50cb3d57d3a05427e213f5ad774855a35756500f59b",
+    "span_median_ms": 10.147271001187619,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.231731414794922,
+        "ssim_y": 0.6749632626881044,
+        "lpips": 0.456643670797348,
+        "prediction_sha256": "7d72e4a202f222a2567b22d719fddce876e453497657a62eba921ff2469452e8"
+      },
+      "span": {
+        "psnr_y_db": 24.69230842590332,
+        "ssim_y": 0.7018592478163796,
+        "lpips": 0.40427476167678833,
+        "prediction_sha256": "ee9af832046da4135a8b2b0282c7570a6c9c9c86fc7327133c1a91246a64c81a"
+      }
+    }
+  },
+  {
+    "filename": "Canon_003_LR4.png",
+    "hr_sha256": "24b1a44234536a42f34f8bb5de2ce063bbfca60d14bb0e49e3339a4d41533671",
+    "span_median_ms": 10.227124497760087,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.24830436706543,
+        "ssim_y": 0.7061878167837298,
+        "lpips": 0.4213780462741852,
+        "prediction_sha256": "5ac288f8086edf0c6c02206146e0c13659d6eef4d61dc7f55079b5574c9fc32d"
+      },
+      "span": {
+        "psnr_y_db": 22.473907470703125,
+        "ssim_y": 0.7234948963448611,
+        "lpips": 0.3571277856826782,
+        "prediction_sha256": "f7886a18b07945943436b363bacf21483ef41247e833eab9a9d41b7ddb9130f1"
+      }
+    }
+  },
+  {
+    "filename": "Canon_004_LR4.png",
+    "hr_sha256": "2d2a4ce8bf6e76dd1647deb5fa3c507601415a4ab28858ec5519600f521ae250",
+    "span_median_ms": 10.191146000579465,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.654163360595703,
+        "ssim_y": 0.795886451171894,
+        "lpips": 0.32164591550827026,
+        "prediction_sha256": "16c2f778e04562e77ae4afdb6eb677df27cd0071dffd16673204ab57d778c4ef"
+      },
+      "span": {
+        "psnr_y_db": 26.43014144897461,
+        "ssim_y": 0.8231589228609427,
+        "lpips": 0.2701052725315094,
+        "prediction_sha256": "7392f2dd9f8432d30313fcbde83f55feaf4b86d8947ca1991915b444c0b6c895"
+      }
+    }
+  },
+  {
+    "filename": "Canon_005_LR4.png",
+    "hr_sha256": "31b3811b5507e22a6a8507025afef1361fb32dd1edd834ed2374d35fbb4eceda",
+    "span_median_ms": 10.206437502347399,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.457828521728516,
+        "ssim_y": 0.8226346618047444,
+        "lpips": 0.4153808355331421,
+        "prediction_sha256": "be1db7a653feb3daf10b38ed9970703af99ac5dad0ed9706bcaadb45ac9494e0"
+      },
+      "span": {
+        "psnr_y_db": 28.66339111328125,
+        "ssim_y": 0.8297419661295731,
+        "lpips": 0.3799888789653778,
+        "prediction_sha256": "b5a50f264ae2f7d2e6b9cb76ed2ed2c7dac3dc0789345cf379ef2de58339a288"
+      }
+    }
+  },
+  {
+    "filename": "Canon_006_LR4.png",
+    "hr_sha256": "482b52996c7bc76b51267a9be30837bd8c043abc3635cad2cfbe0f331f8af5ab",
+    "span_median_ms": 10.125124994374346,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.366334915161133,
+        "ssim_y": 0.8481427977846936,
+        "lpips": 0.3910522758960724,
+        "prediction_sha256": "5f7d33f9d8fc65d4aae509ab67ea1a1449a945af2857db19226f4ff4a64ad613"
+      },
+      "span": {
+        "psnr_y_db": 30.7534236907959,
+        "ssim_y": 0.8570431591339374,
+        "lpips": 0.3511010706424713,
+        "prediction_sha256": "5cabd067a8a345258ba4c168677719fa9dde7166e4888f4f6131c99a7de983a7"
+      }
+    }
+  },
+  {
+    "filename": "Canon_007_LR4.png",
+    "hr_sha256": "8c7da21b83493728fc133ce9ed7728f32e21cecb980f7986fa6440f49ae55665",
+    "span_median_ms": 9.999145491747186,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.13086700439453,
+        "ssim_y": 0.8063738175360884,
+        "lpips": 0.4503524601459503,
+        "prediction_sha256": "a4c23f00e6d962f15ed14bbde0df3af654325a6108f16e743c7b13f195a005fe"
+      },
+      "span": {
+        "psnr_y_db": 27.526103973388672,
+        "ssim_y": 0.8164984066288076,
+        "lpips": 0.4067320227622986,
+        "prediction_sha256": "f756e4989a1deabbda840fdba59255616b2e982f8f844703f86b10904d90523a"
+      }
+    }
+  },
+  {
+    "filename": "Canon_008_LR4.png",
+    "hr_sha256": "c26b3365a876739f71485426e17f731b398f12935704a46bc59967064228e9b8",
+    "span_median_ms": 10.15152050240431,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.83091163635254,
+        "ssim_y": 0.7615906286106837,
+        "lpips": 0.47105786204338074,
+        "prediction_sha256": "1c33cec1636f44bdd77578fe04f8e6df8bee7f88595436ed61628a60accbb3d0"
+      },
+      "span": {
+        "psnr_y_db": 27.478153228759766,
+        "ssim_y": 0.7856582272737005,
+        "lpips": 0.39075136184692383,
+        "prediction_sha256": "8d18e29ac904314c7308f9b50d7f49006e465ff7b7d60d8ea32bdae08939769a"
+      }
+    }
+  },
+  {
+    "filename": "Canon_009_LR4.png",
+    "hr_sha256": "78595ae2fc955ad62e695d8305947e5aa113559712f575ed3ea7199c51be30e0",
+    "span_median_ms": 10.176833500736393,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.798568725585938,
+        "ssim_y": 0.790553252196436,
+        "lpips": 0.437954306602478,
+        "prediction_sha256": "5a9e793301cd9ddb57f410ae06feef7f2f78a48cb8c23badce86e795c8b9dff8"
+      },
+      "span": {
+        "psnr_y_db": 26.566665649414062,
+        "ssim_y": 0.8191792337041218,
+        "lpips": 0.3392370343208313,
+        "prediction_sha256": "265434f18706510a7503e54e9e4c206e4f74049355f85a291988927b8fde7087"
+      }
+    }
+  },
+  {
+    "filename": "Canon_010_LR4.png",
+    "hr_sha256": "29be52bac2fcb73bab0979d566e0245feeb70a5e9388ea10e8124cb104c3b1f0",
+    "span_median_ms": 10.26304200058803,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.713573455810547,
+        "ssim_y": 0.8630471648152214,
+        "lpips": 0.34727567434310913,
+        "prediction_sha256": "a9b6895c5e0c8c6ce576dc7b8e8e291defb391b0a3850d05464287c77cde43e3"
+      },
+      "span": {
+        "psnr_y_db": 29.49382781982422,
+        "ssim_y": 0.8751580790300446,
+        "lpips": 0.30047082901000977,
+        "prediction_sha256": "633e1ed4eb088f0c6c3506a83a61d9fe919e7cff26a1c1180e6d6c3fa610e09a"
+      }
+    }
+  },
+  {
+    "filename": "Canon_011_LR4.png",
+    "hr_sha256": "7cbf32627e2272c1dd32d58dfa001cac6a89100cbe735971d43fd893f78bb542",
+    "span_median_ms": 10.268729500239715,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.027048110961914,
+        "ssim_y": 0.8385380166248455,
+        "lpips": 0.3267741799354553,
+        "prediction_sha256": "f59788eb39de2d72103c0d79c0984b411311793e2cc261f5168040984d5503a4"
+      },
+      "span": {
+        "psnr_y_db": 30.45663833618164,
+        "ssim_y": 0.8473579480588168,
+        "lpips": 0.28949588537216187,
+        "prediction_sha256": "bbdd1df6395c28812f30f384c129a240a295032a4f297ee1726258194c5965b5"
+      }
+    }
+  },
+  {
+    "filename": "Canon_012_LR4.png",
+    "hr_sha256": "7f75e7ef9e36e77e1141e6c94e2aa29c87d02a0ada01a6fc4cdb5754e9a12f35",
+    "span_median_ms": 10.092354496009648,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 33.45393371582031,
+        "ssim_y": 0.9209721537721083,
+        "lpips": 0.291386216878891,
+        "prediction_sha256": "0c756e233fbbbfb7ee0b6b13a52c8ec0f079c11d8ba85a05dcd5f4c08dc078ea"
+      },
+      "span": {
+        "psnr_y_db": 33.960872650146484,
+        "ssim_y": 0.9249257969560479,
+        "lpips": 0.2622526288032532,
+        "prediction_sha256": "98ff4b86e22724fee36561ef22e78652a24859f74d90301280d91e22ece3b173"
+      }
+    }
+  },
+  {
+    "filename": "Canon_013_LR4.png",
+    "hr_sha256": "172ae05e6ee4248769df63023d0e1c8b595c2521939e7304e12c28da0000504c",
+    "span_median_ms": 10.10795850015711,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.184181213378906,
+        "ssim_y": 0.7745635895291142,
+        "lpips": 0.4690248966217041,
+        "prediction_sha256": "817a8e082607b23953419b1da4090d1bef4b0e9136c1b6131a2db9fe6e52ea13"
+      },
+      "span": {
+        "psnr_y_db": 27.6605224609375,
+        "ssim_y": 0.794594675199366,
+        "lpips": 0.3846389055252075,
+        "prediction_sha256": "e299d152c3ff5f0cfd4fa6d17b1a3654e71c4fecfa6cbe8ba973cda5ed8faf89"
+      }
+    }
+  },
+  {
+    "filename": "Canon_014_LR4.png",
+    "hr_sha256": "f06d67d1ae45acd970d3eb376e34bcc97b449fd7ffd378132a1998d938b5b049",
+    "span_median_ms": 10.307687502063345,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.225357055664062,
+        "ssim_y": 0.5298252856282719,
+        "lpips": 0.642618715763092,
+        "prediction_sha256": "5f516dc211dd2df83ad447e36c344021189bbd0df4c2b102603b701d97598e60"
+      },
+      "span": {
+        "psnr_y_db": 22.701873779296875,
+        "ssim_y": 0.5677944875326388,
+        "lpips": 0.5481337904930115,
+        "prediction_sha256": "38aca00a5b0b34c601c2e136b72355264e0b8de073c998e26b17a97906e1d19d"
+      }
+    }
+  },
+  {
+    "filename": "Canon_015_LR4.png",
+    "hr_sha256": "3d43479e90d080590f6e5ff4a1f8fb47cd881bc110fcd57243dd30eb6424536a",
+    "span_median_ms": 10.266063007293269,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 21.751144409179688,
+        "ssim_y": 0.38122180776993714,
+        "lpips": 0.7765792608261108,
+        "prediction_sha256": "f0a40c5fc930dc5627dd0b1dea0feb50cdfc5fd6c0c49aabe3c18bf20635d31d"
+      },
+      "span": {
+        "psnr_y_db": 21.986482620239258,
+        "ssim_y": 0.4069639304936488,
+        "lpips": 0.7025039196014404,
+        "prediction_sha256": "9d39b3cf0b98dc55625ad15dfb8b7fff8456705e48ba5cc15b56efe4f7c2ee40"
+      }
+    }
+  },
+  {
+    "filename": "Canon_016_LR4.png",
+    "hr_sha256": "4f348756f7cb688af5dabe5e47570137714b8d9faae0cc8fd1a192da551fc915",
+    "span_median_ms": 10.202208002738189,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 21.93292808532715,
+        "ssim_y": 0.487279189921576,
+        "lpips": 0.637515127658844,
+        "prediction_sha256": "55aa37cd1d3b35d9c80bd1bdf8dc1209b44bb852b130f937202532467e8631b7"
+      },
+      "span": {
+        "psnr_y_db": 22.28672218322754,
+        "ssim_y": 0.5226404726034647,
+        "lpips": 0.5545840263366699,
+        "prediction_sha256": "2db5d509d70226e00e86de7d320f0f87770b762ba2819a4071c7f5aa4f2cbdd6"
+      }
+    }
+  },
+  {
+    "filename": "Canon_017_LR4.png",
+    "hr_sha256": "84253699276a2797200a4ca5dfc4b698786e3b9dfa7a8350de448840530aa5cd",
+    "span_median_ms": 10.126395492989104,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.49082374572754,
+        "ssim_y": 0.6481239269380074,
+        "lpips": 0.47658398747444153,
+        "prediction_sha256": "e1f91a093728b8a1722ac9c1b4c51be68b1fc6e3a807539ffd94835d8bf3f83f"
+      },
+      "span": {
+        "psnr_y_db": 24.92160987854004,
+        "ssim_y": 0.6731046619364528,
+        "lpips": 0.41645556688308716,
+        "prediction_sha256": "a3bd57bdb2b7677936db22084b3af56b1be153b67794379e1943801a501ef420"
+      }
+    }
+  },
+  {
+    "filename": "Canon_018_LR4.png",
+    "hr_sha256": "cc477fe2b65693b4475409f4def0a89449e40e5e6b369c2dcceb1a3fd643df15",
+    "span_median_ms": 10.134895499504637,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.771881103515625,
+        "ssim_y": 0.8754760483264852,
+        "lpips": 0.3214459717273712,
+        "prediction_sha256": "754f1f59e2cafc795cfde6c1ada344158ef96a86115004883f2782d445c9268e"
+      },
+      "span": {
+        "psnr_y_db": 31.33741569519043,
+        "ssim_y": 0.8846468272846366,
+        "lpips": 0.2685466408729553,
+        "prediction_sha256": "db51133897bb437d71d6879ddd9490ca4b64e7c3c6102ebee4e74ab9b80f8204"
+      }
+    }
+  },
+  {
+    "filename": "Canon_019_LR4.png",
+    "hr_sha256": "3105a19eb69e125f1df3953848818ac9b4bfd7e427425223b4b9b325f294269f",
+    "span_median_ms": 10.075749996758532,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.48714828491211,
+        "ssim_y": 0.8454550088586753,
+        "lpips": 0.35536256432533264,
+        "prediction_sha256": "aeab331b5c2e5f64294c68ad85c3f505f88461281bd19306b4671e36d263e9cf"
+      },
+      "span": {
+        "psnr_y_db": 28.2503719329834,
+        "ssim_y": 0.8619891103867452,
+        "lpips": 0.2807384133338928,
+        "prediction_sha256": "0cc19e0696f05f3fb3039cb9c9f0ac46bde670d9900e4b9e29b7a7e0d989ee31"
+      }
+    }
+  },
+  {
+    "filename": "Canon_020_LR4.png",
+    "hr_sha256": "e59e6a80946ca0a0802dd4fbd5ff6e36707bfd9e1c0f50db18f7ec943c2bdc28",
+    "span_median_ms": 11.595687501539942,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.136215209960938,
+        "ssim_y": 0.7991965665320275,
+        "lpips": 0.4441083073616028,
+        "prediction_sha256": "ce7c0f65f37799c162be3337608757c147bc8c8b6cde63edcbdcee616bd8bf11"
+      },
+      "span": {
+        "psnr_y_db": 27.826496124267578,
+        "ssim_y": 0.8211099572195512,
+        "lpips": 0.3567297160625458,
+        "prediction_sha256": "e842707e6c0503da1bbef0138ecc0b51cd8a2d982edad2538312494a83538b4b"
+      }
+    }
+  },
+  {
+    "filename": "Canon_021_LR4.png",
+    "hr_sha256": "af712609baa14d9538e05d08f7ab8ebd43405fd141978842f8e7b25bdbc65ece",
+    "span_median_ms": 10.103000000526663,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.65616226196289,
+        "ssim_y": 0.7527863264998963,
+        "lpips": 0.4690271019935608,
+        "prediction_sha256": "4a155bcfce51908fa28edcc71b324efb834e88cbe6c90c8088c64e0fe15ceb2a"
+      },
+      "span": {
+        "psnr_y_db": 26.854488372802734,
+        "ssim_y": 0.7610888797622768,
+        "lpips": 0.43127360939979553,
+        "prediction_sha256": "22ad446572db24c8c00dc65a660ffb4ba9589d75f52d072160b2ecc847be4cf4"
+      }
+    }
+  },
+  {
+    "filename": "Canon_022_LR4.png",
+    "hr_sha256": "15b6ed1dff2896e75a1373f85c9506d658a0b8da09a336e1ae067a30345c68ce",
+    "span_median_ms": 10.241354495519772,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 33.46269226074219,
+        "ssim_y": 0.9056334493101578,
+        "lpips": 0.3690139055252075,
+        "prediction_sha256": "73ebd7805a34b6d4c1a842143440f7c60cc3665078ed0d4b8174664b9a384783"
+      },
+      "span": {
+        "psnr_y_db": 33.808021545410156,
+        "ssim_y": 0.9108333189761361,
+        "lpips": 0.3345370888710022,
+        "prediction_sha256": "72aafa281850b5732cd8a6fa49f5d11146446cf47accf5a770bb419f7ec84961"
+      }
+    }
+  },
+  {
+    "filename": "Canon_023_LR4.png",
+    "hr_sha256": "90dc65c93cb80e88c8d523c6202ab218ed01883b6a7e93323d79d0a07a3c95b5",
+    "span_median_ms": 10.137937002582476,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.097854614257812,
+        "ssim_y": 0.7284389815106362,
+        "lpips": 0.46946197748184204,
+        "prediction_sha256": "d269592c72de022a8b9165b61d683921ab7725c5671ab34c5a9a21176f9ccd6e"
+      },
+      "span": {
+        "psnr_y_db": 27.628671646118164,
+        "ssim_y": 0.7498664438339072,
+        "lpips": 0.3955592215061188,
+        "prediction_sha256": "82aa91a4b257216c9992841e97a7b87616c260c023fc5b65405a12f2866af16a"
+      }
+    }
+  },
+  {
+    "filename": "Canon_024_LR4.png",
+    "hr_sha256": "92bf1b1b82c484bd695dd024cdc360e0c458f786ec54e2b64e483e3848ed832e",
+    "span_median_ms": 10.158833501918707,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.347339630126953,
+        "ssim_y": 0.8761323615883081,
+        "lpips": 0.3646838366985321,
+        "prediction_sha256": "a36843b156cea7587a1f5532fe975d1d91ba8c96ce5a43c7903b82891d8587fc"
+      },
+      "span": {
+        "psnr_y_db": 30.021018981933594,
+        "ssim_y": 0.887521964509036,
+        "lpips": 0.29436296224594116,
+        "prediction_sha256": "51913a92f3565ee6c1972737fc81dd4e6596d50b6222f5694dd6d56ac866946d"
+      }
+    }
+  },
+  {
+    "filename": "Canon_025_LR4.png",
+    "hr_sha256": "73bf50744ac49505a4470414b0382c314da66e1d544c6c62104b2d62cde29924",
+    "span_median_ms": 10.233666507701855,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.831361770629883,
+        "ssim_y": 0.8907464657917418,
+        "lpips": 0.30443239212036133,
+        "prediction_sha256": "cbeb544b2297232925cea37ad9fe803a2aa51ed71efdeb0e1e5765247504a7ae"
+      },
+      "span": {
+        "psnr_y_db": 30.559234619140625,
+        "ssim_y": 0.9006043582798343,
+        "lpips": 0.24556274712085724,
+        "prediction_sha256": "c2f38b4ad77a35fe9a0aa7dce81a73425b9b08f3628afabf34869d0659b1cd08"
+      }
+    }
+  },
+  {
+    "filename": "Canon_026_LR4.png",
+    "hr_sha256": "c1ad078fb951a7a28b5e2fc3e2844afbe0bd635499f2313a6db77caea2791f08",
+    "span_median_ms": 10.133958501683082,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 23.685562133789062,
+        "ssim_y": 0.6044681184627161,
+        "lpips": 0.5378084778785706,
+        "prediction_sha256": "1ee475421584b9405dc44f3247deccaf59328db262c1015f4692a8844bac715a"
+      },
+      "span": {
+        "psnr_y_db": 23.96373748779297,
+        "ssim_y": 0.6219365709033765,
+        "lpips": 0.47852280735969543,
+        "prediction_sha256": "61bde1eac60c287d46f6e3f34dafa0bbc6a783b6f3117aa5580917efc839550e"
+      }
+    }
+  },
+  {
+    "filename": "Canon_027_LR4.png",
+    "hr_sha256": "de08852174da1b145203610b0bcc2b0f030ea202a6fe1418b0acfcb6a9cb8a8d",
+    "span_median_ms": 10.14272899919888,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.981502532958984,
+        "ssim_y": 0.6723140308344494,
+        "lpips": 0.5640658140182495,
+        "prediction_sha256": "87cd2476bc5dbcee8c549e410df28a9a99c217d20e9859776777886b150b08d6"
+      },
+      "span": {
+        "psnr_y_db": 23.24580955505371,
+        "ssim_y": 0.6894430010215319,
+        "lpips": 0.5083097815513611,
+        "prediction_sha256": "c2420ba11c57504dfcef18d82fa7b6c71f0479d752a53ae16c88b99c96296278"
+      }
+    }
+  },
+  {
+    "filename": "Canon_028_LR4.png",
+    "hr_sha256": "297139f382d4853f9a6642b2668c0eabfda2462e6f8692033e0c0fe68d9fc115",
+    "span_median_ms": 10.086500500619877,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.572391510009766,
+        "ssim_y": 0.7817324628602087,
+        "lpips": 0.43107759952545166,
+        "prediction_sha256": "bc3e832a273b5715c47b8d32347d48938a9d1a4c053f8b915c1c3144e7b41388"
+      },
+      "span": {
+        "psnr_y_db": 28.227548599243164,
+        "ssim_y": 0.7991892800136172,
+        "lpips": 0.3738529682159424,
+        "prediction_sha256": "595efb36258cf0b081935afcebeade2226e0d83495b0910e5da543a0c5d51ca7"
+      }
+    }
+  },
+  {
+    "filename": "Canon_029_LR4.png",
+    "hr_sha256": "f62d8eb1623a72d84b1f240e50576110d5f89e8660e88dc26e6041ac97d0d26c",
+    "span_median_ms": 10.134500502317678,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 31.815645217895508,
+        "ssim_y": 0.9158047971433694,
+        "lpips": 0.29322928190231323,
+        "prediction_sha256": "8183f2e169db4d770384af941c8fbe4716406422dc93dc5e4210273732c5c3db"
+      },
+      "span": {
+        "psnr_y_db": 32.236724853515625,
+        "ssim_y": 0.9195855257506232,
+        "lpips": 0.2675929665565491,
+        "prediction_sha256": "7ca58cccd1b4edc6e131baa39bd9439d713907c95ee60e1f51904829ebdf77f8"
+      }
+    }
+  },
+  {
+    "filename": "Canon_030_LR4.png",
+    "hr_sha256": "b03815bf2fbe2357df7127f2359e69a050acc50d2394115c1433d7a9e96cff37",
+    "span_median_ms": 10.910020500887185,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.924983978271484,
+        "ssim_y": 0.8394966063951271,
+        "lpips": 0.37906399369239807,
+        "prediction_sha256": "b854a45dc0705b7b01318a197f2bcaeab5a0a635c73d667c58ff7145c9b30e5a"
+      },
+      "span": {
+        "psnr_y_db": 31.36217498779297,
+        "ssim_y": 0.848294634114835,
+        "lpips": 0.3413598835468292,
+        "prediction_sha256": "45e81897b495a8d634ae8caba6a79f86d076df30099e6019b4cd3b1bb72ce762"
+      }
+    }
+  },
+  {
+    "filename": "Canon_031_LR4.png",
+    "hr_sha256": "cfbeab8bbea94cef6b55c424b88f7cd07f5a4b5e7fbb5cd8c522b92081ed489a",
+    "span_median_ms": 10.473624999576714,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.667327880859375,
+        "ssim_y": 0.7506505659907112,
+        "lpips": 0.4704786241054535,
+        "prediction_sha256": "be06288fcbda05d73bec79750009ca4ba0c2d6faedb84204c97f8efa5c7dfd1f"
+      },
+      "span": {
+        "psnr_y_db": 27.303970336914062,
+        "ssim_y": 0.7745124814046914,
+        "lpips": 0.38750046491622925,
+        "prediction_sha256": "b8a7d16ff1340dc1a8d8d3588ddd32e14ea8bd414a2e70689ca2bfbf2f2c34c8"
+      }
+    }
+  },
+  {
+    "filename": "Canon_032_LR4.png",
+    "hr_sha256": "7f79cce10e1a8ec761b81426536b194f69c8f6be54cda776b192a02a79f46ef4",
+    "span_median_ms": 10.185166509472765,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.10045051574707,
+        "ssim_y": 0.7514001945255293,
+        "lpips": 0.45151400566101074,
+        "prediction_sha256": "25d56454aa16054a34fcd8afa681d8130a0d8a0eac10aa58c393a059d013e27e"
+      },
+      "span": {
+        "psnr_y_db": 25.621755599975586,
+        "ssim_y": 0.7720969937268449,
+        "lpips": 0.3877143859863281,
+        "prediction_sha256": "09f26d65be8291224bd70dbcd2c73d662bcfc0fda7c8b601cd8df99cc05ed9bc"
+      }
+    }
+  },
+  {
+    "filename": "Canon_033_LR4.png",
+    "hr_sha256": "f2783f097af998f7aaa3012398d45ccbec720878bd240858530401091ee7a40d",
+    "span_median_ms": 10.135499993339181,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.97526741027832,
+        "ssim_y": 0.7093172163150168,
+        "lpips": 0.506598174571991,
+        "prediction_sha256": "d82c79ecf549b7a452c603c04806d75da58aa6157650678c1ab1ddaf43c89529"
+      },
+      "span": {
+        "psnr_y_db": 26.659547805786133,
+        "ssim_y": 0.7423532657808507,
+        "lpips": 0.42807841300964355,
+        "prediction_sha256": "3ba719e22c0c217d9453e718e6fc29067602df7df4df0ff5a042d156a507ae1f"
+      }
+    }
+  },
+  {
+    "filename": "Canon_034_LR4.png",
+    "hr_sha256": "9afd5f0b8dcfa9d317a243694418372d0357b1a268ecffe2fb986a28a9920612",
+    "span_median_ms": 10.133124989806674,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.553430557250977,
+        "ssim_y": 0.7971631086825656,
+        "lpips": 0.4786469042301178,
+        "prediction_sha256": "f8d3c6947ca2423715ac572781ae2129bc0b145c204823047fef2c9335063b48"
+      },
+      "span": {
+        "psnr_y_db": 29.781829833984375,
+        "ssim_y": 0.804186499020656,
+        "lpips": 0.4358857572078705,
+        "prediction_sha256": "9c863e353443099f37db68ed451f5b23687a6986c7272614775a6d74dba26f46"
+      }
+    }
+  },
+  {
+    "filename": "Canon_035_LR4.png",
+    "hr_sha256": "caa2ef397dc15851c38508f7af414fa79d3b8ad92390d50253f7f63659f6d816",
+    "span_median_ms": 10.115937504451722,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.125144958496094,
+        "ssim_y": 0.6192525880179688,
+        "lpips": 0.6403768062591553,
+        "prediction_sha256": "11e66d2548dbf2a4b439d2529783099c80addecf6732b1211e09a5c35b576657"
+      },
+      "span": {
+        "psnr_y_db": 25.435150146484375,
+        "ssim_y": 0.6427116297131888,
+        "lpips": 0.5621445775032043,
+        "prediction_sha256": "d8d5ea608560b4ae51c3ca4316c30c352cda03ab02f0919f132a5f653e07b38c"
+      }
+    }
+  },
+  {
+    "filename": "Canon_036_LR4.png",
+    "hr_sha256": "25ce7a60ebb956a3eda882a1b8ee41228184ef3cd9baf070d9267e7b35c66396",
+    "span_median_ms": 10.300583497155458,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.64131736755371,
+        "ssim_y": 0.8636167852209269,
+        "lpips": 0.49947625398635864,
+        "prediction_sha256": "c6942d92fcf035ea94645570b595eb9b530d5617a8d8f1b63c77914f0c3e7185"
+      },
+      "span": {
+        "psnr_y_db": 30.740833282470703,
+        "ssim_y": 0.8643800197816195,
+        "lpips": 0.4701366722583771,
+        "prediction_sha256": "cdef1a1dc26ceda92be792447303822c5725e2bd53f69e8776853338ebd9ce9c"
+      }
+    }
+  },
+  {
+    "filename": "Canon_037_LR4.png",
+    "hr_sha256": "60cb241ddeebcef2d9c67b2ef2ad42d63befc45fb6bbf1060b785eadc97c4480",
+    "span_median_ms": 11.397000496799592,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.80555534362793,
+        "ssim_y": 0.5593500738791248,
+        "lpips": 0.6680455207824707,
+        "prediction_sha256": "f910a976fc7ca047aa5d82d2435a247657077d8950adeda5c239c712c260d1e2"
+      },
+      "span": {
+        "psnr_y_db": 24.910152435302734,
+        "ssim_y": 0.56600614595858,
+        "lpips": 0.6151391267776489,
+        "prediction_sha256": "583c53348acb20b84098daf7524fde9761f0c3ee19baf0bdd5312f1952a98ca7"
+      }
+    }
+  },
+  {
+    "filename": "Canon_038_LR4.png",
+    "hr_sha256": "323847429b8b4eb13cf9d62a55782dfeffcc0bf66235ad477dff758e93bdd764",
+    "span_median_ms": 10.23645849636523,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.87472915649414,
+        "ssim_y": 0.8681517117357732,
+        "lpips": 0.36902183294296265,
+        "prediction_sha256": "893d28db9f050f6ecbf9af147466b80b6fef9de829635969f057900a6d702c71"
+      },
+      "span": {
+        "psnr_y_db": 30.10376739501953,
+        "ssim_y": 0.8722468404514006,
+        "lpips": 0.32605820894241333,
+        "prediction_sha256": "3e3cd4066fa47e40adbaea7d40ae594c49ed477932b656ede2bb7b74525dbc47"
+      }
+    }
+  },
+  {
+    "filename": "Canon_039_LR4.png",
+    "hr_sha256": "ece026cac37665924753b4aed1519a6a1e4ba12bacb6f639dddb863a96a41783",
+    "span_median_ms": 10.01627100049518,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.601131439208984,
+        "ssim_y": 0.819625018759248,
+        "lpips": 0.4911429286003113,
+        "prediction_sha256": "ef582e80705437998856850652300ca259bc0b4b4e0ed258d4c2ee5fc81d43f4"
+      },
+      "span": {
+        "psnr_y_db": 26.699478149414062,
+        "ssim_y": 0.8239227825365809,
+        "lpips": 0.44207310676574707,
+        "prediction_sha256": "af1e8fd1f722cfdb2d2f4d15d7f00caff0b505b0b07b1d8595f92dbcf8b5d9b9"
+      }
+    }
+  },
+  {
+    "filename": "Canon_040_LR4.png",
+    "hr_sha256": "3898f7575b5d4ad25ad1ab6ec11d71d9468376218cbe03471fde2945538d4252",
+    "span_median_ms": 10.169603992835619,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.49506378173828,
+        "ssim_y": 0.7544920024648831,
+        "lpips": 0.4778675138950348,
+        "prediction_sha256": "da675bdc0882b9f109fbf445d2c02bb0e4497b78800a4b4f91bd602ce1d0bb4e"
+      },
+      "span": {
+        "psnr_y_db": 26.648433685302734,
+        "ssim_y": 0.7577645960772518,
+        "lpips": 0.43164491653442383,
+        "prediction_sha256": "fc3ecbdc0d80369715538aee4c9c7e81d050a8e841d076930ef08542f08724ca"
+      }
+    }
+  },
+  {
+    "filename": "Canon_041_LR4.png",
+    "hr_sha256": "c20a7b466eda8eb46db70ca6a290f444093ed0a1d4a119fb99568ac84354f0c3",
+    "span_median_ms": 10.143207997316495,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 20.277263641357422,
+        "ssim_y": 0.44058834511198086,
+        "lpips": 0.6345768570899963,
+        "prediction_sha256": "8b70e9dd3fd044b7cdc19b6a1cfb197de74051ea7402466faf3a53341a0f50ac"
+      },
+      "span": {
+        "psnr_y_db": 20.382814407348633,
+        "ssim_y": 0.45690470786156695,
+        "lpips": 0.5834682583808899,
+        "prediction_sha256": "dc91c86f47aab92895040952c931bc29b5ff3686f51e2435b5d59afa7dd3cca2"
+      }
+    }
+  },
+  {
+    "filename": "Canon_042_LR4.png",
+    "hr_sha256": "0fc50a100784c54d4d1a028dd4cfe1f2f94928c975c43825777ff84e3de693db",
+    "span_median_ms": 10.21262549329549,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.666872024536133,
+        "ssim_y": 0.8522781509227555,
+        "lpips": 0.386380136013031,
+        "prediction_sha256": "0f61943286bf286f40be7ea2e76b92e5024a9c2482d526b37dab66edcb876885"
+      },
+      "span": {
+        "psnr_y_db": 27.83086395263672,
+        "ssim_y": 0.8559269233330529,
+        "lpips": 0.3478783369064331,
+        "prediction_sha256": "5e3f104bed7c09307b8c930f2730f8c1caf4f9a5a310951a2481e52fb5734243"
+      }
+    }
+  },
+  {
+    "filename": "Canon_043_LR4.png",
+    "hr_sha256": "7e588162b475bc259ab1d953e8df98a37bc35d139d20ec0747e7e501d7bf2772",
+    "span_median_ms": 10.47616599680623,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 31.13652801513672,
+        "ssim_y": 0.8630317602538982,
+        "lpips": 0.46851280331611633,
+        "prediction_sha256": "20947c71348fb1ed507506d26f0906334682477873148d9ff16bde248df29e9e"
+      },
+      "span": {
+        "psnr_y_db": 31.359102249145508,
+        "ssim_y": 0.866309391487478,
+        "lpips": 0.431429386138916,
+        "prediction_sha256": "3983504f4d3f2a45930b22c36a055c67411a2054cc980d7be8ef88ce87de49b7"
+      }
+    }
+  },
+  {
+    "filename": "Canon_044_LR4.png",
+    "hr_sha256": "1f4ca093c08de6223ce2513d7396db83463259457f825879aaf9a82dd1d40b3f",
+    "span_median_ms": 10.565895994659513,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.000322341918945,
+        "ssim_y": 0.8272872467845466,
+        "lpips": 0.5150618553161621,
+        "prediction_sha256": "a118d45300d8fe72df2497c5bf1bc774121cd37726f59dca59b05bcfd24b7c1e"
+      },
+      "span": {
+        "psnr_y_db": 30.13422203063965,
+        "ssim_y": 0.8279698449377235,
+        "lpips": 0.4727352559566498,
+        "prediction_sha256": "119e01eee077d61e9bec6b1c9bbd6bb3b483156ab8dec8b67d63b94e939e094c"
+      }
+    }
+  },
+  {
+    "filename": "Canon_045_LR4.png",
+    "hr_sha256": "8ad0b38ef5e509261522829cc3f29d141b3f26adaff044cf344435317c71fc4a",
+    "span_median_ms": 10.153604504012037,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.945919036865234,
+        "ssim_y": 0.8406981000281135,
+        "lpips": 0.2862628698348999,
+        "prediction_sha256": "6971fd950c9df8aa709022592cef43c0594e9e9c43192bdf81387e0ce2aac603"
+      },
+      "span": {
+        "psnr_y_db": 26.424091339111328,
+        "ssim_y": 0.8570587827062736,
+        "lpips": 0.2246565818786621,
+        "prediction_sha256": "835ba79533c700913fefa1fa1bc78a1e34a009f5a4fc8be43085ae0e530a95b8"
+      }
+    }
+  },
+  {
+    "filename": "Canon_046_LR4.png",
+    "hr_sha256": "da2bb7a0126785d78e98009c4b91b1164d22cd8459428ca423e99701a6d965a8",
+    "span_median_ms": 10.25729150569532,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.35129737854004,
+        "ssim_y": 0.8001724554323068,
+        "lpips": 0.5300977826118469,
+        "prediction_sha256": "afa9a4c159b39f4fd60899469d8fc6d84d50c5459b9bd11b8a8c6298ddfdf6b9"
+      },
+      "span": {
+        "psnr_y_db": 30.588109970092773,
+        "ssim_y": 0.8058049803123873,
+        "lpips": 0.5051786303520203,
+        "prediction_sha256": "4f76fde38e6151dd0f617ff05b574dfac86269b0e767e5a44b44fb95e711fa86"
+      }
+    }
+  },
+  {
+    "filename": "Canon_047_LR4.png",
+    "hr_sha256": "0a6213871bd3d562b80ec927f5744a37286a00c5eb1f67aca2dd400b65a4c757",
+    "span_median_ms": 10.190145498199854,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.728567123413086,
+        "ssim_y": 0.9421101880344835,
+        "lpips": 0.1657581925392151,
+        "prediction_sha256": "c3a1c5190d73c4c363a43365098071548291271aa12823e011c709091f3464ed"
+      },
+      "span": {
+        "psnr_y_db": 31.120330810546875,
+        "ssim_y": 0.947526478014014,
+        "lpips": 0.1408332884311676,
+        "prediction_sha256": "d93101451f7fb4cd47ba216442306db8cf0ca071d741112d383113a6fadc8cf9"
+      }
+    }
+  },
+  {
+    "filename": "Canon_048_LR4.png",
+    "hr_sha256": "b58b6a565909cd4088ae6807154116925e330ff82dda3138e211bcb68085b5b0",
+    "span_median_ms": 10.454354494868312,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.583023071289062,
+        "ssim_y": 0.8674176428407862,
+        "lpips": 0.40468671917915344,
+        "prediction_sha256": "150517abdbb2e80dccc4412e5e01a3c5db1dc22210ab71fcf989ba3c4789c957"
+      },
+      "span": {
+        "psnr_y_db": 28.991954803466797,
+        "ssim_y": 0.8737373746350721,
+        "lpips": 0.3694814443588257,
+        "prediction_sha256": "ad9aa55e24bdade06fc5f7b14829da587b8a8e30047da49911b8b9aab74901e9"
+      }
+    }
+  },
+  {
+    "filename": "Canon_049_LR4.png",
+    "hr_sha256": "4111080ebeeb6907915fc1450da3a735e3e65cf0c1f793b2076a66cf8b6bfa16",
+    "span_median_ms": 10.167646003537811,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 23.50935935974121,
+        "ssim_y": 0.7286599493966693,
+        "lpips": 0.4987305998802185,
+        "prediction_sha256": "2f67e249b6edccdeb02e90c4c11cf2ec1bb9d19f19a2da5cf57f062410e6cebf"
+      },
+      "span": {
+        "psnr_y_db": 23.570985794067383,
+        "ssim_y": 0.7395794807686715,
+        "lpips": 0.440196692943573,
+        "prediction_sha256": "1592342c2ba146684be6c4ef1b6f4a90bd49251729f374066f5a62e5109ee39f"
+      }
+    }
+  },
+  {
+    "filename": "Canon_050_LR4.png",
+    "hr_sha256": "a1c8604150de306550f65dff6ebba5a4fff6fb9975a67a121bdb0e4c4ae7d590",
+    "span_median_ms": 10.182478996284772,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.368112564086914,
+        "ssim_y": 0.7371829391174972,
+        "lpips": 0.4564474821090698,
+        "prediction_sha256": "832a60354b1955b2f6ab75139e3d6e8323dd2f297ae2445ff9cdbc67eff7706f"
+      },
+      "span": {
+        "psnr_y_db": 24.608705520629883,
+        "ssim_y": 0.7489507874506561,
+        "lpips": 0.40022337436676025,
+        "prediction_sha256": "f63a8203e2458ccbcd93eae19c126e53c370cc2e29f6d70ef97ced21ced0813f"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_001_LR4.png",
+    "hr_sha256": "79a5b0731f9bdbd5c3506a713e04896bd51cc40c617255cf73820bd207c99acb",
+    "span_median_ms": 10.121104496647604,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.530452728271484,
+        "ssim_y": 0.7739821627218559,
+        "lpips": 0.4224971532821655,
+        "prediction_sha256": "f2837d50104ccc9efa5a8c6635c073213ebb9c2b6ef365b1cf921c9f1821e10d"
+      },
+      "span": {
+        "psnr_y_db": 23.721538543701172,
+        "ssim_y": 0.8266567393250356,
+        "lpips": 0.24538354575634003,
+        "prediction_sha256": "a109c43b432486ab3cdf4f3fbbcb6901ec81b05fbc14e9c1994eb933526e0f15"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_002_LR4.png",
+    "hr_sha256": "313d4de595b939ca33790479b1c43e9ce5b70586f18db00b4e75bb22a3ffd9b2",
+    "span_median_ms": 10.178270495089237,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.207365036010742,
+        "ssim_y": 0.8915176483038484,
+        "lpips": 0.26397621631622314,
+        "prediction_sha256": "40e5f062277b43919e4bec89c9f9036fb51b79dcf5825c927f5435443d01894e"
+      },
+      "span": {
+        "psnr_y_db": 29.845497131347656,
+        "ssim_y": 0.900717955996294,
+        "lpips": 0.2166338562965393,
+        "prediction_sha256": "32b2bbf7672846d78ae1022ec0f691701b0fea66ec13a1788b143e19531da68c"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_003_LR4.png",
+    "hr_sha256": "41d9ec0f74885fcff58064d9851fd5ef5af758c2595ea9ef62aa81849b21c9a6",
+    "span_median_ms": 10.191187495365739,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.802051544189453,
+        "ssim_y": 0.8395491463296685,
+        "lpips": 0.26300379633903503,
+        "prediction_sha256": "473ff5cdda8a2f13a8ecb44b365427b491fcb09696c1e274d8ad627f06b9ea80"
+      },
+      "span": {
+        "psnr_y_db": 22.769981384277344,
+        "ssim_y": 0.8567142187482255,
+        "lpips": 0.20085130631923676,
+        "prediction_sha256": "0e41b6bc21fac907ea9c8982fb069b42a6cc868184134c201300b73ae5af835d"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_004_LR4.png",
+    "hr_sha256": "9d5a42c9e42e20462a72e27c377264bb22e6c49b0dca6c60efe48231491b5c3e",
+    "span_median_ms": 10.225583500869107,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.73615264892578,
+        "ssim_y": 0.8328210707309046,
+        "lpips": 0.40651383996009827,
+        "prediction_sha256": "42a12da0395cf54b5f2134593382a3f8c143f145ba05cea524b5baebfa28e365"
+      },
+      "span": {
+        "psnr_y_db": 28.624059677124023,
+        "ssim_y": 0.8572084986368764,
+        "lpips": 0.30018532276153564,
+        "prediction_sha256": "249a087d9c34f6c236ec0c5f48e0b3f7ace8aacd09eac02c5815f39f8e74d074"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_005_LR4.png",
+    "hr_sha256": "94fbd2bc78cab5eb8d8e370d70aa5d5e0da9e798f402c0befadabd7a463c7863",
+    "span_median_ms": 10.295208499883302,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.897850036621094,
+        "ssim_y": 0.6536146640842996,
+        "lpips": 0.5268633365631104,
+        "prediction_sha256": "1df3f7bb65c2fbdc676982f00f90d8dcb680592e9d743fbc453e4e2a8bc10255"
+      },
+      "span": {
+        "psnr_y_db": 25.366907119750977,
+        "ssim_y": 0.685697843233671,
+        "lpips": 0.46202021837234497,
+        "prediction_sha256": "a3c2e1618db7b54d82828731f743efedeb5cb45fda45753aacf8b6f3df0d1632"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_006_LR4.png",
+    "hr_sha256": "166dbd1cd6b93d1b311618ab3880d428b2bf597c01418b955f55caaf16004a21",
+    "span_median_ms": 10.272583502228372,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 20.609100341796875,
+        "ssim_y": 0.4709295143955443,
+        "lpips": 0.6252054572105408,
+        "prediction_sha256": "0ae264ebbd4aa0d2508fe4ebff2ea0e30289c030adf2699eec9abeb4b7d6ad2a"
+      },
+      "span": {
+        "psnr_y_db": 20.93440818786621,
+        "ssim_y": 0.5043654351958023,
+        "lpips": 0.5416803956031799,
+        "prediction_sha256": "44e832c42994fe6548ad3b330333a4145d65bfba7e935165c8cb602d6bddb9b0"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_007_LR4.png",
+    "hr_sha256": "0189c569949927174a62c7985d61d9809b8fc65dab757862258ee931c7155e2d",
+    "span_median_ms": 11.736125496099703,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.145288467407227,
+        "ssim_y": 0.7706640489621872,
+        "lpips": 0.4709835648536682,
+        "prediction_sha256": "d074d3ea8d11f0f039d0d478f1afb71f67a4fea33368ac0d9949674920c8b078"
+      },
+      "span": {
+        "psnr_y_db": 26.612167358398438,
+        "ssim_y": 0.7895380708928027,
+        "lpips": 0.3696872591972351,
+        "prediction_sha256": "81838b8a8e762ecb92a78b9de425b514830ede140c6e0ad44f172a3de6be12ed"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_008_LR4.png",
+    "hr_sha256": "6f6347c1b0db035083d42f8d968b30a18f50fec39267c5a5c581d858dce6d759",
+    "span_median_ms": 10.159604004002176,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.815479278564453,
+        "ssim_y": 0.8202147446094568,
+        "lpips": 0.42983752489089966,
+        "prediction_sha256": "34171503f5197c5e432c3449dedc017f957dd4342bf5fffafe9bda9dc6b8d159"
+      },
+      "span": {
+        "psnr_y_db": 31.303428649902344,
+        "ssim_y": 0.8343168396669964,
+        "lpips": 0.3733249306678772,
+        "prediction_sha256": "e9c95e1bda404239f2705e4a4234b000300db1e47a406a5a441b23dd62f3c2c0"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_009_LR4.png",
+    "hr_sha256": "8e02463de3e7ae400a182247ce7515907b7fe93a670ea1d02b4cd182c1fc1947",
+    "span_median_ms": 10.170707995712291,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.35907745361328,
+        "ssim_y": 0.7997564206527404,
+        "lpips": 0.43157845735549927,
+        "prediction_sha256": "33fd0f7e543b08b6dec62d629958819b91d412e328d0ad59f34c6f232d1e5761"
+      },
+      "span": {
+        "psnr_y_db": 26.100765228271484,
+        "ssim_y": 0.8220576361022649,
+        "lpips": 0.3052542209625244,
+        "prediction_sha256": "edd8a9c088b72b8c103b451f4e1e8a29bb4ef7410cdc74e9518a84959acceaad"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_010_LR4.png",
+    "hr_sha256": "c76b80d659516d8729cdac5b01c0de45915d11af4386cdaed2cb7dba29b2a797",
+    "span_median_ms": 10.19364549574675,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.73868751525879,
+        "ssim_y": 0.8280798541370576,
+        "lpips": 0.4263315796852112,
+        "prediction_sha256": "0a732ef2d05a223a4906d23ca8e9b0f2556a460bda97d76b59b0b94fac697248"
+      },
+      "span": {
+        "psnr_y_db": 29.142990112304688,
+        "ssim_y": 0.8395105898021331,
+        "lpips": 0.3764722943305969,
+        "prediction_sha256": "8a7d3e94401c1ad0639c70f80b77c44022560026b68ae1fe03f4e8b244766228"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_011_LR4.png",
+    "hr_sha256": "77f48bd2cb18114af353f001573d9d4cae0bc4f69130a4c386d49391dffdd950",
+    "span_median_ms": 11.295708500256296,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.183799743652344,
+        "ssim_y": 0.845908276006197,
+        "lpips": 0.35895976424217224,
+        "prediction_sha256": "0a51ba60cef94016218a731dcee1bbf19dd0d140571567fb0ef64ce49ae59007"
+      },
+      "span": {
+        "psnr_y_db": 27.819517135620117,
+        "ssim_y": 0.8681266551724606,
+        "lpips": 0.28579241037368774,
+        "prediction_sha256": "d5852ed8f2c2cdba334a34a238229817c8796af062985074479637a77bd2667c"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_012_LR4.png",
+    "hr_sha256": "405f2d8eb4500f4ae285f4f35707644fd42f49a7fe5c13540178d5da333a6de3",
+    "span_median_ms": 10.165604500798509,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 31.137723922729492,
+        "ssim_y": 0.8847471090625036,
+        "lpips": 0.3625553250312805,
+        "prediction_sha256": "df9975093d212bf19671f049378b249dfdaa6735eb41523850574ec2e9d7b67f"
+      },
+      "span": {
+        "psnr_y_db": 31.65667724609375,
+        "ssim_y": 0.8922852560340481,
+        "lpips": 0.3169853389263153,
+        "prediction_sha256": "be046b79529816ec325a04446f5e96303f1f0036118360dc918a2a30ffcbd3d8"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_013_LR4.png",
+    "hr_sha256": "bc4a2f20fc832f092872bfeaf00a11d19b267cf63a1c82f2ee55efc9880bf98b",
+    "span_median_ms": 10.182042002270464,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 21.42560577392578,
+        "ssim_y": 0.5529239933344352,
+        "lpips": 0.593549907207489,
+        "prediction_sha256": "b37141f04709f59013483c02d2c840c70d34b968ea11a36f3d2e1ec0195887ca"
+      },
+      "span": {
+        "psnr_y_db": 21.9594669342041,
+        "ssim_y": 0.5963251496465852,
+        "lpips": 0.44926348328590393,
+        "prediction_sha256": "b3c17415fe7423d2cca5bc2f26082668364dd0ae945c258927c8d1c418bb94e0"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_014_LR4.png",
+    "hr_sha256": "d41af860f0a08b66f326d8239ccf037af5871bfc5971f362ebce764d9daff1dd",
+    "span_median_ms": 10.125333501491696,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.30164337158203,
+        "ssim_y": 0.7487167745082074,
+        "lpips": 0.4344788193702698,
+        "prediction_sha256": "d0d98f07df5a44b578974869595edc584c5f6bfed346d70d0ceeb95abeae20e1"
+      },
+      "span": {
+        "psnr_y_db": 25.750368118286133,
+        "ssim_y": 0.7711339811205352,
+        "lpips": 0.32980483770370483,
+        "prediction_sha256": "17b3eab74a00946e595ea5e87b9ac5617117afa39aeff32fd302fc3e25f8ba3e"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_015_LR4.png",
+    "hr_sha256": "07aae08e9c60fe6a52753a85b78977dce353672336392428d3ba6a6382c2eb22",
+    "span_median_ms": 10.047333002148662,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 32.058197021484375,
+        "ssim_y": 0.8489538514351361,
+        "lpips": 0.46354565024375916,
+        "prediction_sha256": "dc99fc210a39d02808165d5207fde77ebe888cea425e5063727032dae17d3fb7"
+      },
+      "span": {
+        "psnr_y_db": 32.19194030761719,
+        "ssim_y": 0.851584752477367,
+        "lpips": 0.44226276874542236,
+        "prediction_sha256": "b445bc9b675e8a3a83861e2df02e1dfcfb482c2f25e7d55689c50039ab5d2465"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_016_LR4.png",
+    "hr_sha256": "b99a01e67f11471779dfb721f5a0f64277df936347d39a78d6a9d64174351001",
+    "span_median_ms": 10.263333504553884,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.73015022277832,
+        "ssim_y": 0.5737604743715836,
+        "lpips": 0.6288474202156067,
+        "prediction_sha256": "2492f1f4b335af1a6c1e51972c8c86727ceceb29d6bde6b88cf8af4d88d1acf0"
+      },
+      "span": {
+        "psnr_y_db": 24.697772979736328,
+        "ssim_y": 0.5821741785168466,
+        "lpips": 0.5718944668769836,
+        "prediction_sha256": "b9991c98021af414b8b297acce9a933f8dd5d777007091fd5f05d6021fc39019"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_017_LR4.png",
+    "hr_sha256": "64d48b20c930257c62e1db85d5cc0d71834fc5a188620d240287fd8a2f8ef206",
+    "span_median_ms": 10.255875000439119,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 35.00177001953125,
+        "ssim_y": 0.9485735301833781,
+        "lpips": 0.24408884346485138,
+        "prediction_sha256": "f9a7cef619cb860e35bc7557db013a809a77bd87bb7742bdaede8c58da5d5c87"
+      },
+      "span": {
+        "psnr_y_db": 35.17595291137695,
+        "ssim_y": 0.9494478453603598,
+        "lpips": 0.22630912065505981,
+        "prediction_sha256": "b00d419a8f4b34f5ffc3590d33a209cc7fbaf4b2cf3d889b05a4ed5756dd6d2f"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_018_LR4.png",
+    "hr_sha256": "9176a62df3815509733d4fa31e25892d0114c6e08424a4b87ef81145d68afccb",
+    "span_median_ms": 10.253749998810235,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.67638397216797,
+        "ssim_y": 0.7421176702094252,
+        "lpips": 0.39880457520484924,
+        "prediction_sha256": "3eb0baaf4f2370dadade8b91a31dbf2bb965d34f0daa7dd228a61bb73ece6fbe"
+      },
+      "span": {
+        "psnr_y_db": 30.372333526611328,
+        "ssim_y": 0.7793183439172198,
+        "lpips": 0.2960072457790375,
+        "prediction_sha256": "9fc8b99abda8a88db4198606c7e60da6e867e92ed36e5042fdda67e94c38e517"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_019_LR4.png",
+    "hr_sha256": "dd4f7273a6cf90e7685e02453fa81e4d3b7d19c26cf189bdc2f1ee162f823a3e",
+    "span_median_ms": 10.238937509711832,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.92329216003418,
+        "ssim_y": 0.574332753654418,
+        "lpips": 0.6100782752037048,
+        "prediction_sha256": "2862068bfaf66984ac99227871140288159ec273603ba977a5c1f5338a7eb950"
+      },
+      "span": {
+        "psnr_y_db": 26.259136199951172,
+        "ssim_y": 0.6011395221587132,
+        "lpips": 0.5332351922988892,
+        "prediction_sha256": "90cb1213062b030851fa3510cb101070da36d55e56906c6f676502424bbd4196"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_020_LR4.png",
+    "hr_sha256": "777dd2ee0aa6fa2f4ca96ca1ebef06c734cda978f71deb910ddbbd632d0bdd9b",
+    "span_median_ms": 10.184083497733809,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.0573787689209,
+        "ssim_y": 0.6514416265958834,
+        "lpips": 0.642547607421875,
+        "prediction_sha256": "0d1363595b4c6ba08019a232004ab6ac260a421de9b3c3c586446f4185fd6891"
+      },
+      "span": {
+        "psnr_y_db": 27.021215438842773,
+        "ssim_y": 0.6536128169223324,
+        "lpips": 0.5990643501281738,
+        "prediction_sha256": "a1d156bd595e9b98b974e298bc899c5b8c13bab3322a4cf61534a55623128711"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_021_LR4.png",
+    "hr_sha256": "b8d455e36258d5faac68374c8345bbc9d18044a4787180045bf4cdafa2ff0d49",
+    "span_median_ms": 10.059416505100671,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.979736328125,
+        "ssim_y": 0.6028868437814908,
+        "lpips": 0.387437105178833,
+        "prediction_sha256": "3f5d44614501220a20c0f4619036de7274804c6d57bb632d3392af0e691e8ed2"
+      },
+      "span": {
+        "psnr_y_db": 26.01179313659668,
+        "ssim_y": 0.688319624694223,
+        "lpips": 0.3293490409851074,
+        "prediction_sha256": "d30ce99062b3496ded9f664a987ed31287f1a6167c3700e6158b5a3e85a22a1d"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_022_LR4.png",
+    "hr_sha256": "d4ea9d83b8a39cbec885f3bbc1b8c67519a25914a5bbc1ea1c41324a0b1a0ec0",
+    "span_median_ms": 10.199937503784895,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.859149932861328,
+        "ssim_y": 0.2671754653755665,
+        "lpips": 0.603769838809967,
+        "prediction_sha256": "20ed246c8bd04057ffab55ab66addf0cfe63b1ee13e2d4b8253dfe0f8bc1a397"
+      },
+      "span": {
+        "psnr_y_db": 23.110666275024414,
+        "ssim_y": 0.31140413363950864,
+        "lpips": 0.4968079924583435,
+        "prediction_sha256": "d998e61217466b7f1adb220f9f20b232279a69c7de55f1b92f65c81199d855b6"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_023_LR4.png",
+    "hr_sha256": "ab12a3c2f2ed7ff0c14770e143f28fc8b23242f34708b85785af1113174a3218",
+    "span_median_ms": 10.194374495767988,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 30.094701766967773,
+        "ssim_y": 0.8165264494306274,
+        "lpips": 0.39216068387031555,
+        "prediction_sha256": "36993352e6902e29ccf735f655c7c18a9a7287dfbc0de8e1451ef5330e3e0f2e"
+      },
+      "span": {
+        "psnr_y_db": 30.543376922607422,
+        "ssim_y": 0.8202807082619202,
+        "lpips": 0.3490454852581024,
+        "prediction_sha256": "fb2fefb34af527e3976e6c2dd607d872074667cc9599b05eef8a2f2fd9322c5f"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_024_LR4.png",
+    "hr_sha256": "4912ce44cc83bacd2ef238cee0cb7f879d90416a62d03e57af3053b637568d8e",
+    "span_median_ms": 10.210812506556977,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.506694793701172,
+        "ssim_y": 0.7616543042846754,
+        "lpips": 0.45165953040122986,
+        "prediction_sha256": "efa66c3b4aa82a890b46938f0c24ae7bf6882cff1256924cf06af25a4b7454bf"
+      },
+      "span": {
+        "psnr_y_db": 27.30670928955078,
+        "ssim_y": 0.7980430491722529,
+        "lpips": 0.3756137788295746,
+        "prediction_sha256": "1a17b44f936de3c61303b9cc30b00fc2f134fc871b636f8612a3aab5b065faa3"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_025_LR4.png",
+    "hr_sha256": "0b873e7910c9ca9fc789bbcebf5e9944e5b483a83fd4f272a85a005bbdf19afe",
+    "span_median_ms": 10.117729005287401,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.529075622558594,
+        "ssim_y": 0.8556008003504781,
+        "lpips": 0.5297327041625977,
+        "prediction_sha256": "13df8f0a176466cb5d8fd24af42e7c08abd430c2da49470251a96cc8c82c7267"
+      },
+      "span": {
+        "psnr_y_db": 30.416580200195312,
+        "ssim_y": 0.8710454099009602,
+        "lpips": 0.4336983263492584,
+        "prediction_sha256": "d1b9a1c1cf6baf801bd773fbe0063efe1008da00b7b0e65c355ae2dc902f016e"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_026_LR4.png",
+    "hr_sha256": "5033db6955304a7507ce816011b632d9fd2a14e8aa27fc30f01dc98fd4e04f00",
+    "span_median_ms": 10.027229502156842,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.77904510498047,
+        "ssim_y": 0.5663616731583045,
+        "lpips": 0.7368612289428711,
+        "prediction_sha256": "b115f157b9ed8e1110966c35e4ceebe727792dc04b4785248e5145456f9568dc"
+      },
+      "span": {
+        "psnr_y_db": 28.053115844726562,
+        "ssim_y": 0.5900477297508603,
+        "lpips": 0.6695215106010437,
+        "prediction_sha256": "1459ea5d8a6c72aae1e314fd2f16059862855ef339c8099d73b27a5763c10cf0"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_027_LR4.png",
+    "hr_sha256": "e777ffb657ceb5b5283678a06b4105f280dd7f5e11172ba6af6fb3fbd8780bc7",
+    "span_median_ms": 10.148062494408805,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.705806732177734,
+        "ssim_y": 0.6582132998823861,
+        "lpips": 0.5118172764778137,
+        "prediction_sha256": "267ba3967af6629174d27bc66f2948dd2296d1bd337785cbb76dba3bb20d1aa3"
+      },
+      "span": {
+        "psnr_y_db": 26.533117294311523,
+        "ssim_y": 0.7199751154512782,
+        "lpips": 0.3847818970680237,
+        "prediction_sha256": "edf01409677551d564c546e79924c574f068c92523c204c536869faeb2f80a02"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_028_LR4.png",
+    "hr_sha256": "33a6fd5340b620a3d338a71027576e7b169680d4f9eb0b2e4c60c25c7c65825b",
+    "span_median_ms": 10.10060400585644,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.864900588989258,
+        "ssim_y": 0.4990627386146927,
+        "lpips": 0.6546984314918518,
+        "prediction_sha256": "2f3b407e4aca738d6ea033c1de726f977ff1fc05a5ee5dc43ef03a0e3e595e20"
+      },
+      "span": {
+        "psnr_y_db": 25.27715492248535,
+        "ssim_y": 0.5356723030083187,
+        "lpips": 0.5777283906936646,
+        "prediction_sha256": "9354680cd45de0dc276c95a8f7a8ff3b11ab89ba2aaca4d6af607907f87d875e"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_029_LR4.png",
+    "hr_sha256": "a1a2e0f5501cea0a6fe5f3daa4d41858c3e0eb524ca24cc9feff64f1722878f5",
+    "span_median_ms": 10.161312500713393,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.341533660888672,
+        "ssim_y": 0.7835179945027123,
+        "lpips": 0.5715076923370361,
+        "prediction_sha256": "c4f0894d05bd6158eb312077567767a7ccf35ea324d17780422dda4a3a00c5ee"
+      },
+      "span": {
+        "psnr_y_db": 27.939533233642578,
+        "ssim_y": 0.8059960480238209,
+        "lpips": 0.46057701110839844,
+        "prediction_sha256": "d5462c60287be67eca845120977324869040d9791158cce4a19ed4aab2d322b7"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_030_LR4.png",
+    "hr_sha256": "e53cfb712f28a595d47a6dbe2c0f0130c2ae9c9e70473c52568a67a0f5b3ad41",
+    "span_median_ms": 10.152499991818331,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.407670974731445,
+        "ssim_y": 0.8321571767735597,
+        "lpips": 0.4190187156200409,
+        "prediction_sha256": "da156401e5778472833b3a05b37037566628ab671753c052f4872977169bcb28"
+      },
+      "span": {
+        "psnr_y_db": 30.5711727142334,
+        "ssim_y": 0.8562851585293189,
+        "lpips": 0.3647521734237671,
+        "prediction_sha256": "407eb4dcc7b0134dd0186f5be1682627c15cc8c6add9bbd7c49f3a7d3002efce"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_031_LR4.png",
+    "hr_sha256": "e8cba2fdce230a86b4c99ef993b6afa651bfd2fbfa71980eafe8c4f2b85fe804",
+    "span_median_ms": 10.156083000765648,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.869369506835938,
+        "ssim_y": 0.8879457112541119,
+        "lpips": 0.33292755484580994,
+        "prediction_sha256": "e2d236da788c033f0350ed371c9ecd036725f7306b37b76d14d3abfe215f76e7"
+      },
+      "span": {
+        "psnr_y_db": 28.48754119873047,
+        "ssim_y": 0.8985756287521797,
+        "lpips": 0.28157371282577515,
+        "prediction_sha256": "acf39666ec95345906df989eac7b87977be97155a9964a0c8bca57e16e417bd0"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_032_LR4.png",
+    "hr_sha256": "502197501772a3e66707f19c9b0b42a6b4973eac85834e6e23adb3677a29e373",
+    "span_median_ms": 10.112478994415142,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.174789428710938,
+        "ssim_y": 0.8255632917964358,
+        "lpips": 0.41697752475738525,
+        "prediction_sha256": "2e73a6f70c6263cf21c9120d1056c99ce97ef3d3f4ebff4eedf9d665ee099973"
+      },
+      "span": {
+        "psnr_y_db": 27.119245529174805,
+        "ssim_y": 0.8324853595300943,
+        "lpips": 0.35321885347366333,
+        "prediction_sha256": "d889f8c5a92db2342c0f01652b43d161fb0c38b2784904e383686ccad802acc5"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_033_LR4.png",
+    "hr_sha256": "e5c584f1e1524aab34e733b8beea4c5cd9610b26a7d66ffcdf1ee78b422decf5",
+    "span_median_ms": 10.121833496668842,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.85565185546875,
+        "ssim_y": 0.8618643815491029,
+        "lpips": 0.2931310534477234,
+        "prediction_sha256": "60173c833636b294c8e5ad87eee55e92c27f4f65934f29f057c926d014e53219"
+      },
+      "span": {
+        "psnr_y_db": 27.74268913269043,
+        "ssim_y": 0.886199128764168,
+        "lpips": 0.23591086268424988,
+        "prediction_sha256": "26d2be4526062194ae141e0e92b229df368c37b91b2722e32e7eec6cfee345b2"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_034_LR4.png",
+    "hr_sha256": "da3ef46314f51b224db66766e8f718b9697a54be310f72e700ed0aec062c235d",
+    "span_median_ms": 10.175895993597806,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.817787170410156,
+        "ssim_y": 0.8896841536909255,
+        "lpips": 0.3020505905151367,
+        "prediction_sha256": "9f04305e93ab0eb94f20072f3f1c9efa9f11687bfc2a7ef0f95c9ddc3694f3fc"
+      },
+      "span": {
+        "psnr_y_db": 30.432374954223633,
+        "ssim_y": 0.90236088443442,
+        "lpips": 0.261425256729126,
+        "prediction_sha256": "1d66e985f109d48ed9f6e21931c5e90ffc14309dd922ec82014fc9ea3f4540d5"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_035_LR4.png",
+    "hr_sha256": "d24f8d376d712951497bb6cc4e50f8004a9e8a124b95972035e0ccf992a7a172",
+    "span_median_ms": 10.096791505930014,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 23.47791290283203,
+        "ssim_y": 0.805465532891254,
+        "lpips": 0.3069194555282593,
+        "prediction_sha256": "056490184e546cf15ef1bc9bd54d04c3e9d9273a813f0aa5d149cf6d8a42cb05"
+      },
+      "span": {
+        "psnr_y_db": 25.008962631225586,
+        "ssim_y": 0.8774290672987439,
+        "lpips": 0.07979036867618561,
+        "prediction_sha256": "9096a2be9bad9977f7ce007359a2d129b547e2b4d0f0b8805b265cc38b459154"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_036_LR4.png",
+    "hr_sha256": "aa6718a566b6a2502f8229fbba37984cf6a259b72258929ef2fdb02cb01a69cf",
+    "span_median_ms": 10.162999999010935,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.223167419433594,
+        "ssim_y": 0.8497137929966364,
+        "lpips": 0.39807820320129395,
+        "prediction_sha256": "9bc2a3a0b9b96cc1449a2f4b859e39ba4daeeddc42e833b1fc97f15f05648239"
+      },
+      "span": {
+        "psnr_y_db": 28.12566375732422,
+        "ssim_y": 0.848452125340003,
+        "lpips": 0.36529025435447693,
+        "prediction_sha256": "4bab31e58deaf85407c48056cc6a40dbb9f16b709826ae02330ec82aba85c6eb"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_037_LR4.png",
+    "hr_sha256": "25f376d1618365f6ab378bda8ee2c785db3d2f54b969b11af79e0b8aa99d9cd4",
+    "span_median_ms": 10.106187502969988,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 31.469501495361328,
+        "ssim_y": 0.8173931049766547,
+        "lpips": 0.4686223864555359,
+        "prediction_sha256": "3555c259c1004826cca9155707d9b447a2c8a58d5e65064b5a0e7005b2ee3649"
+      },
+      "span": {
+        "psnr_y_db": 31.647539138793945,
+        "ssim_y": 0.8212151244085689,
+        "lpips": 0.4276181757450104,
+        "prediction_sha256": "bbe5a477dee846d4b91e0d55bb2f8f0e41a5629083b7b6d14b92399ac84f96cb"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_038_LR4.png",
+    "hr_sha256": "d184b709db043d63f10240adca622137f3b95f7e56cbda443da6f75b397fd715",
+    "span_median_ms": 10.178083495702595,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.705894470214844,
+        "ssim_y": 0.669660694446217,
+        "lpips": 0.6276348829269409,
+        "prediction_sha256": "8d9e3d73dcda44240b9267555b0b45e8f9b8150a0edcaa65bd85773e2dfe3e1d"
+      },
+      "span": {
+        "psnr_y_db": 24.8518009185791,
+        "ssim_y": 0.6852954928000247,
+        "lpips": 0.5338903069496155,
+        "prediction_sha256": "6e12edc2a53857098fd6488a4b28c25f4735059ca8dcf4821f30ee87f377766a"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_039_LR4.png",
+    "hr_sha256": "58c36df6369bd0058b15daef6235b66a092df495b70b6b8b0aa392c8900c98cf",
+    "span_median_ms": 10.210541498963721,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.494338989257812,
+        "ssim_y": 0.8056305832908667,
+        "lpips": 0.37478190660476685,
+        "prediction_sha256": "e9ecb93fb95ada83496e6cdd70bcf68d13a2f4fd7e5c4753e1bcf3e860c9a087"
+      },
+      "span": {
+        "psnr_y_db": 26.77250862121582,
+        "ssim_y": 0.8207979147512572,
+        "lpips": 0.3192547559738159,
+        "prediction_sha256": "ae56257c5a3265a0b67e3c0ac7e0412f28f9a3e6c9bf263ab80388aec92d7ef0"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_040_LR4.png",
+    "hr_sha256": "1724bd37cf656ddbfd3bc797d6ceed5e1ca3c1051a2e550d690a81d763d77ca3",
+    "span_median_ms": 10.178771008213516,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 23.15904426574707,
+        "ssim_y": 0.6154994194389685,
+        "lpips": 0.5189477801322937,
+        "prediction_sha256": "9d50246130561712bcad43fe8bb69e5f14c8f14ee72cbb5ffdc4f3f8e9774e70"
+      },
+      "span": {
+        "psnr_y_db": 23.631134033203125,
+        "ssim_y": 0.6604439382012179,
+        "lpips": 0.42381787300109863,
+        "prediction_sha256": "32ef00d3214337f51cc53313e051b909ae762d3e246333f585d47d5a1443d939"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_041_LR4.png",
+    "hr_sha256": "31520e3cc9ef7130e1254852188c4ef489ce65559f58677a401b9bcb5cb30489",
+    "span_median_ms": 10.094104000017978,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 20.215675354003906,
+        "ssim_y": 0.667395526522446,
+        "lpips": 0.44550085067749023,
+        "prediction_sha256": "62728184686a9f8de57ae964a3f1dcb18ab59d8a1601bf3227863db66bc281f6"
+      },
+      "span": {
+        "psnr_y_db": 20.584470748901367,
+        "ssim_y": 0.7039947746678356,
+        "lpips": 0.3134067952632904,
+        "prediction_sha256": "f024cf4bd3a763fbfad2b75a2a2de97280c4e031d1370e9b4973de08cb84ee34"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_042_LR4.png",
+    "hr_sha256": "79a47fe3c5c4689be26ea78dec2c3593e976416a4ac150d27ca74fab8e731588",
+    "span_median_ms": 10.137042008864228,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 32.10194396972656,
+        "ssim_y": 0.8869686792702995,
+        "lpips": 0.432818204164505,
+        "prediction_sha256": "ec1350477878b5dd80be1c1fc2e638312f5bc872c1dd69e7b7b4a6d1b895f7e9"
+      },
+      "span": {
+        "psnr_y_db": 32.19486618041992,
+        "ssim_y": 0.8882466166378389,
+        "lpips": 0.406701922416687,
+        "prediction_sha256": "d3e7b70c5654e7233b89820e2e7181f7d080a586def8ae8c2bede4d473b1141b"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_043_LR4.png",
+    "hr_sha256": "f5318219adac374fe270e0501d9ccec19b556806670de11612b20a6d6800b37e",
+    "span_median_ms": 10.206209000898525,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.365510940551758,
+        "ssim_y": 0.8609779516457988,
+        "lpips": 0.4599860906600952,
+        "prediction_sha256": "1c4583538b59460d40e62dfa0962cf0264ad6b0e4bd9b50d570cd3340c63e04e"
+      },
+      "span": {
+        "psnr_y_db": 29.560453414916992,
+        "ssim_y": 0.862594313417157,
+        "lpips": 0.4034574329853058,
+        "prediction_sha256": "53194e3741b81429ade8f8e8ae3b68706ba3fb4ad4d5970ff7272d55e7e1f271"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_044_LR4.png",
+    "hr_sha256": "7bcd1afca3d4a2f53ce5ede6040c7abe4551323c549f056d6242bb043cc9d26a",
+    "span_median_ms": 10.107708505529445,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.800739288330078,
+        "ssim_y": 0.7810151984456808,
+        "lpips": 0.5549948215484619,
+        "prediction_sha256": "6b14d95da93a7e4b62d7c67808fb375394c5e926891d86f80a48a53fcffc6dd3"
+      },
+      "span": {
+        "psnr_y_db": 28.815296173095703,
+        "ssim_y": 0.7795293764598278,
+        "lpips": 0.5110700130462646,
+        "prediction_sha256": "1f9c034738e8d379374f859737358c5fe46cc3d9e4321916ca7d60eea9bb6458"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_045_LR4.png",
+    "hr_sha256": "e7902c6e3f7f2ab8af754d6045b136f7c664a8e364538b4b89d6abadb30b06ed",
+    "span_median_ms": 10.173792004934512,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.810277938842773,
+        "ssim_y": 0.5212656600702925,
+        "lpips": 0.7032941579818726,
+        "prediction_sha256": "6e2756dd61825efd7cfe2bf3e63a953a7f951f93e1f6368ca7fafb2209870266"
+      },
+      "span": {
+        "psnr_y_db": 23.023645401000977,
+        "ssim_y": 0.540129812136576,
+        "lpips": 0.6358864307403564,
+        "prediction_sha256": "1d5df5b7a830bf95b629026eb384eed154b1ca0cce43b6dc11fdbd797fc5c768"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_046_LR4.png",
+    "hr_sha256": "9ccd969eb7af3b45e77462c248ed2cd0e781119d730a9308638478a14c909ee0",
+    "span_median_ms": 10.100729501573369,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 31.956510543823242,
+        "ssim_y": 0.8454823945221704,
+        "lpips": 0.40214067697525024,
+        "prediction_sha256": "762f81470eb4efca66b1b216f2b39814d8cf00aa42462abffc15741a0920501d"
+      },
+      "span": {
+        "psnr_y_db": 32.26043701171875,
+        "ssim_y": 0.8555570994941515,
+        "lpips": 0.3449373245239258,
+        "prediction_sha256": "97257aef5ad092e7f957c85c402959c8048f40240c979c9a6d655578f93cb57d"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_047_LR4.png",
+    "hr_sha256": "440a25155ae85380470f5ee85d70ad327191b5e17dc43e83c2939188ff31b57e",
+    "span_median_ms": 9.99329199839849,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.417268753051758,
+        "ssim_y": 0.6734731278727933,
+        "lpips": 0.5411691665649414,
+        "prediction_sha256": "511482db65172ecadec0cb31384c2ed79952220e56a64ff1ee5d3402306041f5"
+      },
+      "span": {
+        "psnr_y_db": 27.562265396118164,
+        "ssim_y": 0.6865027082070606,
+        "lpips": 0.4855341911315918,
+        "prediction_sha256": "cde3a88b3b97d108246054009d3abbd6771a5d0e8e1628f02049b7c488b64b27"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_048_LR4.png",
+    "hr_sha256": "5ffb473dd35186b7a07381515ebe29d4dfa43469f73eff3e1f8975208e40fab4",
+    "span_median_ms": 10.088895498483907,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.0898380279541,
+        "ssim_y": 0.7918904516250094,
+        "lpips": 0.4872558116912842,
+        "prediction_sha256": "2f422f63baa23972a80d3ecf336fd6ea692e15ce7bd6ef06b245dc2755b7d260"
+      },
+      "span": {
+        "psnr_y_db": 28.29399299621582,
+        "ssim_y": 0.804429020306146,
+        "lpips": 0.42368221282958984,
+        "prediction_sha256": "486232e649676aab76ea9c381d3b7f137e779393a572fb86a0c130240c22a17d"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_049_LR4.png",
+    "hr_sha256": "ea6332f3f609a8a25ac47bd3fae44ff565e30029c2adad9a58eba2a22e093d65",
+    "span_median_ms": 10.098166996613145,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.850379943847656,
+        "ssim_y": 0.635150469884903,
+        "lpips": 0.47209885716438293,
+        "prediction_sha256": "72371ed61d2bd9fa1a52052b3bd8148dc6ad512bcec9e68f415a2f0696fc4783"
+      },
+      "span": {
+        "psnr_y_db": 26.893529891967773,
+        "ssim_y": 0.6404882276147236,
+        "lpips": 0.4303320348262787,
+        "prediction_sha256": "2c504eb659db355509977a17ed76afeb839641fe41057fa133d911f366094ca1"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_050_LR4.png",
+    "hr_sha256": "36b47e7e5a7edfd2f3fb631d51af22138f4f15e0c2434ca58f2b126dc93a9793",
+    "span_median_ms": 10.139979000086896,
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 26.304737091064453,
+        "ssim_y": 0.7793115758718179,
+        "lpips": 0.4143928289413452,
+        "prediction_sha256": "4aec6209e70c76706c21b7f86f5bf3ea53e56fb1d5e2a828d7873f16ce0ddae0"
+      },
+      "span": {
+        "psnr_y_db": 27.245084762573242,
+        "ssim_y": 0.8155006404993153,
+        "lpips": 0.3319759964942932,
+        "prediction_sha256": "6230918497a4911b1f495ae3d37a32105144c015400f5ac2a64042bcb3cf218b"
+      }
+    }
+  }
+]

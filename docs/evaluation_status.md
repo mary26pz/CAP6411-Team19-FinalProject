@@ -1,6 +1,6 @@
 # Evaluation standing checklist
 
-Working branch: aisha/evaluation. No commits, pushes or Overleaf edits. Full100 inference has not started.
+Working branch: aisha/evaluation. Local checkpoint a97603b and merges abe11d6 and4c423f0 completed; no push or Overleaf edit. Full100 SPAN/bicubic MPS + LPIPS evaluation and audit completed; Colab has not been launched.
 
 ## Completed evidence
 - Separate PROJECT/TEAM/SPAN Git boundaries and existing environment inspected; SPAN checkout and teammates original files preserved.
@@ -26,7 +26,7 @@ Working branch: aisha/evaluation. No commits, pushes or Overleaf edits. Full100 
 ## Pending work
 - Rerun the CLEANED notebook end-to-end in the existing Colab runtime. The pilot ran successfully, but cleanup itself has not received a fresh GPU end-to-end run.
 - Inspect new fresh-control diagnostics and audited pilot before further experiments.
-- Full100 runner/bundle expansion and model runs remain pending; no expanded inference authorized in this task.
+- Full100 local SPAN/bicubic/LPIPS is complete. Full100 Colab execution remains pending; its notebook/input bundle are ready.
 - Combined compression remains unimplemented.
 - Commit/push or report/Overleaf integration only upon later authorization.
 
@@ -38,3 +38,28 @@ Working branch: aisha/evaluation. No commits, pushes or Overleaf edits. Full100 
 - CUDA allocator peaks and logical tensor footprint are separate; SPAN peak GPU memory remains unavailable. Cross-hardware latency comparisons require care.
 
 Reproduction: docs/pruning_reproduction.md. Current preparation/checksums: results/pruning_paired_preparation_cleaned.json. Quality: results/osediff_pruning_paired10/audit/audited_summary.json. Original protocol/history documents remain available.
+
+## Full100 integration and continuation
+- [complete] Fetched origin; PR#1(pruning), PR#2(README/result organization) and PR#3(INT8module) merged. Checkpointed318 reviewed files excluding datasets/weights/environments/caches/debug notebooks, then merged origin/main without conflict.
+- [complete] Mary historical quantization results now reside in results/quantization-metrics; active code/notebook references checked, no broken old-root result reference found.
+- [complete] origin/combine has no combined implementation beyond pruning merge; no combined PR exists. No combined compression implemented.
+- [complete] Full100 continuation notebook/input ZIP prepared and checked for200 image hashes/dimensions, source/bundle checksums and syntax. Five labeled main runs; original_control0 aliases pruned_0 once.
+- [complete] SPAN+bicubic100-pair MPS run, separate CPU LPIPS and audit:200PNGs,3000raw timings. Results/realsr_final100 and realsr_final100_lpips remain separate from pilot evidence.
+- [pending] Execute Colab continuation on existing assets/environment; preparation/syntax are not execution validation.
+
+## Full100 local final results
+- Bicubic27.11275034dB PSNR-Y /0.75550437SSIM-Y /0.45637962LPIPS.
+- SPAN27.54182777dB /0.77360427 /0.39145795LPIPS; median of image medians10.168625ms.
+- All100pair identities/dimensions and200output hashes/metrics verified;100LPIPSidentity distances0. Pilot artifacts unchanged.
+- Full100 continuation available: notebooks/osediff_full100_continuation.ipynb and PROJECT/osediff_full100_input.zip. Run codecells1→5 on existing runtime. Original_control0 is one measured run shared with pruning0baseline; packed/pruned variants separate. No combined method.
+- Bundle/variant configuration/syntax checked; Colab execution NOT validated or launched. Follow docs/full100_reproduction.md. New full100 work remains uncommitted after the initial local checkpoint/merge; no push.
+
+- Latest-main follow-up: local merge4c423f0 includes origin/main6fd717a and Mary reusable INT8module. Newly observed origin/combine-3 is identical to main, no combined implementation/PR. New full100 results remain uncommitted and unpushed.
+
+## Narrowed publication checkpoint
+- Assigned README environment/data/shared-evaluation/reproduction/references and verified final100SPAN/bicubic results completed; named teammate sections preserved.
+- Publication scope: reviewed code, measured results, manifests and reproducibility docs only.
+- Independent report drafts, bibliography, contribution statement and GenAI disclosure are kept locally under PROJECT/report_drafts/aisha, outside TEAM, and excluded from all commits/pushes.
+- Unpushed history inspected: no report/LaTeX/contribution/disclosure files. Remote aisha/evaluation did not exist before publishing; nothing had been pushed.
+- Dataset verification, script/notebook syntax, scale/resume/configuration checks and saved-result audits passed. No repository CI/check command is defined.
+- Final100 OSEDiff/combined results remain pending; no waiting on those runs. PR is for teammate review only, with no merge or force-push.
