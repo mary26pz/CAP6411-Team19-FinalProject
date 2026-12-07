@@ -1,0 +1,20 @@
+{
+  "cohort": "pilot10",
+  "variant": "combined5",
+  "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/pilot10_combined5_e221ddf1.zip",
+  "archive_sha256": "1f6bd0598dca5b78926f033f6709ed316e874af85ad7068d9335ea260a3be875",
+  "predictions": 10,
+  "timings": 50,
+  "median_of_image_medians_ms": 397.44555250013036,
+  "model_tensor_bytes": 2272260798,
+  "unet_tensor_bytes": 1424176776,
+  "peak_allocated_bytes": 3936566784,
+  "peak_reserved_bytes": 4229955584,
+  "packed_layers": 216,
+  "prompt_mismatches": [],
+  "errors": [],
+  "limitations": [
+    "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+  ],
+  "structural_audit_passed": true
+}

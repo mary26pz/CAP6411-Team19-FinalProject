@@ -6,6 +6,7 @@ import subprocess
 import numpy as np
 from PIL import Image
 import torch
+from evidence_paths import resolve_repo_path
 from evaluation_metrics import quality_metrics, rgb_tensor
 from validate_evaluation_metrics import reference_namespace
 
@@ -28,7 +29,7 @@ def main():
     ssim = ref['SSIM'](test_y_channel=True, color_space='ycbcr')
     evidence = []
     for method in ('bicubic','span'):
-        assert sorted(p.name for p in (root/method).glob('*.png')) == sorted(names)
+        assert sorted(p.name for p in resolve_repo_path(root/method).glob('*.png')) == sorted(names)
     for pair,row in zip(manifest['pairs'],rows):
         t = row['span_forward_ms']
         assert len(t) == 30 and np.isfinite(t).all() and min(t)>0
@@ -42,7 +43,7 @@ def main():
         with Image.open(TEAM.parent/'data/realsr_osediff'/pair['lr']['path']) as im:
             bicubic=np.array(im.resize((512,512),Image.Resampling.BICUBIC))
         for method in ('bicubic','span'):
-            p=root/method/pair['filename']
+            p=resolve_repo_path(root/method/pair['filename'])
             with Image.open(p) as im:
                 assert im.mode=='RGB' and im.format=='PNG' and im.size==(512,512)
                 pixels=np.array(im)
@@ -72,8 +73,6 @@ def main():
            'hardware':{'chip':subprocess.check_output(['sysctl','-n','machdep.cpu.brand_string'],text=True).strip(),
                        'unified_memory_bytes':int(subprocess.check_output(['sysctl','-n','hw.memsize'],text=True))},
            'limitations':['LPIPS unavailable','Peak GPU memory unavailable','Ten-scene pilot only']}
-    path=root/'audit.json'; assert not path.exists()
-    path.write_text(json.dumps(audit,indent=2)+'\n')
     print(json.dumps(audit,indent=2))
 
 

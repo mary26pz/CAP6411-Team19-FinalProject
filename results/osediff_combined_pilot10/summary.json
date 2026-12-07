@@ -1,0 +1,109 @@
+{
+  "cohort": "pilot10",
+  "pairs_per_variant": 10,
+  "variants": {
+    "combined5": {
+      "cohort": "pilot10",
+      "variant": "combined5",
+      "pairs": 10,
+      "mean": {
+        "psnr_y_db": 24.571347427368163,
+        "ssim_y": 0.8111209270632947,
+        "lpips": 0.18912945613265036
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 397.44555250013036,
+        "model_tensor_bytes": 2272260798,
+        "unet_tensor_bytes": 1424176776,
+        "peak_allocated_bytes": 3936566784,
+        "peak_reserved_bytes": 4229955584,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 0,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": -1.1102230246251565e-16
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "1f6bd0598dca5b78926f033f6709ed316e874af85ad7068d9335ea260a3be875",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ]
+    },
+    "combined10": {
+      "cohort": "pilot10",
+      "variant": "combined10",
+      "pairs": 10,
+      "mean": {
+        "psnr_y_db": 24.27104606628418,
+        "ssim_y": 0.8038298190790352,
+        "lpips": 0.18978331983089447
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 394.9573305000058,
+        "model_tensor_bytes": 2264796606,
+        "unet_tensor_bytes": 1416712584,
+        "peak_allocated_bytes": 3923404288,
+        "peak_reserved_bytes": 4204789760,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 1.1102230246251565e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": -1.1102230246251565e-16
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "109215b3c42fc65a419b30be8f8c6021f335d8d454c8f6c62d3b78ac0c57f09b",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ]
+    },
+    "combined20": {
+      "cohort": "pilot10",
+      "variant": "combined20",
+      "pairs": 10,
+      "mean": {
+        "psnr_y_db": 23.79403190612793,
+        "ssim_y": 0.786191353252334,
+        "lpips": 0.20415757298469545
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 390.62424550002106,
+        "model_tensor_bytes": 2249868222,
+        "unet_tensor_bytes": 1401784200,
+        "peak_allocated_bytes": 3911903744,
+        "peak_reserved_bytes": 4200595456,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 1.1102230246251565e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": 0.0
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "6732f24234f8c3ade23bae0fe547cb65d29c775c37b046a500d0bd8de92daec2",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ]
+    }
+  },
+  "environment_sha256": "3aff910f44a6c5cf517acccca5b06c63efb5b54eeb2532fc8dd04756270df81c"
+}

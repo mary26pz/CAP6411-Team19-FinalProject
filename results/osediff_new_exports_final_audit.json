@@ -1,0 +1,464 @@
+{
+  "complete": true,
+  "full100_predictions": 800,
+  "full100_timings": 4000,
+  "combined_pilot_predictions": 30,
+  "combined_pilot_timings": 150,
+  "quality_scored_predictions": 830,
+  "lpips_identity_max_abs": 0.0,
+  "same_lpips_weights_and_protocol": true,
+  "variants": [
+    {
+      "cohort": "full100",
+      "variant": "original",
+      "pairs": 100,
+      "mean": {
+        "psnr_y_db": 25.152092609405518,
+        "ssim_y": 0.7341278342359129,
+        "lpips": 0.29200266897678373
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 400.1827914999012,
+        "model_tensor_bytes": 2579905470,
+        "unet_tensor_bytes": 1731821448,
+        "peak_allocated_bytes": 4249016320,
+        "peak_reserved_bytes": 4525654016,
+        "packed_layers": 0
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 2.220446049250313e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": -1.1102230246251565e-16
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "20cdc47ab7a1ee47a1104e23f784545d66daa5a01c6abff5156da5fc899b0f73",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "full100",
+      "variant": "packed_int8",
+      "pairs": 100,
+      "mean": {
+        "psnr_y_db": 25.15893461227417,
+        "ssim_y": 0.7350581619326191,
+        "lpips": 0.2919432634860277
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 426.18857000024946,
+        "model_tensor_bytes": 2279724990,
+        "unet_tensor_bytes": 1431640968,
+        "peak_allocated_bytes": 3942368256,
+        "peak_reserved_bytes": 4221566976,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 2.220446049250313e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": 1.1102230246251565e-16
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "c3fa3c28737861919f60dc74ca97c94c00f6c40a08ed9343053ccbf0ad457bdf",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "full100",
+      "variant": "pruned5",
+      "pairs": 100,
+      "mean": {
+        "psnr_y_db": 24.88333890914917,
+        "ssim_y": 0.7266454170063359,
+        "lpips": 0.2888978911191225
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 399.6337069997935,
+        "model_tensor_bytes": 2565027006,
+        "unet_tensor_bytes": 1716942984,
+        "peak_allocated_bytes": 4228236288,
+        "peak_reserved_bytes": 4519362560,
+        "packed_layers": 0
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 1.1102230246251565e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": -3.3306690738754696e-16
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "e1b60e31c1653367e38c74ec330ce885b4b6903893a06f1d10524c8b1815fa97",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "full100",
+      "variant": "pruned10",
+      "pairs": 100,
+      "mean": {
+        "psnr_y_db": 24.503026790618897,
+        "ssim_y": 0.7176284933066117,
+        "lpips": 0.28861572459340096
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 406.20231899993087,
+        "model_tensor_bytes": 2550148542,
+        "unet_tensor_bytes": 1702064520,
+        "peak_allocated_bytes": 4211898368,
+        "peak_reserved_bytes": 4506779648,
+        "packed_layers": 0
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 1.1102230246251565e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": 0.0
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "2aa0c17af4dc47dfd35b545ddfee3b190809be3acc1cb45c06ccb1fd9cb4bb1b",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "full100",
+      "variant": "pruned20",
+      "pairs": 100,
+      "mean": {
+        "psnr_y_db": 24.25231777191162,
+        "ssim_y": 0.698284601158859,
+        "lpips": 0.3087376335263252
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 395.07525350018113,
+        "model_tensor_bytes": 2520391614,
+        "unet_tensor_bytes": 1672307592,
+        "peak_allocated_bytes": 4180273664,
+        "peak_reserved_bytes": 4471128064,
+        "packed_layers": 0
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 3.814697265625e-06,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 3.814697180359872e-08,
+        "ssim_y": 0.0
+      },
+      "differences_above_1e-10": [
+        {
+          "filename": "Canon_045_LR4.png",
+          "metric": "psnr_y_db",
+          "local_minus_export": 3.814697265625e-06
+        }
+      ],
+      "source_export_sha256": "54cba2a24d309d7ae862b54836fd88c30c9b35c278b8a07e47835d870c15a693",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "full100",
+      "variant": "combined5",
+      "pairs": 100,
+      "mean": {
+        "psnr_y_db": 24.886604804992675,
+        "ssim_y": 0.7274064786538571,
+        "lpips": 0.28866849444806575
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 424.04874500016376,
+        "model_tensor_bytes": 2272260798,
+        "unet_tensor_bytes": 1424176776,
+        "peak_allocated_bytes": 3934469632,
+        "peak_reserved_bytes": 4232052736,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 2.220446049250313e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": 2.220446049250313e-16
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "ad71ecbcc9fd6e95c30d2d21392c89bbaaba305228a7f37a694ca31de50106b7",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "full100",
+      "variant": "combined10",
+      "pairs": 100,
+      "mean": {
+        "psnr_y_db": 24.50732671737671,
+        "ssim_y": 0.7184521534702856,
+        "lpips": 0.28846832491457464
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 423.67113899990727,
+        "model_tensor_bytes": 2264796606,
+        "unet_tensor_bytes": 1416712584,
+        "peak_allocated_bytes": 3923404288,
+        "peak_reserved_bytes": 4204789760,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 1.1102230246251565e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": 0.0
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "6d292817133e39580ad49c42e813af42ebceef8ecbb2bb6183cbd59fa61fa127",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "full100",
+      "variant": "combined20",
+      "pairs": 100,
+      "mean": {
+        "psnr_y_db": 24.26278371810913,
+        "ssim_y": 0.699272948724655,
+        "lpips": 0.3086233043670654
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 417.410511000071,
+        "model_tensor_bytes": 2249868222,
+        "unet_tensor_bytes": 1401784200,
+        "peak_allocated_bytes": 3911903744,
+        "peak_reserved_bytes": 4200595456,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 1.1102230246251565e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": -1.1102230246251565e-16
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "96c4d5a76700dc3efcc57fc704fcb1c303a42f7a2682fded1b2562b76909dde4",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "pilot10",
+      "variant": "combined5",
+      "pairs": 10,
+      "mean": {
+        "psnr_y_db": 24.571347427368163,
+        "ssim_y": 0.8111209270632947,
+        "lpips": 0.18912945613265036
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 397.44555250013036,
+        "model_tensor_bytes": 2272260798,
+        "unet_tensor_bytes": 1424176776,
+        "peak_allocated_bytes": 3936566784,
+        "peak_reserved_bytes": 4229955584,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 0,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": -1.1102230246251565e-16
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "1f6bd0598dca5b78926f033f6709ed316e874af85ad7068d9335ea260a3be875",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "pilot10",
+      "variant": "combined10",
+      "pairs": 10,
+      "mean": {
+        "psnr_y_db": 24.27104606628418,
+        "ssim_y": 0.8038298190790352,
+        "lpips": 0.18978331983089447
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 394.9573305000058,
+        "model_tensor_bytes": 2264796606,
+        "unet_tensor_bytes": 1416712584,
+        "peak_allocated_bytes": 3923404288,
+        "peak_reserved_bytes": 4204789760,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 1.1102230246251565e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": -1.1102230246251565e-16
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "109215b3c42fc65a419b30be8f8c6021f335d8d454c8f6c62d3b78ac0c57f09b",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    },
+    {
+      "cohort": "pilot10",
+      "variant": "combined20",
+      "pairs": 10,
+      "mean": {
+        "psnr_y_db": 23.79403190612793,
+        "ssim_y": 0.786191353252334,
+        "lpips": 0.20415757298469545
+      },
+      "efficiency": {
+        "median_of_image_medians_ms": 390.62424550002106,
+        "model_tensor_bytes": 2249868222,
+        "unet_tensor_bytes": 1401784200,
+        "peak_allocated_bytes": 3911903744,
+        "peak_reserved_bytes": 4200595456,
+        "packed_layers": 216
+      },
+      "quality_recomputed_from_saved_PNG_HR": true,
+      "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+      "max_abs_per_image_psnr_ssim_export_difference": 1.1102230246251565e-16,
+      "aggregate_local_minus_export": {
+        "psnr_y_db": 0.0,
+        "ssim_y": 0.0
+      },
+      "differences_above_1e-10": [],
+      "source_export_sha256": "6732f24234f8c3ade23bae0fe547cb65d29c775c37b046a500d0bd8de92daec2",
+      "structural_audit_passed": true,
+      "missing_measurements": [],
+      "limitations": [
+        "Original checkpoint file bytes are not compressed checkpoint disk size.",
+        "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+        "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+      ],
+      "unavailable_measurements": [
+        "Serialized compressed checkpoint file size (not produced)",
+        "Whole-device GPU peak memory (only CUDA process allocated/reserved peaks are recorded)",
+        "Explicit OSEDiff TF32/backend precision flags (not recorded; no exact matched-precision claim)"
+      ]
+    }
+  ],
+  "original_exports_preserved": true,
+  "no_OSEDiff_or_M4_SPAN_rerun": true,
+  "overlap_pixel_diagnostic": "osediff_pilot_full_pixel_diagnostic.json",
+  "observed_repeat_variability_cause": "Not proven",
+  "all_original_export_and_extracted_file_hashes_rechecked": true,
+  "discrepancy_summary": {
+    "max_per_image_psnr_ssim_abs_difference": 3.814697265625e-06,
+    "above_1e_10": [
+      {
+        "cohort": "full100",
+        "variant": "pruned20",
+        "filename": "Canon_045_LR4.png",
+        "metric": "psnr_y_db",
+        "local_minus_export": 3.814697265625e-06
+      }
+    ]
+  }
+}

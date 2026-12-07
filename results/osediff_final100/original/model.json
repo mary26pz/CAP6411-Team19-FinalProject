@@ -1,0 +1,135 @@
+{
+  "cohort": "full100",
+  "variant": "original",
+  "ratio": 0,
+  "pack": false,
+  "pruning": {},
+  "compression": {
+    "ffn_widths": {
+      "down_blocks.0.attentions.0.transformer_blocks.0.ff": {
+        "input": 320,
+        "hidden": 1280,
+        "gate_output": 2560,
+        "output": 320
+      },
+      "down_blocks.0.attentions.1.transformer_blocks.0.ff": {
+        "input": 320,
+        "hidden": 1280,
+        "gate_output": 2560,
+        "output": 320
+      },
+      "down_blocks.1.attentions.0.transformer_blocks.0.ff": {
+        "input": 640,
+        "hidden": 2560,
+        "gate_output": 5120,
+        "output": 640
+      },
+      "down_blocks.1.attentions.1.transformer_blocks.0.ff": {
+        "input": 640,
+        "hidden": 2560,
+        "gate_output": 5120,
+        "output": 640
+      },
+      "down_blocks.2.attentions.0.transformer_blocks.0.ff": {
+        "input": 1280,
+        "hidden": 5120,
+        "gate_output": 10240,
+        "output": 1280
+      },
+      "down_blocks.2.attentions.1.transformer_blocks.0.ff": {
+        "input": 1280,
+        "hidden": 5120,
+        "gate_output": 10240,
+        "output": 1280
+      },
+      "up_blocks.1.attentions.0.transformer_blocks.0.ff": {
+        "input": 1280,
+        "hidden": 5120,
+        "gate_output": 10240,
+        "output": 1280
+      },
+      "up_blocks.1.attentions.1.transformer_blocks.0.ff": {
+        "input": 1280,
+        "hidden": 5120,
+        "gate_output": 10240,
+        "output": 1280
+      },
+      "up_blocks.1.attentions.2.transformer_blocks.0.ff": {
+        "input": 1280,
+        "hidden": 5120,
+        "gate_output": 10240,
+        "output": 1280
+      },
+      "up_blocks.2.attentions.0.transformer_blocks.0.ff": {
+        "input": 640,
+        "hidden": 2560,
+        "gate_output": 5120,
+        "output": 640
+      },
+      "up_blocks.2.attentions.1.transformer_blocks.0.ff": {
+        "input": 640,
+        "hidden": 2560,
+        "gate_output": 5120,
+        "output": 640
+      },
+      "up_blocks.2.attentions.2.transformer_blocks.0.ff": {
+        "input": 640,
+        "hidden": 2560,
+        "gate_output": 5120,
+        "output": 640
+      },
+      "up_blocks.3.attentions.0.transformer_blocks.0.ff": {
+        "input": 320,
+        "hidden": 1280,
+        "gate_output": 2560,
+        "output": 320
+      },
+      "up_blocks.3.attentions.1.transformer_blocks.0.ff": {
+        "input": 320,
+        "hidden": 1280,
+        "gate_output": 2560,
+        "output": 320
+      },
+      "up_blocks.3.attentions.2.transformer_blocks.0.ff": {
+        "input": 320,
+        "hidden": 1280,
+        "gate_output": 2560,
+        "output": 320
+      },
+      "mid_block.attentions.0.transformer_blocks.0.ff": {
+        "input": 1280,
+        "hidden": 5120,
+        "gate_output": 10240,
+        "output": 1280
+      }
+    },
+    "quantization": null,
+    "scale_compatibility": {
+      "changed_modules": [],
+      "logical_bytes_before": 1731821448,
+      "logical_bytes_after": 1731821448,
+      "parameter_identities_and_storage_unchanged": true,
+      "scale": "accepted and unused only after LoRA merging"
+    },
+    "unet_bytes_before_pack": 1731821448,
+    "unet_bytes_after_pack": 1731821448
+  },
+  "model_state_sha256": "4ffc60c1cbc7940f5430e05baad797b04edbc2bbffb849f2835b5bb28ba5c7f1",
+  "model_tensor_bytes": 2579905470,
+  "unet_tensor_bytes": 1731821448,
+  "parameter_count": 1289952427,
+  "model_bytes_before_pack": 2579905470,
+  "operation_order": [
+    "merge_lora",
+    "scale_compatibility",
+    "inference"
+  ],
+  "original_checkpoint_file_bytes": {
+    "ram_swin_large_14m.pth": 5625634877,
+    "DAPE.pth": 7194489,
+    "osediff.pkl": 20072053,
+    "sd21-base/text_encoder/model.safetensors": 1361597018,
+    "sd21-base/vae/diffusion_pytorch_model.safetensors": 334643276,
+    "sd21-base/unet/diffusion_pytorch_model.safetensors": 3463726498
+  }
+}

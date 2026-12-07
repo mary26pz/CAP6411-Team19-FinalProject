@@ -1,0 +1,40 @@
+{
+  "cohort": "full100",
+  "variant": "pruned20",
+  "pairs": 100,
+  "mean": {
+    "psnr_y_db": 24.25231777191162,
+    "ssim_y": 0.698284601158859,
+    "lpips": 0.3087376335263252
+  },
+  "efficiency": {
+    "median_of_image_medians_ms": 395.07525350018113,
+    "model_tensor_bytes": 2520391614,
+    "unet_tensor_bytes": 1672307592,
+    "peak_allocated_bytes": 4180273664,
+    "peak_reserved_bytes": 4471128064,
+    "packed_layers": 0
+  },
+  "quality_recomputed_from_saved_PNG_HR": true,
+  "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+  "max_abs_per_image_psnr_ssim_export_difference": 3.814697265625e-06,
+  "aggregate_local_minus_export": {
+    "psnr_y_db": 3.814697180359872e-08,
+    "ssim_y": 0.0
+  },
+  "differences_above_1e-10": [
+    {
+      "filename": "Canon_045_LR4.png",
+      "metric": "psnr_y_db",
+      "local_minus_export": 3.814697265625e-06
+    }
+  ],
+  "source_export_sha256": "54cba2a24d309d7ae862b54836fd88c30c9b35c278b8a07e47835d870c15a693",
+  "structural_audit_passed": true,
+  "missing_measurements": [],
+  "limitations": [
+    "Original checkpoint file bytes are not compressed checkpoint disk size.",
+    "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+    "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+  ]
+}

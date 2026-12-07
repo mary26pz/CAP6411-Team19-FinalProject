@@ -1,0 +1,230 @@
+{
+  "protocol": {
+    "seed": 42,
+    "precision": "fp16",
+    "merge_lora": true,
+    "upscale": 4,
+    "process_size": 512,
+    "align_method": "adain",
+    "warmup": 2,
+    "repeats": 5,
+    "alignment": 32,
+    "region": "all",
+    "rng_reset": "before every caption and every warmup/measured forward"
+  },
+  "upstream_commit": "cdd3b7b04850fa9bb7faf8f2187edd279cc96507",
+  "combined_commit": "1768444c245a969334c80ff981fba32cc2a0b525",
+  "package_sha256": {
+    "scripts/simple_sr_io.py": "ebfa1d2ce503d331a94c7c47ae6eadf1c660d3a3124b7d9fbcb200fff78104c7",
+    "scripts/simple_runtime_probe.py": "e27931d375e4094714b69c6cb733c0e459747a037349212ae4189904dfa55426",
+    "scripts/simple_osediff_setup.py": "c942cf142a465d748f8ba494acd00d1955c981eef3d3996bae2f802cbec1f620",
+    "scripts/simple_osediff_runner.py": "9489ecc4ef085b15249cf85ef4bd8e38ef43c71fc960c28ac2bea1c30b0b9fd8",
+    "scripts/simple_osediff_results.py": "f6c2ebdf3daffe3c22f0153e59b41e5d5763a8655a89c956540fb7f196732af0",
+    "scripts/simple_compression.py": "f7e9f026d9e2d6f233ca5f54174992c4268ae32b6730749709f625dd8e1552bb",
+    "scripts/simple_tokenizer_assets.py": "aa14f8a44f1b987f677cfada0c697e9139af39df10e60c5aae0793ab9f4446f8",
+    "scripts/merged_scale_compat.py": "9eef416c742cdbdc40b7ac0afa5381eac8a5ff24954f947203feaa3d1f9e9ccf",
+    "scripts/evaluation_metrics.py": "87e449fe316b8aadd9e7250c01768cc3b9b40ee3c4109dc67845aa830a28688a",
+    "scripts/score_predictions.py": "24dce7ba80aa600db75e39eeca69c17c0147889309de52eaa718790185c8b052",
+    "source/updated_osediff.py": "a0c64a064d0c2bdc029567587947f2215b67785674f6c2253b1175d8e8768fe4",
+    "source/updated_test_osediff.py": "9e2053d07f581c3efb6544c04581c370f2bbe446bcceaa46ab0b596763a5bbf5",
+    "source/pruning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/pruning/feed_forward_pruning.py": "45868c69f8fe4e39752b4ebc12a9ec2f2d600d1864e8bf5ac7e4aa7f359e0836",
+    "source/quantization/weight_packing.py": "a7c425bc753a94dce16241efd34d3506bb3fb0d83d100c20b88416c416af6096",
+    "manifests/realsr_pilot10.json": "88199a7370635a695e172d4771670e5238ba8bf0e0dda12f8e4f92ef9e5ee637",
+    "manifests/realsr_full100.json": "2d7c6c42f1b6094910efc48a2354fdbd5a1bad00e24e98584e28e48d444447e9",
+    "reference/requirements_resolved.txt": "dfbd07def42fba87117a5ee4cb8796a12a7813bf1767452905ad8ddd9fb4eb95",
+    "reference/environment.json": "03382843e7e73b57e04973ca34d03de648ac079d2bb05335342ddb1b6ff10cc4",
+    "reference/sd21_required_assets.json": "17886cae7ef17b5bc249c5921af9296935e4855135d9e858bd751ff025587ce9",
+    "reference/prompts.json": "e4d7af316293022d423d2c3898ea25fbdd09c94e43e7d17eae26b050e316a745",
+    "reference/expected_ffn_widths.json": "7a7e8aa6f199f87d476baa15a4b24deec911044f01b9feacbae0bd2784e3e359",
+    "reference/expected_packing.json": "0e3a3fef94ac6b7d41af53f00580f2947818220292ab4e85830eed0096d3cabb",
+    "reference/span_bicubic_final100.json": "34263b835005e8823aa624a4c3acd1dc6188d7f7eebf5782c2e16be69cf62e6b",
+    "reference/span_bicubic_pilot10.json": "74b8deb87d3b871aed844cfdf237994f032853511a7bdbd61eb4fc7d8e9256a3",
+    "reference/span_bicubic_pilot10_lpips.json": "060f8bea8e9efa3171fae78baebcc61c78eac8e3156099c59e0ae0c5e2cf4352",
+    "docs/evaluation_protocol.md": "d3e44ceecf14c4af0e473287000522fa190fe96a2721cf83394bfcb7a6400857",
+    "docs/metric_sources/pyiqa_0.1.10_LICENSE": "d0f6b6b34a6e81202834aa8233f5b304689115b900078ac62aff510f3b4a944c",
+    "docs/metric_sources/osediff_LICENCE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "docs/metric_sources/pyiqa_0.1.10_pyiqa_archs_psnr_arch.py": "3fdf71c8e03faac4b15468212165e98a878b24330de5a209a36704eaa0f24927",
+    "docs/metric_sources/pyiqa_0.1.10_pyiqa_archs_ssim_arch.py": "22712fac90daf23c33da46e1a40c59041ac0633a705efb17dffcc68434266e4c",
+    "docs/metric_sources/pyiqa_0.1.10_pyiqa_utils_color_util.py": "0135950633f81ab6f12531c6bed00537fd0071b655215a58ffc19d4e8573e078",
+    "docs/metric_sources/pyiqa_0.1.10_pyiqa_archs_func_util.py": "3e0ea50d455e426fca9565dc7c599ec37648fbdcf7c4d5a0a4b41134a62ec3ab",
+    "docs/metric_sources/pyiqa_0.1.10_pyiqa_matlab_utils_functions.py": "20257b4e2b432b018fa369319dc10a6aa91d75485e7743d7339b6efcec2467fd"
+  },
+  "manifest_sha256": {
+    "pilot10": "88199a7370635a695e172d4771670e5238ba8bf0e0dda12f8e4f92ef9e5ee637",
+    "full100": "2d7c6c42f1b6094910efc48a2354fdbd5a1bad00e24e98584e28e48d444447e9"
+  },
+  "asset_sha256": {
+    "ram_swin_large_14m.pth": "15c729c793af28b9d107c69f85836a1356d76ea830d4714699fb62e55fcc08ed",
+    "DAPE.pth": "a7028be2edcbe9ab0bd1c4ab6f2a2a86f4b44d32261a4faa50ae10fdd9b2feba",
+    "osediff.pkl": "94821389ce33e2bd314e6e782547b26fcff248715993ad9c754c06f7e6c27804",
+    "sd21-base/model_index.json": "518553e098fdaa4153d9a92139e344e44f53bb329c22f383293e3099c4f1bad2",
+    "sd21-base/scheduler/scheduler_config.json": "11ac5627d7df0fa344b875c4b5722b1767a8a2aa1684c2cf8b4d614300127234",
+    "sd21-base/text_encoder/model.safetensors": "cce6febb0b6d876ee5eb24af35e27e764eb4f9b1d0b7c026c8c3333d4cfc916c",
+    "sd21-base/text_encoder/config.json": "7e33bfc475f6cf76e69b28b101993ca834d1f22ff4d35caefde32d63d4f42fba",
+    "sd21-base/vae/diffusion_pytorch_model.safetensors": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815",
+    "sd21-base/vae/config.json": "424117cb534ce03497c41305ed868980123917b2b6abba4bbaa615e968772903",
+    "sd21-base/tokenizer/tokenizer_config.json": "d562b18a0c6d32a168fce3d7a342fce64579ebacffb98fb71b0affc494fc32d8",
+    "sd21-base/tokenizer/vocab.json": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+    "sd21-base/tokenizer/special_tokens_map.json": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6",
+    "sd21-base/unet/diffusion_pytorch_model.safetensors": "6dfae3e5f7d459b50f4b0850ead945972c75bb0e1897628933e169eb43974214",
+    "sd21-base/unet/config.json": "ce0c6d379e3b1d3e1f79338de70c80a1e36f17a6372439a8249b6fb0dfa1b608",
+    "sd21-base/feature_extractor/preprocessor_config.json": "2a1da83b5e1032aaeef397552ddb408dca0d8cd1dc58f61bf6abf38d6f33a0a2",
+    "sd21-base/tokenizer/merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+    "ram_tokenizer/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "ram_tokenizer/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "ram_tokenizer/tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3"
+  },
+  "sd21_provenance": {
+    "repo_id": "Manojb/stable-diffusion-2-1-base",
+    "revision": "0094d483a120f3f33dafbd187ea4aa60d10de75c",
+    "provenance": "Same revision recorded in pilot HF cache tree and current mirror HEAD; overlapping pilot file SHA256 values verified identical.",
+    "files": {
+      "feature_extractor/preprocessor_config.json": {
+        "sha256": "2a1da83b5e1032aaeef397552ddb408dca0d8cd1dc58f61bf6abf38d6f33a0a2",
+        "bytes": 342,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/feature_extractor/preprocessor_config.json"
+      },
+      "model_index.json": {
+        "sha256": "518553e098fdaa4153d9a92139e344e44f53bb329c22f383293e3099c4f1bad2",
+        "bytes": 543,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/model_index.json"
+      },
+      "scheduler/scheduler_config.json": {
+        "sha256": "11ac5627d7df0fa344b875c4b5722b1767a8a2aa1684c2cf8b4d614300127234",
+        "bytes": 346,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/scheduler/scheduler_config.json"
+      },
+      "text_encoder/config.json": {
+        "sha256": "7e33bfc475f6cf76e69b28b101993ca834d1f22ff4d35caefde32d63d4f42fba",
+        "bytes": 613,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/text_encoder/config.json"
+      },
+      "tokenizer/merges.txt": {
+        "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+        "bytes": 524619,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/tokenizer/merges.txt"
+      },
+      "tokenizer/special_tokens_map.json": {
+        "sha256": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6",
+        "bytes": 460,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/tokenizer/special_tokens_map.json"
+      },
+      "tokenizer/tokenizer_config.json": {
+        "sha256": "d562b18a0c6d32a168fce3d7a342fce64579ebacffb98fb71b0affc494fc32d8",
+        "bytes": 807,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/tokenizer/tokenizer_config.json"
+      },
+      "tokenizer/vocab.json": {
+        "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+        "bytes": 1059962,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/tokenizer/vocab.json"
+      },
+      "unet/config.json": {
+        "sha256": "ce0c6d379e3b1d3e1f79338de70c80a1e36f17a6372439a8249b6fb0dfa1b608",
+        "bytes": 911,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/unet/config.json"
+      },
+      "vae/config.json": {
+        "sha256": "424117cb534ce03497c41305ed868980123917b2b6abba4bbaa615e968772903",
+        "bytes": 553,
+        "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/resolve/0094d483a120f3f33dafbd187ea4aa60d10de75c/vae/config.json"
+      }
+    },
+    "tokenizer_required": [
+      "tokenizer/vocab.json",
+      "tokenizer/merges.txt",
+      "tokenizer/tokenizer_config.json",
+      "tokenizer/special_tokens_map.json"
+    ],
+    "omitted_by_old_inventory": [
+      "feature_extractor/preprocessor_config.json",
+      "tokenizer/merges.txt"
+    ],
+    "overlapping_pilot_hashes_match": {
+      "model_index.json": true,
+      "scheduler/scheduler_config.json": true,
+      "text_encoder/config.json": true,
+      "tokenizer/special_tokens_map.json": true,
+      "tokenizer/tokenizer_config.json": true,
+      "tokenizer/vocab.json": true,
+      "unet/config.json": true,
+      "vae/config.json": true
+    },
+    "inspection": "No tokenizer.json or added_tokens.json is published at this revision. Feature-extractor preprocessor_config.json was also omitted; record it although direct OSEDiff component loading does not invoke a pipeline feature extractor."
+  },
+  "runtime_source_sha256": {
+    "dataloaders/codeformer.py": "336cb5aadf0ec63694b0bcf90004f76fa2f0ed834aa3cf0bd6dfee529cff1d02",
+    "dataloaders/facesr_dataset.py": "faad0e16d7fa65daa648f34c2cbdf9b73c3e23f10408a5f76c69b649e8c59973",
+    "dataloaders/realesrgan.py": "507dba919fd1095599587911b1ca48fcdf5c8bd8a6b232ca384b83fcd21382cc",
+    "dataloaders/realsr_dataset.py": "251bd0463bb7f62071d33fa4e3fa64295c7707168ed842bea59b1af997c4d5cc",
+    "dataloaders/utils/degradation.py": "4b8fc32826c5a2fd9856c379aed64f778553ad5455da4a167fde9101c9082256",
+    "dataloaders/utils/file.py": "61b1dfc8c117bcce7788b3ea46628e648341be1b1db508dcad4194d5c37bf3a8",
+    "dataloaders/utils/image/__init__.py": "1b29a32bd04a263fd8ec646a30615ea4318d460207daf29061be114c2872de18",
+    "dataloaders/utils/image/align_color.py": "18d2ddaca7b41af78c33a28be3d4d5383c2bc449f4c9926f86f180a6818d8d14",
+    "dataloaders/utils/image/common.py": "efc8bfd401a6861a4ad11116c64b076b5e9d1050295d91f2cc8fd7075776cbf7",
+    "dataloaders/utils/image/diffjpeg.py": "b306ac6cc32ab3e36303e5ebb0f71616e44a40fba39dd38a3bf053957d09d924",
+    "dataloaders/utils/image/usm_sharp.py": "99fd109d2b762e67ddccb296206d5638b39ec4366c6be69a1af21323cf43a714",
+    "models/autoencoder_kl.py": "f84e5dd10ae46c244a3d3e33b64709e48300dc7f666d8b3e41eb75000231d9a1",
+    "models/unet_2d_condition.py": "19cd17b13d72c6735f52d35c08b8a1648d164d23b6842934b14e60cacb3cbb3b",
+    "my_utils/devices.py": "2b51bc63afd173cc129459258b1b334c7b0ec1f9c36e44db9f2213412b6d4f1a",
+    "my_utils/vaehook.py": "abcbc14861b807a4c4f1010bb0fb6957a295d010d3e16929577da50a34d77488",
+    "my_utils/wavelet_color_fix.py": "a315fcacf40cb160b38f0f4ce888de80eee28471080f5db2e64a67dc3893b379",
+    "osediff.py": "5f7b607067381dd517614b8980e91c8a7d11b6d4133f82fe612de9694fff1073",
+    "ram/__init__.py": "b40b043778bb4c00af5ac64769b73b5e5d5f3acf0c7794dc405a700547b1ff2c",
+    "ram/configs/condition_config.json": "879356174dcc4b3e8b0ffc65a60a3c6b1c6d502f961682e26b98c2f7270ffd8b",
+    "ram/configs/med_config.json": "8ff4c73e6781e9597714670d13551129a712cecb8effa71ad1968e93ba2f8a2d",
+    "ram/configs/q2l_config.json": "e3bbbefc4011d577b58b67e155f7d67f38554f2797ddb7a29a6516a423ab578b",
+    "ram/configs/swin/config_swinB_384.json": "fda66c6e525eff268b2bcf4184e9d944babd1619b60745aa34fc6ce4dd379ee4",
+    "ram/configs/swin/config_swinL_384.json": "f07de971155ff50dfe13e5e34b0211133f602934e7fe230febe60b5a93700f9a",
+    "ram/configs/swin/config_swinL_444.json": "b99d222dc56fff466c16eea78fb8bae401cafe077a86e6ec8ec39eb6f4823dbe",
+    "ram/inference.py": "9b0c868790ae1c6024e20f473c2bcec0689524dcf12d8483c1a83a818c64cbfd",
+    "ram/models/__init__.py": "466e6f94eafce7a02edb83b36f883353081a2c84a6159d739bc482be0ce5403c",
+    "ram/models/bert.py": "6f242cd972d48c2722e8ffe62990945ba0ecaf1b2672ab458a742890e5a03a9e",
+    "ram/models/bert_lora.py": "1318c9fd644fa0dc6769982fd9bb12a5ab6d918d7aa80e0c661ca17f4d6aee02",
+    "ram/models/ram.py": "5a09bf57fbbbc771f67970ee45c9099e53eead0357b10f9cb1bbaa8e4315c8ed",
+    "ram/models/ram_lora.py": "7560fe6a8548ad219378b567129f1c9c77d0156908f0c3a91c8100b40d53c0f6",
+    "ram/models/swin_transformer.py": "4e57e727cc0e0af288ffb9ed62bdc000320d7b2700ac8b105a8a77930a9619cb",
+    "ram/models/swin_transformer_lora.py": "21d1a126089b62d0857a3d000b9742a4341785eadeae325475e709d976a2c89d",
+    "ram/models/tag2text.py": "df8e0f10170431c9e496911a86dccf1d6f5f03a5b23545d131f11f7d10900997",
+    "ram/models/tag2text_lora.py": "7368b62647c523ecefa7dfb8319bf18eab6db38e3628a5ee20ce158cd4d3f023",
+    "ram/models/utils.py": "16e6dc7c816a68bbcfab0391e415b5d0e963ea5071bfc116cf2583a825f57236",
+    "ram/models/vit.py": "c16ef04bd471dc4d6ea1cae57982891670949bd9117ad209750bc88622539454",
+    "ram/transform.py": "54242a905a94975d32a9da63a6dd4d3302c5b19f05cdd63ff7cd4add8507d9cb",
+    "ram/utils/__init__.py": "3cf358816ec482d67b429f51e8a610df3bb40f752ae3a8e89fce49f81f5f3b78",
+    "ram/utils/metrics.py": "42a960479866319c2effda5ea16236499c44edd7c28a16a4676ad1ea2ff51413",
+    "ram/utils/openset_utils.py": "b7c11aa634a4fd5bc626dcc01820d1c31678764e0de57f980ae26ec93ffd409e",
+    "test_inference_time.py": "019c7d17d0adba62e18c445ccf3e06607435757b637ee055b42d5eabac408e61",
+    "test_metrics.py": "87587dca6de7335ab39fd4a3d0a7ea97f255122a7ff7ad57b8f1a72020ab5be8",
+    "test_osediff.py": "5fa36ba75eadc2922a13283912f1a4784dba5a32934c3d16f1eb179eb18aaabd",
+    "train_osediff.py": "330d9ac2691eb2c79e057ec7f8fe4c779a72da111f369b210fc62a56a9cbef73",
+    "train_osediff_face.py": "3c4296e70e2877c4bab2aa967c2960ffae225d1f079d64f5ee7c417907b5dce6"
+  },
+  "core_environment": {
+    "python": "3.10.22",
+    "packages": {
+      "torch": "2.0.1",
+      "torchvision": "0.15.2",
+      "numpy": "1.26.4",
+      "pillow": "9.5.0",
+      "diffusers": "0.25.0",
+      "transformers": "4.28.1",
+      "peft": "0.9.0",
+      "huggingface-hub": "0.25.0",
+      "xformers": "0.0.20",
+      "einops": "0.7.0",
+      "accelerate": "1.15.0",
+      "timm": "1.0.31"
+    },
+    "cuda": "11.7",
+    "device_class": "T4"
+  },
+  "timing_scope": "Synchronized OSEDiff forward (text encoding/VAE/UNet), excluding RAM captions/preprocess/transfers/load/save/Drive/metrics",
+  "memory_scope": "CUDA process allocator peaks during forwards, including resident OSEDiff and RAM; not total GPU memory",
+  "footprint_scope": "Unique registered OSEDiff parameter/buffer bytes; excludes separate RAM and activations; separate from original checkpoint disk bytes",
+  "credits": {
+    "pruning_combined": "Farhan Mahbub",
+    "INT8_packing": "Mary-Elena Perez",
+    "paired_evaluation_integration": "Aisha Fathalla"
+  }
+}

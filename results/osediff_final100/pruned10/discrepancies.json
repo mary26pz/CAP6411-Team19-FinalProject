@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "Canon_008_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": 1.1102230246251565e-16
+  },
+  {
+    "filename": "Canon_016_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": -5.551115123125783e-17
+  },
+  {
+    "filename": "Canon_038_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": 1.1102230246251565e-16
+  },
+  {
+    "filename": "Canon_048_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": -1.1102230246251565e-16
+  },
+  {
+    "filename": "Nikon_009_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": -1.1102230246251565e-16
+  },
+  {
+    "filename": "Nikon_045_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": 5.551115123125783e-17
+  }
+]

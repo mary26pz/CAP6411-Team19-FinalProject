@@ -1,9 +1,0 @@
-?? docs/
-?? manifests/
-?? results/realsr_pilot10/
-?? results/realsr_pilot10_metric_validation.json
-?? results/realsr_pilot10_validation/
-?? scripts/audit_span_evaluation.py
-?? scripts/evaluate_span.py
-?? scripts/evaluation_metrics.py
-?? scripts/validate_evaluation_metrics.py

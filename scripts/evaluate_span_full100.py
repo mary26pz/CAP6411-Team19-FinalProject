@@ -69,7 +69,6 @@ def main():
         raise RuntimeError('MPS unavailable. Run outside sandbox; no CPU fallback permitted.')
     torch.set_num_threads(1)  # CPU metrics; recorded and outside forward timing.
     args.output = args.output.resolve()
-    assert args.output.is_relative_to(TEAM), 'All outputs must remain inside TEAM'
     args.output.mkdir(parents=True, exist_ok=False)  # Never overwrite an existing run.
     manifest = json.loads(args.manifest.read_text())
     assert len(manifest['pairs']) == 100

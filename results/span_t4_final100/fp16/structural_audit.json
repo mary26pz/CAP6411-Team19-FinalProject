@@ -1,0 +1,21 @@
+{
+  "precision": "fp16",
+  "passed": true,
+  "predictions": 100,
+  "raw_timings": 500,
+  "missing_measurements": [],
+  "source_hashes_verified": true,
+  "recorded_model_identity_matches_M4": true,
+  "model_independently_reconstructed": false,
+  "median_of_image_medians_ms": 14.810398500230804,
+  "peak_allocated_bytes": 36908032,
+  "peak_reserved_bytes": 50331648,
+  "environment_files": [
+    "environment_4d9ce1bb.json"
+  ],
+  "log_files": [
+    "fp16_score_2a094096.log",
+    "fp16_ccc6578d.log"
+  ],
+  "no_inference": true
+}

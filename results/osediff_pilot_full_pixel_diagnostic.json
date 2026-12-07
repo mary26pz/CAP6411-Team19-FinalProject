@@ -1,0 +1,401 @@
+{
+  "variants": {
+    "combined5": {
+      "pairs": 10,
+      "mean_absolute_pixel_difference": 0.08513603210449219,
+      "maximum_absolute_pixel_difference": 5,
+      "mean_quality_full_minus_pilot": {
+        "psnr_y_db": -0.000311279296875,
+        "ssim_y": -2.5821111863133518e-05,
+        "lpips": 4.17172908782959e-05
+      },
+      "per_image": [
+        {
+          "filename": "Canon_001_LR4.png",
+          "max_abs_rgb_uint8": 3,
+          "mean_abs_rgb_uint8": 0.0794677734375,
+          "different_rgb_components": 62233,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.0015811920166015625,
+            "ssim_y": -2.9015846876534468e-05,
+            "lpips": 0.00025807321071624756
+          }
+        },
+        {
+          "filename": "Canon_002_LR4.png",
+          "max_abs_rgb_uint8": 5,
+          "mean_abs_rgb_uint8": 0.0950177510579427,
+          "different_rgb_components": 72866,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0020847320556640625,
+            "ssim_y": -7.587982280499173e-05,
+            "lpips": -2.8148293495178223e-05
+          }
+        },
+        {
+          "filename": "Canon_003_LR4.png",
+          "max_abs_rgb_uint8": 5,
+          "mean_abs_rgb_uint8": 0.07903544108072917,
+          "different_rgb_components": 61580,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 2.6702880859375e-05,
+            "ssim_y": 1.5569816712468487e-05,
+            "lpips": 2.937018871307373e-05
+          }
+        },
+        {
+          "filename": "Canon_004_LR4.png",
+          "max_abs_rgb_uint8": 3,
+          "mean_abs_rgb_uint8": 0.05519739786783854,
+          "different_rgb_components": 43318,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.00548553466796875,
+            "ssim_y": 8.223970102816391e-05,
+            "lpips": -3.361701965332031e-05
+          }
+        },
+        {
+          "filename": "Canon_005_LR4.png",
+          "max_abs_rgb_uint8": 3,
+          "mean_abs_rgb_uint8": 0.07985432942708333,
+          "different_rgb_components": 62416,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.00018310546875,
+            "ssim_y": -3.998086376766352e-05,
+            "lpips": 4.1037797927856445e-05
+          }
+        },
+        {
+          "filename": "Nikon_001_LR4.png",
+          "max_abs_rgb_uint8": 4,
+          "mean_abs_rgb_uint8": 0.10343424479166667,
+          "different_rgb_components": 80289,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0004978179931640625,
+            "ssim_y": 7.776961591376974e-07,
+            "lpips": 0.0002702474594116211
+          }
+        },
+        {
+          "filename": "Nikon_002_LR4.png",
+          "max_abs_rgb_uint8": 4,
+          "mean_abs_rgb_uint8": 0.06278228759765625,
+          "different_rgb_components": 48940,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0022296905517578125,
+            "ssim_y": -4.560232123751451e-05,
+            "lpips": -9.971857070922852e-05
+          }
+        },
+        {
+          "filename": "Nikon_003_LR4.png",
+          "max_abs_rgb_uint8": 2,
+          "mean_abs_rgb_uint8": 0.06015141805013021,
+          "different_rgb_components": 47008,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0032806396484375,
+            "ssim_y": -9.986548848273102e-05,
+            "lpips": -0.00015057623386383057
+          }
+        },
+        {
+          "filename": "Nikon_004_LR4.png",
+          "max_abs_rgb_uint8": 4,
+          "mean_abs_rgb_uint8": 0.08850479125976562,
+          "different_rgb_components": 69282,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.00202178955078125,
+            "ssim_y": -2.3164499287187112e-05,
+            "lpips": 6.216764450073242e-05
+          }
+        },
+        {
+          "filename": "Nikon_005_LR4.png",
+          "max_abs_rgb_uint8": 5,
+          "mean_abs_rgb_uint8": 0.14791488647460938,
+          "different_rgb_components": 114399,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.000274658203125,
+            "ssim_y": -4.3289490074482906e-05,
+            "lpips": 6.833672523498535e-05
+          }
+        }
+      ]
+    },
+    "combined10": {
+      "pairs": 10,
+      "mean_absolute_pixel_difference": 0.11253547668457031,
+      "maximum_absolute_pixel_difference": 6,
+      "mean_quality_full_minus_pilot": {
+        "psnr_y_db": 0.00054931640625,
+        "ssim_y": -8.48604589144264e-06,
+        "lpips": 5.222707986831665e-05
+      },
+      "per_image": [
+        {
+          "filename": "Canon_001_LR4.png",
+          "max_abs_rgb_uint8": 3,
+          "mean_abs_rgb_uint8": 0.09660085042317708,
+          "different_rgb_components": 75666,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.0034618377685546875,
+            "ssim_y": 0.00014721510502202495,
+            "lpips": -4.774332046508789e-05
+          }
+        },
+        {
+          "filename": "Canon_002_LR4.png",
+          "max_abs_rgb_uint8": 6,
+          "mean_abs_rgb_uint8": 0.10226058959960938,
+          "different_rgb_components": 78540,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0024356842041015625,
+            "ssim_y": -9.789010433380874e-05,
+            "lpips": 0.0001608729362487793
+          }
+        },
+        {
+          "filename": "Canon_003_LR4.png",
+          "max_abs_rgb_uint8": 3,
+          "mean_abs_rgb_uint8": 0.0998827616373698,
+          "different_rgb_components": 78132,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0030269622802734375,
+            "ssim_y": -1.1964968296251932e-05,
+            "lpips": -0.00011047720909118652
+          }
+        },
+        {
+          "filename": "Canon_004_LR4.png",
+          "max_abs_rgb_uint8": 2,
+          "mean_abs_rgb_uint8": 0.09295908610026042,
+          "different_rgb_components": 73006,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0050678253173828125,
+            "ssim_y": -1.5664145180060984e-05,
+            "lpips": -1.6689300537109375e-06
+          }
+        },
+        {
+          "filename": "Canon_005_LR4.png",
+          "max_abs_rgb_uint8": 3,
+          "mean_abs_rgb_uint8": 0.0639483133951823,
+          "different_rgb_components": 49956,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.00014495849609375,
+            "ssim_y": 4.8315104978269297e-05,
+            "lpips": -5.0961971282958984e-05
+          }
+        },
+        {
+          "filename": "Nikon_001_LR4.png",
+          "max_abs_rgb_uint8": 4,
+          "mean_abs_rgb_uint8": 0.11152903238932292,
+          "different_rgb_components": 86972,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.0001201629638671875,
+            "ssim_y": -9.511535765038825e-05,
+            "lpips": 0.00021471083164215088
+          }
+        },
+        {
+          "filename": "Nikon_002_LR4.png",
+          "max_abs_rgb_uint8": 5,
+          "mean_abs_rgb_uint8": 0.08107884724934895,
+          "different_rgb_components": 63072,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.0020008087158203125,
+            "ssim_y": -1.587894610832752e-05,
+            "lpips": 1.0415911674499512e-05
+          }
+        },
+        {
+          "filename": "Nikon_003_LR4.png",
+          "max_abs_rgb_uint8": 3,
+          "mean_abs_rgb_uint8": 0.061525980631510414,
+          "different_rgb_components": 48124,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.004302978515625,
+            "ssim_y": 3.673167628326368e-05,
+            "lpips": -0.00018994510173797607
+          }
+        },
+        {
+          "filename": "Nikon_004_LR4.png",
+          "max_abs_rgb_uint8": 4,
+          "mean_abs_rgb_uint8": 0.26588185628255206,
+          "different_rgb_components": 208370,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.0065460205078125,
+            "ssim_y": 1.462182191225292e-05,
+            "lpips": 0.00033608078956604004
+          }
+        },
+        {
+          "filename": "Nikon_005_LR4.png",
+          "max_abs_rgb_uint8": 5,
+          "mean_abs_rgb_uint8": 0.14968744913736978,
+          "different_rgb_components": 115680,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.000553131103515625,
+            "ssim_y": -9.523064554139982e-05,
+            "lpips": 0.0002009868621826172
+          }
+        }
+      ]
+    },
+    "combined20": {
+      "pairs": 10,
+      "mean_absolute_pixel_difference": 0.10717201232910156,
+      "maximum_absolute_pixel_difference": 7,
+      "mean_quality_full_minus_pilot": {
+        "psnr_y_db": 0.0008340835571289063,
+        "ssim_y": 1.935160061758978e-05,
+        "lpips": -3.5381317138671876e-05
+      },
+      "per_image": [
+        {
+          "filename": "Canon_001_LR4.png",
+          "max_abs_rgb_uint8": 3,
+          "mean_abs_rgb_uint8": 0.1128705342610677,
+          "different_rgb_components": 88640,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.0058002471923828125,
+            "ssim_y": 0.0001930582105287293,
+            "lpips": -0.0001685023307800293
+          }
+        },
+        {
+          "filename": "Canon_002_LR4.png",
+          "max_abs_rgb_uint8": 6,
+          "mean_abs_rgb_uint8": 0.1207110087076823,
+          "different_rgb_components": 93146,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.002796173095703125,
+            "ssim_y": 0.00021353016686687099,
+            "lpips": -0.0002371072769165039
+          }
+        },
+        {
+          "filename": "Canon_003_LR4.png",
+          "max_abs_rgb_uint8": 5,
+          "mean_abs_rgb_uint8": 0.1041247049967448,
+          "different_rgb_components": 81004,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0016040802001953125,
+            "ssim_y": -0.00015232644037310727,
+            "lpips": 0.0001316070556640625
+          }
+        },
+        {
+          "filename": "Canon_004_LR4.png",
+          "max_abs_rgb_uint8": 2,
+          "mean_abs_rgb_uint8": 0.05565007527669271,
+          "different_rgb_components": 43663,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0005645751953125,
+            "ssim_y": -2.8726624384467492e-05,
+            "lpips": 5.826354026794434e-06
+          }
+        },
+        {
+          "filename": "Canon_005_LR4.png",
+          "max_abs_rgb_uint8": 6,
+          "mean_abs_rgb_uint8": 0.09210205078125,
+          "different_rgb_components": 72050,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.002872467041015625,
+            "ssim_y": 4.1059979611457464e-05,
+            "lpips": -0.00021113455295562744
+          }
+        },
+        {
+          "filename": "Nikon_001_LR4.png",
+          "max_abs_rgb_uint8": 7,
+          "mean_abs_rgb_uint8": 0.10372161865234375,
+          "different_rgb_components": 79330,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.000659942626953125,
+            "ssim_y": 3.229945994853711e-05,
+            "lpips": -0.0001805722713470459
+          }
+        },
+        {
+          "filename": "Nikon_002_LR4.png",
+          "max_abs_rgb_uint8": 5,
+          "mean_abs_rgb_uint8": 0.14717992146809897,
+          "different_rgb_components": 115155,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": 0.0030574798583984375,
+            "ssim_y": 0.0001859451520476174,
+            "lpips": 0.00010021030902862549
+          }
+        },
+        {
+          "filename": "Nikon_003_LR4.png",
+          "max_abs_rgb_uint8": 3,
+          "mean_abs_rgb_uint8": 0.05308405558268229,
+          "different_rgb_components": 41648,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.000324249267578125,
+            "ssim_y": -5.1173681790750436e-05,
+            "lpips": -0.00015382468700408936
+          }
+        },
+        {
+          "filename": "Nikon_004_LR4.png",
+          "max_abs_rgb_uint8": 5,
+          "mean_abs_rgb_uint8": 0.1021868387858073,
+          "different_rgb_components": 79185,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0018672943115234375,
+            "ssim_y": -2.5756642436536303e-05,
+            "lpips": 2.6673078536987305e-05
+          }
+        },
+        {
+          "filename": "Nikon_005_LR4.png",
+          "max_abs_rgb_uint8": 4,
+          "mean_abs_rgb_uint8": 0.18008931477864584,
+          "different_rgb_components": 139549,
+          "total_rgb_components": 786432,
+          "quality_full_minus_pilot": {
+            "psnr_y_db": -0.0024852752685546875,
+            "ssim_y": -0.00021439357384245294,
+            "lpips": 0.0003330111503601074
+          }
+        }
+      ]
+    }
+  },
+  "cause": "Not proven; config/model-state hashes/prompts match, but no bitwise determinism claim. Separate runs remain separately labeled."
+}

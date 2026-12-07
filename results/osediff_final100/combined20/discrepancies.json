@@ -1,0 +1,22 @@
+[
+  {
+    "filename": "Canon_002_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": 1.1102230246251565e-16
+  },
+  {
+    "filename": "Canon_048_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": -1.1102230246251565e-16
+  },
+  {
+    "filename": "Nikon_004_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": -1.1102230246251565e-16
+  },
+  {
+    "filename": "Nikon_010_LR4.png",
+    "metric": "ssim_y",
+    "local_minus_export": -1.1102230246251565e-16
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "cohort": "full100",
+  "variant": "packed_int8",
+  "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_packed_int8_e594183a.zip",
+  "archive_sha256": "c3fa3c28737861919f60dc74ca97c94c00f6c40a08ed9343053ccbf0ad457bdf",
+  "predictions": 100,
+  "timings": 500,
+  "median_of_image_medians_ms": 426.18857000024946,
+  "model_tensor_bytes": 2279724990,
+  "unet_tensor_bytes": 1431640968,
+  "peak_allocated_bytes": 3942368256,
+  "peak_reserved_bytes": 4221566976,
+  "packed_layers": 216,
+  "prompt_mismatches": [],
+  "errors": [],
+  "limitations": [
+    "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+  ],
+  "structural_audit_passed": true
+}

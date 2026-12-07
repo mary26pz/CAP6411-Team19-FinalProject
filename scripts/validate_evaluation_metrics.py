@@ -60,7 +60,10 @@ def main():
         errors={k:abs(actual[k]-v) for k,v in expected.items()}
         assert errors['psnr_y_db']<=1e-6 and errors['ssim_y']<=1e-12,(name,errors)
         results.append({'case':name,'actual':actual,'reference':expected,'absolute_error':errors})
-    path=ROOT/'results/realsr_pilot10_metric_validation.json'
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output',type=Path,default=ROOT/'results/realsr_pilot10_metric_validation.json')
+    path=parser.parse_args().output
     assert not path.exists()
     path.write_text(json.dumps(results,indent=2)+'\n')
     print(json.dumps(results,indent=2))

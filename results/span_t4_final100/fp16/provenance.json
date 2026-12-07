@@ -1,0 +1,18 @@
+{
+  "case_id": "span_t4/fp16",
+  "snapshot_ids": {
+    "code": "span_t4_executed_code_3f59ba6acf67c78a",
+    "environment": "span_t4_run_environment_e81185c7c183e920",
+    "metrics": "span_t4_metric_environments_9a0822ce3b091902",
+    "local_audit_source": "span_t4_import_audit_source_68f9646078d24f9a"
+  },
+  "original_zip": {
+    "file_name": "span_t4_fp16_e7da7e7b.zip",
+    "sha256": "1e510ee64c63f22497c6ff24cf811fa7af4d8b05266af8a6abe9229c2b1e1a52",
+    "bytes": 23020002
+  },
+  "availability": "PRIVATE local archive; owner-provided copy needed, NOT publicly downloadable",
+  "public_download_url": null,
+  "local_score_environments": "span_t4_metric_environments_9a0822ce3b091902",
+  "import_receipt_sha256": "43de552ec8966618dce5f1eaba1050f0e282d4244dc4baeb609a50bccfd4a507"
+}

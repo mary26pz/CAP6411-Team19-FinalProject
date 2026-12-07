@@ -1,0 +1,53 @@
+{
+  "comparison": {
+    "combined5": {
+      "pairs_compared": 10,
+      "identical_pngs": 0,
+      "different_pngs": [
+        "Nikon_005_LR4.png",
+        "Canon_004_LR4.png",
+        "Nikon_004_LR4.png",
+        "Canon_005_LR4.png",
+        "Canon_003_LR4.png",
+        "Nikon_002_LR4.png",
+        "Canon_002_LR4.png",
+        "Nikon_003_LR4.png",
+        "Nikon_001_LR4.png",
+        "Canon_001_LR4.png"
+      ]
+    },
+    "combined10": {
+      "pairs_compared": 10,
+      "identical_pngs": 0,
+      "different_pngs": [
+        "Nikon_005_LR4.png",
+        "Canon_004_LR4.png",
+        "Nikon_004_LR4.png",
+        "Canon_005_LR4.png",
+        "Canon_003_LR4.png",
+        "Nikon_002_LR4.png",
+        "Canon_002_LR4.png",
+        "Nikon_003_LR4.png",
+        "Nikon_001_LR4.png",
+        "Canon_001_LR4.png"
+      ]
+    },
+    "combined20": {
+      "pairs_compared": 10,
+      "identical_pngs": 0,
+      "different_pngs": [
+        "Nikon_005_LR4.png",
+        "Canon_004_LR4.png",
+        "Nikon_004_LR4.png",
+        "Canon_005_LR4.png",
+        "Canon_003_LR4.png",
+        "Nikon_002_LR4.png",
+        "Canon_002_LR4.png",
+        "Nikon_003_LR4.png",
+        "Nikon_001_LR4.png",
+        "Canon_001_LR4.png"
+      ]
+    }
+  },
+  "interpretation": "PNG equality is diagnostic only, not a gate; inference not rerun."
+}
