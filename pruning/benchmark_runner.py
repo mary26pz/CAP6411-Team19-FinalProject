@@ -1,5 +1,6 @@
 import argparse
 import json
+import os
 import random
 import runpy
 import statistics
@@ -7,8 +8,12 @@ import sys
 import time
 from pathlib import Path
 
+os.environ["MPLBACKEND"] = "Agg"
+
 import numpy as np
+import pyiqa
 import torch
+from PIL import Image
 
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
@@ -26,6 +31,12 @@ def tensor_bytes(module):
     return total
 
 
+def load_image_tensor(path, device):
+    with Image.open(path) as image:
+        pixels = np.asarray(image.convert("RGB"), dtype=np.float32) / 255.0
+    return torch.from_numpy(pixels).permute(2, 0, 1).unsqueeze(0).to(device)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--ratio", type=float, required=True)
@@ -33,6 +44,10 @@ def main():
     parser.add_argument("--warmup", type=int, required=True)
     parser.add_argument("--repeats", type=int, required=True)
     parser.add_argument("--seed", type=int, required=True)
+    parser.add_argument("--quality-input-dir", type=Path, required=True)
+    parser.add_argument("--quality-output-dir", type=Path, required=True)
+    parser.add_argument("--quality-baseline-dir", type=Path, required=True)
+    parser.add_argument("--hr-dir", type=Path)
     args, inference_args = parser.parse_known_args()
 
     if not torch.cuda.is_available():
@@ -113,6 +128,23 @@ def main():
     )
     if not metrics["images"]:
         raise RuntimeError("The benchmark did not process any images")
+    lpips_metric = pyiqa.create_metric("lpips", device=torch.device("cuda"))
+    metrics["quality"] = []
+    with torch.inference_mode():
+        for input_path in sorted(args.quality_input_dir.glob("*.png")):
+            output_path = args.quality_output_dir / input_path.name
+            baseline = load_image_tensor(
+                args.quality_baseline_dir / input_path.name, torch.device("cuda")
+            )
+            prediction = load_image_tensor(output_path, torch.device("cuda"))
+            quality = {
+                "image": input_path.name,
+                "lpips_vs_baseline": float(lpips_metric(baseline, prediction).item()),
+            }
+            if args.hr_dir is not None:
+                hr = load_image_tensor(args.hr_dir / input_path.name, torch.device("cuda"))
+                quality["lpips_vs_hr"] = float(lpips_metric(hr, prediction).item())
+            metrics["quality"].append(quality)
     args.metrics.write_text(json.dumps(metrics, indent=2))
 
 

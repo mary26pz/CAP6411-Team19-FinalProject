@@ -15,20 +15,26 @@
       ],
       "prompt": "stone, stand, ,",
       "latency_ms": [
-        261.07423600115,
-        256.74808000076155,
-        254.43262599947047,
-        254.88790400049766,
-        255.05270199937513
+        249.9749159997009,
+        258.99335099984455,
+        252.2391720003725,
+        253.47151599999052,
+        253.04426200000307
       ],
-      "median_latency_ms": 255.05270199937513,
+      "median_latency_ms": 253.04426200000307,
       "peak_allocated_bytes": 4245339136,
       "peak_reserved_bytes": 5601492992
     }
   ],
   "model_tensor_bytes": 2550148542,
   "unet_tensor_bytes": 1702064520,
+  "quality": [
+    {
+      "image": "0801_pch_00001.png",
+      "lpips_vs_baseline": 0.1567768156528473
+    }
+  ],
   "pruning_percent": 10,
-  "process_wall_seconds": 29.46300844899997,
+  "process_wall_seconds": 35.215508201000375,
   "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_10"
 }

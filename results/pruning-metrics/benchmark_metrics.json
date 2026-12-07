@@ -16,21 +16,27 @@
         ],
         "prompt": "stone, stand, ,",
         "latency_ms": [
-          270.41612600078224,
-          278.7811150010384,
-          276.66576900082873,
-          275.83638100077223,
-          273.32273600040935
+          256.3425889993596,
+          264.5330480008852,
+          257.00302200039005,
+          254.2192380005872,
+          255.02192500061938
         ],
-        "median_latency_ms": 275.83638100077223,
+        "median_latency_ms": 256.3425889993596,
         "peak_allocated_bytes": 4281476608,
         "peak_reserved_bytes": 5647630336
       }
     ],
     "model_tensor_bytes": 2579905470,
     "unet_tensor_bytes": 1731821448,
+    "quality": [
+      {
+        "image": "0801_pch_00001.png",
+        "lpips_vs_baseline": 0.0
+      }
+    ],
     "pruning_percent": 0,
-    "process_wall_seconds": 30.539795418000722,
+    "process_wall_seconds": 33.19823388699933,
     "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_0"
   },
   {
@@ -50,21 +56,27 @@
         ],
         "prompt": "stone, stand, ,",
         "latency_ms": [
-          280.5426319991966,
-          264.76160299898766,
-          271.86217599955853,
-          265.90282100005425,
-          266.186144999665
+          256.10376199983875,
+          256.73889799963945,
+          255.9658300006049,
+          255.60796100035077,
+          256.0971969996899
         ],
-        "median_latency_ms": 266.186144999665,
+        "median_latency_ms": 256.0971969996899,
         "peak_allocated_bytes": 4261822464,
         "peak_reserved_bytes": 5620367360
       }
     ],
     "model_tensor_bytes": 2565027006,
     "unet_tensor_bytes": 1716942984,
+    "quality": [
+      {
+        "image": "0801_pch_00001.png",
+        "lpips_vs_baseline": 0.10847664624452591
+      }
+    ],
     "pruning_percent": 5,
-    "process_wall_seconds": 31.49374724699919,
+    "process_wall_seconds": 43.60955785599981,
     "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_5"
   },
   {
@@ -84,21 +96,27 @@
         ],
         "prompt": "stone, stand, ,",
         "latency_ms": [
-          261.07423600115,
-          256.74808000076155,
-          254.43262599947047,
-          254.88790400049766,
-          255.05270199937513
+          249.9749159997009,
+          258.99335099984455,
+          252.2391720003725,
+          253.47151599999052,
+          253.04426200000307
         ],
-        "median_latency_ms": 255.05270199937513,
+        "median_latency_ms": 253.04426200000307,
         "peak_allocated_bytes": 4245339136,
         "peak_reserved_bytes": 5601492992
       }
     ],
     "model_tensor_bytes": 2550148542,
     "unet_tensor_bytes": 1702064520,
+    "quality": [
+      {
+        "image": "0801_pch_00001.png",
+        "lpips_vs_baseline": 0.1567768156528473
+      }
+    ],
     "pruning_percent": 10,
-    "process_wall_seconds": 29.46300844899997,
+    "process_wall_seconds": 35.215508201000375,
     "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_10"
   },
   {
@@ -118,21 +136,27 @@
         ],
         "prompt": "stone, stand, ,",
         "latency_ms": [
-          253.00695999976597,
-          252.87845400089282,
-          253.59327799924358,
-          255.20911199964758,
-          253.5340599988558
+          254.29423500008852,
+          254.01083099950483,
+          254.01712999973824,
+          252.68043300002319,
+          253.3650609993856
         ],
-        "median_latency_ms": 253.5340599988558,
+        "median_latency_ms": 254.01083099950483,
         "peak_allocated_bytes": 4215099904,
         "peak_reserved_bytes": 5572132864
       }
     ],
     "model_tensor_bytes": 2520391614,
     "unet_tensor_bytes": 1672307592,
+    "quality": [
+      {
+        "image": "0801_pch_00001.png",
+        "lpips_vs_baseline": 0.2588767111301422
+      }
+    ],
     "pruning_percent": 20,
-    "process_wall_seconds": 31.3962293780005,
+    "process_wall_seconds": 39.71582469199984,
     "output_dir": "/home/farbubby/cap6411/CAP6411-Team19-FinalProject/notebooks/OSEDiff/preset/datasets/test_dataset/output/output_pruned_20"
   }
 ]

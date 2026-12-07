@@ -125,6 +125,7 @@ def run_pruning_benchmarks(
         output_dir.mkdir(parents=True, exist_ok=True)
         metrics_path = results_dir / f"pruned_{percent}_metrics.json"
         metrics_path.unlink(missing_ok=True)
+        quality_baseline_dir = output_dir if percent == 0 else output_dirs[0]
         command = [
             str(python),
             str(runner_path),
@@ -138,6 +139,12 @@ def run_pruning_benchmarks(
             str(repeats),
             "--seed",
             str(seed),
+            "--quality-input-dir",
+            str(input_dir),
+            "--quality-output-dir",
+            str(output_dir),
+            "--quality-baseline-dir",
+            str(quality_baseline_dir),
             "-i",
             str(input_dir),
             "-o",
@@ -159,6 +166,8 @@ def run_pruning_benchmarks(
             "--prune_ffn_alignment",
             "32",
         ]
+        if hr_dir is not None:
+            command.extend(["--hr-dir", str(hr_dir)])
         start = time.perf_counter()
         subprocess.run(command, cwd=osediff_dir, check=True)
         elapsed_seconds = time.perf_counter() - start
@@ -179,6 +188,12 @@ def run_pruning_benchmarks(
 
     quality_rows = []
     baseline_dir = output_dirs[0]
+    lpips_by_key = {
+        (data["pruning_percent"], row["image"]): row
+        for data in variant_metrics
+        for row in data["quality"]
+    }
+
     for input_file in input_files:
         baseline_image = _load_rgb(baseline_dir / input_file.name)
         hr_image = _load_rgb(hr_dir / input_file.name) if hr_dir else None
@@ -191,10 +206,13 @@ def run_pruning_benchmarks(
                 "psnr_vs_baseline": psnr,
                 "ssim_vs_baseline": ssim,
             }
+            lpips_metrics = lpips_by_key[(percent, input_file.name)]
+            row["lpips_vs_baseline"] = lpips_metrics["lpips_vs_baseline"]
             if hr_image is not None:
                 hr_psnr, hr_ssim = _compare_images(hr_image, prediction)
                 row["psnr_vs_hr"] = hr_psnr
                 row["ssim_vs_hr"] = hr_ssim
+                row["lpips_vs_hr"] = lpips_metrics["lpips_vs_hr"]
             quality_rows.append(row)
 
     quality = pd.DataFrame(quality_rows)
@@ -263,8 +281,10 @@ def run_pruning_benchmarks(
             "Run time reduction (%)": "Run reduction %",
             "psnr_vs_baseline": "PSNR vs baseline",
             "ssim_vs_baseline": "SSIM vs baseline",
+            "lpips_vs_baseline": "LPIPS vs baseline",
             "psnr_vs_hr": "PSNR vs HR",
             "ssim_vs_hr": "SSIM vs HR",
+            "lpips_vs_hr": "LPIPS vs HR",
         }
     )
     summary = summary.round(2)
@@ -284,9 +304,10 @@ def run_pruning_benchmarks(
         "Run reduction %",
         "PSNR vs baseline",
         "SSIM vs baseline",
+        "LPIPS vs baseline",
     ]
     if "PSNR vs HR" in summary.columns:
-        columns.extend(["PSNR vs HR", "SSIM vs HR"])
+        columns.extend(["PSNR vs HR", "SSIM vs HR", "LPIPS vs HR"])
     summary = summary[columns]
     summary.to_csv(results_dir / "summary.csv", index=False)
     with (results_dir / "benchmark_metrics.json").open("w") as metrics_file:
