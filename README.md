@@ -348,6 +348,8 @@ deployment is claimed. PSNR improves on 95/100 and SSIM on 98/100 scenes, not un
 The final CVPR-formatted project report will be uploaded
 to this repository upon completion.
 
+[Download the Final Project Report](Final_Report.pdf)
+
 ## 9. References and Acknowledgments
 
 ### OSEDiff and quantization (Mary)
