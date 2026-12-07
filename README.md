@@ -162,14 +162,26 @@ laptop execution of this variant has not been established.
 
 ### 5.3 Structured Pruning
 
-> [!NOTE]
-> TODO — Farhan
+**Owner:** Farhan Mahbub
 
-- Notebook/script:
-- Pruning configuration:
-- Sensitivity analysis:
-- Execution instructions:
-- Expected output:
+- Notebook: [`notebooks/osediff_pruning.ipynb`](notebooks/osediff_pruning.ipynb).
+- Pruning configuration
+    - 5%, 10%, 20% pruning ratios which get compared with the unpruned baseline.
+- Execution instructions
+    - Set up a Python venv environment
+    - Install `pandas`, `matplotlib`, and `huggingface_hub` with "pip install"
+    - After the first 2 steps, you can just follow through the notebooks.
+    - If you have a modern GPU which uses CUDA that isn't support by this OSEDiff project. (I used a RTX5060 GPU)
+        - Install requirements on [`upgraded-requirements.txt`](upgraded-requirements.txt).
+- Expected output
+    - All outputs and metrics are located under `/results/pruning-metrics`
+        - `benchmark_metrics.json`
+        - `pruned_0_metrics.json`
+        - `pruned_5_metrics.json`
+        - `pruned_10_metrics.json`
+        - `pruned_20_metrics.json`
+        - `quality_per_image.csv`
+        - `summary.csv`
 
 ### 5.4 Combined Compression
 
