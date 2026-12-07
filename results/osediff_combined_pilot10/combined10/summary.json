@@ -1,0 +1,34 @@
+{
+  "cohort": "pilot10",
+  "variant": "combined10",
+  "pairs": 10,
+  "mean": {
+    "psnr_y_db": 24.27104606628418,
+    "ssim_y": 0.8038298190790352,
+    "lpips": 0.18978331983089447
+  },
+  "efficiency": {
+    "median_of_image_medians_ms": 394.9573305000058,
+    "model_tensor_bytes": 2264796606,
+    "unet_tensor_bytes": 1416712584,
+    "peak_allocated_bytes": 3923404288,
+    "peak_reserved_bytes": 4204789760,
+    "packed_layers": 216
+  },
+  "quality_recomputed_from_saved_PNG_HR": true,
+  "lpips_same_protocol_and_weight_hashes_as_SPAN_bicubic": true,
+  "max_abs_per_image_psnr_ssim_export_difference": 1.1102230246251565e-16,
+  "aggregate_local_minus_export": {
+    "psnr_y_db": 0.0,
+    "ssim_y": -1.1102230246251565e-16
+  },
+  "differences_above_1e-10": [],
+  "source_export_sha256": "109215b3c42fc65a419b30be8f8c6021f335d8d454c8f6c62d3b78ac0c57f09b",
+  "structural_audit_passed": true,
+  "missing_measurements": [],
+  "limitations": [
+    "Original checkpoint file bytes are not compressed checkpoint disk size.",
+    "Recorded model-state hash consistency was checked; OSEDiff was not reconstructed or rerun.",
+    "CUDA allocator peaks include OSEDiff/RAM pipeline, distinct from planned standalone SPAN memory scope."
+  ]
+}

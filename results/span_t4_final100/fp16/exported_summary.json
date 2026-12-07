@@ -1,0 +1,26 @@
+{
+  "pairs": 100,
+  "precision": "fp16",
+  "means": {
+    "psnr_y_db": 27.540605182647706,
+    "ssim_y": 0.7736020382014935
+  },
+  "lpips": null,
+  "lpips_status": "Pending established isolated local CPU AlexNet-v0.1 protocol after import",
+  "median_of_image_medians_ms": 14.810398500230804,
+  "raw_timings": 500,
+  "peak_allocated_bytes": 36908032,
+  "peak_reserved_bytes": 50331648,
+  "footprint": {
+    "parameter_count": 2236728,
+    "parameter_bytes": 4473456,
+    "buffer_bytes": 0,
+    "unique_parameter_buffer_logical_bytes": 4473456,
+    "definition": "Unique registered parameter/buffer tensor objects, numel*element_size; excludes activations/allocator overhead/unregistered mean and fusion aliases; not peak memory."
+  },
+  "checkpoint_file_bytes": 18029841,
+  "timing_scope": "Standalone SPAN forward with repeated fusion; synchronization before/after; excludes loading/preprocessing/transfers/finite preflight/save/Drive/metrics",
+  "memory_scope": "Peak CUDA process allocator allocated/reserved during each forward, including SPAN/input/activations/fusion temporaries; no OSEDiff or RAM model in process. Not total GPU memory. Differs from OSEDiff pipeline peaks with RAM and diffusion/text/VAE resident.",
+  "comparison_limit": "FP32 SPAN versus FP16 OSEDiff is NOT precision matched; FP16 labels also do not prove identical internal arithmetic or pipeline scope.",
+  "config_sha256": "0c31c4b3d69189a32ca57c964243e4268acf131f9b896f7d1090a4a4c3d81930"
+}

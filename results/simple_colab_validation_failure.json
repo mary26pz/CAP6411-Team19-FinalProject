@@ -1,0 +1,19 @@
+{
+  "passed": false,
+  "status": "failed_native_child_process_abort",
+  "outer_commands": [
+    ".venv-metrics/bin/python -B team19/scripts/validate_simple_colab.py",
+    "KMP_USE_SHM=0 .venv-metrics/bin/python -B team19/scripts/validate_simple_colab.py"
+  ],
+  "failed_child_command_template": ".venv-metrics/bin/python -B team19/scripts/simple_osediff_results.py --state <temporary TEST fixture>/local/state.json --cohort smoke --variant combined5 --action <score or export>",
+  "command_detail_limit": "The exact temporary path and loop action were not retained by the failed test; no more precise argv is claimed. Failure occurred at validate_simple_colab.py line53.",
+  "stderr": "OMP: Error #179: Function Can't open SHM failed.\nOMP: System error #0: Undefined error: 0",
+  "crash_reports": [
+    "/Users/aishafathalla/Library/Logs/DiagnosticReports/Python-2026-12-07-020543.ips",
+    "/Users/aishafathalla/Library/Logs/DiagnosticReports/Python-2026-12-07-020640.ips"
+  ],
+  "crash_evidence": "Both reports show EXC_CRASH/SIGABRT and libomp __kmp_register_library_startup / omp_set_num_threads during Python extension import.",
+  "impact": "Whole simple_colab local validation did not pass. Scorer/export subprocess execution remains unvalidated. No simple_colab_local_validation.json success report exists.",
+  "cause_limit": "Native OpenMP shared-memory startup failure confirmed; exact underlying system/sandbox cause not proven.",
+  "preservation": "Existing notebooks, measured results and report drafts untouched. Only isolated temporary TEST fixtures were used. No cloud inference or push."
+}

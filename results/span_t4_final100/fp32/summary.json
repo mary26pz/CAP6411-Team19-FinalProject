@@ -1,0 +1,45 @@
+{
+  "cohort": "full100",
+  "variant": "span_t4_fp32",
+  "pairs": 100,
+  "hardware": "Tesla T4",
+  "precision": "fp32",
+  "mean": {
+    "psnr_y_db": 27.541827812194825,
+    "ssim_y": 0.7736043035849434,
+    "lpips": 0.39145804196596146
+  },
+  "median_of_image_medians_ms": 14.741794500878314,
+  "raw_timings": 500,
+  "warmups_per_image": 2,
+  "measured_forwards_per_image": 5,
+  "peak_allocated_bytes": 72417792,
+  "peak_reserved_bytes": 90177536,
+  "footprint": {
+    "parameter_count": 2236728,
+    "parameter_bytes": 8946912,
+    "buffer_bytes": 0,
+    "unique_parameter_buffer_logical_bytes": 8946912,
+    "definition": "Unique registered parameter/buffer tensor objects, numel*element_size; excludes activations/allocator overhead/unregistered mean and fusion aliases; not peak memory."
+  },
+  "checkpoint_file_bytes": 18029841,
+  "timing_scope": "Standalone SPAN forward with repeated fusion; synchronization before/after; excludes loading/preprocessing/transfers/finite preflight/save/Drive/metrics",
+  "memory_scope": "Peak CUDA process allocator allocated/reserved during each forward, including SPAN/input/activations/fusion temporaries; no OSEDiff or RAM model in process. Not total GPU memory. Differs from OSEDiff pipeline peaks with RAM and diffusion/text/VAE resident.",
+  "comparison_limit": "FP32 SPAN versus FP16 OSEDiff is NOT precision matched; FP16 labels also do not prove identical internal arithmetic or pipeline scope.",
+  "saved_RGB_PNG_HR_scoring": true,
+  "lpips_identity_max_abs": 0.0,
+  "same_LPIPS_protocol_and_weights_as_previous_evidence": true,
+  "aggregate_local_minus_export": {
+    "psnr_y_db": 0.0,
+    "ssim_y": 0.0
+  },
+  "max_abs_per_image_local_minus_export": {
+    "psnr_y_db": 0,
+    "ssim_y": 1.1102230246251565e-16
+  },
+  "missing_measurements": [],
+  "structural_audit_passed": true,
+  "archive_sha256": "4e451e10051b9f2d76dbe47d1f91371045811d71493798ed43a3b1c37f749762",
+  "model_independently_reconstructed": false,
+  "no_model_rerun": true
+}

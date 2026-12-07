@@ -20,13 +20,100 @@ of one-step diffusion super-resolution through post-training
 quantization and structured pruning of OSEDiff, with SPAN
 as a lightweight comparison baseline.
 
+## Start here
+
+### View completed results (no GPU or private files required)
+
+- Read the approved [final report](Final_Report.pdf), the full100 tables in
+  [Section 7](#7-experimental-results), or the exact
+  [consolidated CSV](results/consolidated_quality_efficiency.csv).
+- Full100 means 100 paired RealSR scenes; pilot10 is a separate filename-selected
+  subset. Historical teammate demos use output-to-baseline agreement, not paired HR.
+- Repository-only evidence includes per-image quality, every raw timing, prediction
+  hashes, compression/config/environment metadata and source/license snapshots.
+  These support checking aggregates, medians and storage reductions. Independent
+  pixel rescoring requires owner-provided **private prediction archives**, public
+  dataset files and LPIPS weights. Private archives/LaTeX are not public downloads.
+  See [evidence access](docs/evidence_storage.md).
+
+### Reproduce SPAN + bicubic on a laptop
+
+Hardware: Apple Silicon Mac with working PyTorch MPS; recorded run: M4, 16 GB,
+macOS 15.6.1. Use Python 3.11.18 with torch 2.15.0, NumPy 2.4.6, Pillow 13.0.0
+for the recorded inference environment. LPIPS runs separately on CPU with
+torch 2.5.1 / torchvision 0.20.1 / lpips 0.1.4 / NumPy 1.26.4 / Pillow 10.4.0.
+These are measured versions; a different environment is not the recorded run.
+
+Arrange a parent `PROJECT` directory containing this checkout named `team19`,
+`SPAN` at commit `c77a5917759f09e66fbc7124220c5afc5ee221e5`, the official
+[SPAN ×4/48-channel checkpoint](https://github.com/hongyuanyu/SPAN) at
+`span_unzipped/spanx4_ch48.pth`, and separate `.venv` / `.venv-metrics` environments.
+Checkpoint SHA256 is listed in Section 4. No weights or datasets are in this repo.
+From PROJECT:
+
+```sh
+# Download only the public frozen evaluation images (~39 MiB), then verify.
+.venv/bin/python -B team19/scripts/download_realsr_eval.py
+.venv/bin/python -B team19/scripts/download_realsr_eval.py --verify-only
+mkdir -p evaluation_runs
+RUN="$PWD/evaluation_runs/m4_new_run" # must not already exist
+.venv/bin/python -B team19/scripts/evaluate_span_full100.py --device mps --output "$RUN"
+.venv-metrics/bin/python -B team19/scripts/score_predictions.py --manifest team19/manifests/realsr_full100.json --data data/realsr_osediff --prediction "bicubic=$RUN/bicubic" --prediction "span=$RUN/span" --lpips-only --torch-cache "$PWD/.venv-metrics/torch-cache" --output "${RUN}_lpips"
+```
+
+Expected: 100 bicubic + 100 SPAN RGB PNGs, per-image/mean PSNR-Y and SSIM-Y,
+3,000 SPAN forward timings, hashes/environment/footprint, plus separate LPIPS
+per-image/summary/environment files. It fails if MPS is unavailable or a run path
+exists. First LPIPS use downloads pretrained AlexNet weights to the external cache;
+recorded hashes must match for equivalent scoring. See
+[setup and exact commands](docs/reproduction.md) and [metric definitions](docs/evaluation_protocol.md).
+
+### Run the full Colab comparison
+
+Use Google Colab with a **Tesla T4**, Google Drive mounted, internet for pinned
+packages/model downloads, and roughly 2–2.4 GB free Drive space for results/exports
+(extra retries need more). Models, environment and caches use temporary `/content`;
+Drive holds per-image evidence. The notebook reuses a compatible runtime or creates
+Python 3.10.22 / torch 2.0.1+cu117 from its recorded lock without changing laptop environments.
+
+First prepare the public data and local builder environment above (the SPAN
+checkpoint is needed only for the optional T4 add-on). From PROJECT build a
+fresh, matching notebook/input ZIP pair (the local builder needs Python, torch,
+NumPy and Pillow; no local GPU or OSEDiff inference):
+
+```sh
+mkdir -p evaluation_runs/colab_new
+.venv/bin/python -B team19/scripts/build_simple_colab.py --notebook evaluation_runs/colab_new/osediff.ipynb --zip evaluation_runs/colab_new/osediff_input.zip --report evaluation_runs/colab_new/preparation.json
+```
+
+Open that generated notebook in Colab/T4, choose a **new** experiment name, then:
+
+1. Run Setup A (Drive), B (upload matching input ZIP), C (environment), D (assets,
+   complete offline tokenizer/data/hash validation). Keep the new notebook with its matching ZIP.
+2. Run combined5 smoke: inference → HR scoring → export; inspect pruning/packing proof.
+3. Run combined5, combined10 and combined20 pilot10 cells, each inference → scoring → export.
+4. Run full100 original, packed INT8, pruned5/10/20 and combined5/10/20, one labeled
+   variant per inference cell. Each has its own scoring/export cells; download each
+   ZIP immediately. Save/copy verification and completion receipts happen after every image.
+5. Import the exported ZIPs locally and calculate CPU LPIPS with the separate
+   metrics environment; [detailed guide](docs/reproduction.md) gives commands.
+
+Expected per variant: 100 verified PNGs, 500 synchronized raw timings, compression,
+config/source/environment records, PSNR-Y/SSIM-Y and a downloadable export ZIP.
+Pilot variants have 10 images/50 timings. LPIPS is deliberately local, not a zero
+placeholder. Resume only the same matching configuration and verified saved files.
+For same-runtime SPAN T4 FP32/FP16, build the separate matching add-on and follow
+[the eight-cell guide](docs/span_t4_additive_reproduction.md); no package upgrades.
+The paired workflow integrates Farhan's pruning and Mary's weight packing without
+changing their original notebooks. [Full Colab details](docs/simple_colab_reproduction.md).
+
 ## 2. Repository Structure
 
 | Path | Description |
 |---|---|
 | `notebooks/` | Experimental and reproduction notebooks |
 | `pruning/` | Structured pruning and benchmarking scripts |
-| `scripts/` | Reserved for additional implementation scripts |
+| `scripts/` | Manifest-driven inference, scoring, auditing and bundle builders |
 | `results/` | Experimental results |
 | `results/quantization-metrics/` | FP16 baseline and INT8 quantization measurements |
 | `results/pruning-metrics/` | Structured pruning measurements |
@@ -35,7 +122,7 @@ as a lightweight comparison baseline.
 | `updated_test_osediff.py` | Modified inference script |
 | `upgraded-requirements.txt` | Updated environment dependencies |
 | `README.md` | Setup and reproduction instructions |
-| `Final_Report.pdf` | Final project report (pending) |
+| `Final_Report.pdf` | Approved final project report |
 
 ## 3. Environment and Dependencies
 
@@ -52,10 +139,11 @@ as a lightweight comparison baseline.
 
 ### Structured pruning and combined compression (Farhan)
 
-> [!NOTE]
-> TODO — Farhan: Document hardware, operating system,
-> Python version, PyTorch version, available memory,
-> and required dependencies.
+Historical pruning/combined demo records identify an RTX 5060 and torch
+`2.7.1+cu128`; see `results/pruning-metrics` and `results/combined-metrics`.
+Those baseline-agreement experiments are separate from the full100 Tesla T4
+paired-HR evaluation below. Its environment is Python 3.10.22, torch
+2.0.1+cu117, torchvision 0.15.2, NumPy 1.26.4 and Pillow 9.5.0.
 
 ### SPAN baseline and evaluation (Aisha)
 
@@ -109,10 +197,17 @@ Keep the external official architecture at `PROJECT/SPAN`, commit
 checkpoint using the [official SPAN model links](https://github.com/hongyuanyu/SPAN)
 and place it at `PROJECT/span_unzipped/spanx4_ch48.pth`. Evaluated checkpoint
 SHA256: `28fef8c6c845a0169afed9f9f566679990ef4c03fef9885298655fb5e4036402`.
-Weights/data are not redistributed in Git. OSEDiff asset setup remains in Mary's
-instructions below; the full100 continuation reuses already-present assets.
+Weights/data are not redistributed in Git. The current paired OSEDiff workflow
+validates compatible existing runtime assets or provisions its pinned environment
+and complete tokenizer assets. Models and caches stay under temporary `/content`;
+verified per-image predictions, timings and receipts are copied to Drive.
 
 ## 5. Implementation and Reproduction
+
+For the current paired workflow and fresh bundle commands start with
+[docs/reproduction.md](docs/reproduction.md). Sections 5.1–5.3 also preserve the
+teammates’ historical demo instructions; their sample/reference scopes differ
+from the full100 paired evaluation.
 
 ### 5.1 OSEDiff Baseline
 
@@ -187,14 +282,16 @@ laptop execution of this variant has not been established.
 
 ### 5.4 Combined Compression
 
-> [!NOTE]
-> TODO — Farhan
-
-- Notebook/script:
-- Compression configuration:
-- Execution instructions:
-- Expected output:
-- Implementation status:
+Historical implementation: [`notebooks/osediff_combined.ipynb`](notebooks/osediff_combined.ipynb);
+original demo measurements: [`results/combined-metrics/`](results/combined-metrics/).
+The shared paired workflow credits Farhan’s structural pruning and Mary’s weight
+packing, pinned at team commit `1768444c245a969334c80ff981fba32cc2a0b525`.
+Operation order is merge LoRA → structurally prune → pack weights → inference.
+The scale compatibility adapter preserves packing of all 216 selected layers,
+including pruned projections. INT8 stores per-output-channel weights with FP32
+scales and FP16 biases; weights are dequantized and cast for FP16 computation
+each forward. This is storage compression, not native INT8 arithmetic.
+Use the paired notebook linked below for the completed full100 protocol.
 
 ### 5.5 SPAN Baseline
 
@@ -208,7 +305,8 @@ From the external PROJECT directory containing `team19`, `SPAN`, data, weights
 and both environments, choose a fresh output path for every repeat:
 
 ```sh
-RUN="$PWD/team19/results/realsr_final100_repeat"
+RUN="$PWD/evaluation_runs/realsr_final100_repeat"
+mkdir -p "$PWD/evaluation_runs"
 .venv/bin/python -B team19/scripts/evaluate_span_full100.py --device mps --output "$RUN"
 .venv-metrics/bin/python -B team19/scripts/score_predictions.py   --manifest team19/manifests/realsr_full100.json --data data/realsr_osediff   --prediction "bicubic=$RUN/bicubic" --prediction "span=$RUN/span"   --lpips-only --torch-cache "$PWD/.venv-metrics/torch-cache" --output "${RUN}_lpips"
 ```
@@ -216,21 +314,16 @@ RUN="$PWD/team19/results/realsr_final100_repeat"
 Existing output directories cause failure rather than overwrite. The successful
 recorded run used `results/realsr_final100` and separate `results/realsr_final100_lpips`.
 Outputs include RGB PNGs, per-image quality, all raw timings, aggregates and
-source/checkpoint/environment hashes. See [exact commands](docs/full100_reproduction.md)
+source/checkpoint/environment hashes. See [exact commands](docs/reproduction.md)
 and [metric protocol](docs/evaluation_protocol.md). Pilot scripts/results remain separate.
 
-[`notebooks/osediff_full100_continuation.ipynb`](notebooks/osediff_full100_continuation.ipynb)
-is the independent Colab continuation. From TEAM, rebuild a matching notebook/input ZIP into fresh external paths:
-
-```sh
-../.venv/bin/python -B scripts/build_full100_colab.py --notebook ../osediff_full100_generated.ipynb --zip ../osediff_full100_input.zip --report ../osediff_full100_build.json
-```
-
-The generated notebook contains the regenerated ZIP's checksum; use that matching
-pair. Existing outputs are never replaced. Run its five code cells
-on the existing runtime: upload/preflight → smoke → variants → shared scoring →
-export. No model assets are downloaded again. Final100 OSEDiff and combined
-results are pending; syntax/configuration checks are not execution validation.
+The working OSEDiff reproduction path is
+[`osediff_simple_pilot10_full100.ipynb`](notebooks/osediff_simple_pilot10_full100.ipynb),
+with one variant per cell; see [instructions](docs/simple_colab_reproduction.md).
+The additive [SPAN T4 notebook](notebooks/span_t4_additive.ipynb) uses the current
+Colab environment without upgrades. Historical recovery paths are archived locally.
+See [evidence storage](docs/evidence_storage.md) for compact tables and private
+prediction-archive access. No private archive is advertised as publicly downloadable.
 
 ## 6. Evaluation and Benchmarking
 
@@ -266,42 +359,82 @@ Historical teammate scores versus an unpruned output remain separate from HR qua
 
 ### Efficiency and verification
 
-SPAN uses batch 1, FP32, `inference_mode`, 5 warm-ups and 30 measured forwards per
+M4 SPAN uses batch 1, FP32, `inference_mode`, 5 warm-ups and 30 measured forwards per
 image with MPS synchronization before/after each timing. Include existing
 repeated fusion; exclude loading, preprocessing, transfers, metrics and saving.
 Retain every timing and report median per image, then median of image medians.
 Full100 audit checked 200 PNGs, 3,000 timings and recomputed saved-output metrics.
 
 Logical tensor bytes count unique registered parameter/buffer objects
-(`numel*element_size`), separately from checkpoint file size. SPAN peak GPU memory
+(`numel*element_size`), separately from checkpoint file size. M4 SPAN peak GPU memory
 is unavailable; current allocation/RSS are not substitutes. T4 OSEDiff uses its
 documented FP16, 2-warm-up/5-forward protocol. Cross-device absolute latencies
 are descriptive, not controlled speedups.
 
 ## 7. Experimental Results
 
-> [!NOTE]
-> TODO — Everyone: Populate your respective measurements.
-> Report unavailable results as N/A and identify the
-> hardware used for each experiment.
+### Completed full100 paired-HR comparison
 
-| Model | Hardware | PSNR | SSIM | LPIPS |
-|---|---|---|---|---|
-| OSEDiff (matched FP16) | Tesla T4 | N/A | N/A | N/A |
-| Quantized OSEDiff | Tesla T4 | 44.19 (vs. FP16) | 0.9949 (vs. FP16) | N/A |
-| Pruned OSEDiff | TBD | — | — | — |
-| Combined Compression | TBD | — | — | — |
-| SPAN (final100, HR) | Apple M4 | 27.54182777 | 0.77360427 | 0.39145795 |
+Each row uses all 100 frozen RealSR pairs, saved RGB PNGs, arithmetic mean
+per-image PSNR-Y/SSIM-Y/LPIPS and the protocol in Section 6. Lower LPIPS is better.
+Latency is the median of per-image median forwards; N/A means unavailable.
 
-| Model | Latency (ms) | Memory (MiB) | Size (MiB) |
-|---|---|---|---|
-| OSEDiff (matched FP16) | 363.80 | 4065.70 | 2460.39 |
-| Quantized OSEDiff | 403.76 | 3773.70 | 2174.12 |
-| Pruned OSEDiff | — | — | — |
-| Combined Compression | — | — | — |
-| SPAN (final100, M4 FP32) | 10.168625 | N/A | 8.532440 |
+| Method | Hardware / precision | Pairs | PSNR-Y (dB) | SSIM-Y | LPIPS ↓ | Latency (ms) |
+|---|---|---:|---:|---:|---:|---:|
+| OSEDiff original | Tesla T4 / FP16 | 100 | 25.15209 | 0.734128 | 0.292003 | 400.183 |
+| OSEDiff packed_int8 | Tesla T4 / FP16 | 100 | 25.15893 | 0.735058 | 0.291943 | 426.189 |
+| OSEDiff pruned5 | Tesla T4 / FP16 | 100 | 24.88334 | 0.726645 | 0.288898 | 399.634 |
+| OSEDiff pruned10 | Tesla T4 / FP16 | 100 | 24.50303 | 0.717628 | 0.288616 | 406.202 |
+| OSEDiff pruned20 | Tesla T4 / FP16 | 100 | 24.25232 | 0.698285 | 0.308738 | 395.075 |
+| OSEDiff combined5 | Tesla T4 / FP16 | 100 | 24.88660 | 0.727406 | 0.288668 | 424.049 |
+| OSEDiff combined10 | Tesla T4 / FP16 | 100 | 24.50733 | 0.718452 | 0.288468 | 423.671 |
+| OSEDiff combined20 | Tesla T4 / FP16 | 100 | 24.26278 | 0.699273 | 0.308623 | 417.411 |
+| PIL bicubic | Apple M4 / RGB uint8 PIL | 100 | 27.11275 | 0.755504 | 0.456380 | N/A |
+| SPAN | Apple M4 / FP32 | 100 | 27.54183 | 0.773604 | 0.391458 | 10.169 |
+| SPAN | Tesla T4 / FP32 | 100 | 27.54183 | 0.773604 | 0.391458 | 14.742 |
+| SPAN | Tesla T4 / FP16 | 100 | 27.54061 | 0.773602 | 0.391667 | 14.810 |
 
-### OSEDiff quantization: controlled comparison (Tesla T4)
+| Method / hardware | Logical tensors (MiB) | Peak allocated (MiB) | Peak reserved (MiB) |
+|---|---:|---:|---:|
+| OSEDiff original / Tesla T4 FP16 | 2460.390 | 4052.178 | 4316.000 |
+| OSEDiff packed_int8 / Tesla T4 FP16 | 2174.115 | 3759.735 | 4026.000 |
+| OSEDiff pruned5 / Tesla T4 FP16 | 2446.200 | 4032.360 | 4310.000 |
+| OSEDiff pruned10 / Tesla T4 FP16 | 2432.011 | 4016.779 | 4298.000 |
+| OSEDiff pruned20 / Tesla T4 FP16 | 2403.633 | 3986.620 | 4264.000 |
+| OSEDiff combined5 / Tesla T4 FP16 | 2166.997 | 3752.203 | 4036.000 |
+| OSEDiff combined10 / Tesla T4 FP16 | 2159.878 | 3741.650 | 4010.000 |
+| OSEDiff combined20 / Tesla T4 FP16 | 2145.642 | 3730.682 | 4006.000 |
+| PIL bicubic / Apple M4 RGB uint8 PIL | N/A | N/A | N/A |
+| SPAN / Apple M4 FP32 | 8.532 | N/A | N/A |
+| SPAN / Tesla T4 FP32 | 8.532 | 69.063 | 86.000 |
+| SPAN / Tesla T4 FP16 | 4.266 | 35.198 | 48.000 |
+
+[Consolidated CSV](results/consolidated_quality_efficiency.csv) and
+[readable table](results/consolidated_quality_efficiency.md) retain exact values,
+source summaries, memory scopes and timing definitions. Original/packed OSEDiff
+latency is 400.183/426.189 ms: packing reduces model tensor storage by 11.64%
+while increasing latency about 6.5%, with nearly unchanged HR scores. Pruning
+reduces storage by 0.58–2.31%; combined compression by 11.92–12.79%. Both lower
+PSNR-Y/SSIM-Y; LPIPS changes little at 5–10% and is higher at 20%.
+
+T4 SPAN and OSEDiff latencies compare these measured implementations. SPAN times
+its network (including repeated weight fusion every forward); OSEDiff times text
+encoding, VAE and U-Net. OSEDiff allocator peaks include resident RAM caption-model
+weights; standalone SPAN peaks exclude OSEDiff/RAM. These pipeline and memory scopes
+prevent attributing the entire difference to architecture. SPAN FP32 versus
+OSEDiff FP16 is not matched precision; M4/T4 is not a controlled hardware comparison.
+SPAN FP32/FP16 use the same original 18,029,841-byte checkpoint; logical tensors
+are distinct from checkpoint size. SPAN M4 peak GPU memory is unavailable.
+
+All 800 full100 OSEDiff and 200 SPAN T4 predictions, 5,000 associated raw timings,
+configurations, compression metadata and saved-output metrics were audited.
+The separate M4 full100 evidence retains 3,000 SPAN timings. The earlier temporary
+Colab run was lost before scoring/export; its printed summaries are historical,
+not the final paired evidence. Completed reruns supply the tables above.
+
+### Historical single-image quantization: controlled comparison (Tesla T4)
+
+This historical demo has no paired HR and is not a full100 result.
 
 Recorded experimental results are available in
 [`results/quantization-metrics/`](results/quantization-metrics/).
@@ -350,17 +483,26 @@ table means logical tensors, not a minimal deployment checkpoint. No optimized
 deployment is claimed. PSNR improves on 95/100 and SSIM on 98/100 scenes, not universally.
 
 - [Final100 summary](results/realsr_final100/audited_summary.json), per-image
-  quality, PNGs, raw timings, environment and audit evidence remain together.
+  quality, raw timings, environment and audit evidence remain in Git; PNGs are
+  preserved in the private local archive described in [evidence storage](docs/evidence_storage.md).
 - [Separate LPIPS evidence](results/realsr_final100_lpips/).
 - [Pilot10 evidence](results/realsr_pilot10/) and OSEDiff/pruning pilot archives
   are kept separately.
-- **Final100 OSEDiff and combined results are pending**; pilot values and
-  preparation checks are not substitutes.
+- [Audited full100 OSEDiff and combined results](results/osediff_audited_quality_efficiency.csv)
+  are separate from pilot10. Both SPAN T4 FP32 and FP16 were imported and audited;
+  see [SPAN T4 evidence](results/span_t4_final100/). Combined pilot10 results remain
+  under `results/osediff_combined_pilot10`, distinct from all full100 means.
 
 ## 8. Final Report and Source Code
 
+The approved report is included below. LaTeX and private report drafts are kept
+outside this repository. The source ZIP link tracks **published main**, not
+uncommitted local changes. To build a ZIP of the reviewed local publication set,
+see [reproduction and source packaging](docs/reproduction.md).
+
 - [Download Final Project Report (PDF)](Final_Report.pdf)
 - [Download Source Code (ZIP)](https://github.com/mary26pz/CAP6411-Team19-FinalProject/archive/refs/heads/main.zip)
+- [Evaluation branch source ZIP](https://github.com/mary26pz/CAP6411-Team19-FinalProject/archive/refs/heads/aisha/evaluation.zip) — includes this checkpoint after publication; main remains separate.
 
 ## 9. References and Acknowledgments
 
@@ -375,8 +517,7 @@ deployment is claimed. PSNR improves on 95/100 and SSIM on 98/100 scenes, not un
 
 ### Structured pruning and combined compression (Farhan)
 
-> [!NOTE]
-> TODO — Farhan
+- [Team pruning and combined implementation](https://github.com/mary26pz/CAP6411-Team19-FinalProject/tree/1768444c245a969334c80ff981fba32cc2a0b525), with pinned source snapshots and licenses in `docs/persistent_sources/`.
 
 ### SPAN baseline and evaluation (Aisha)
 

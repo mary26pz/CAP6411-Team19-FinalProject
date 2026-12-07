@@ -1,0 +1,35 @@
+{
+  "sys_executable": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/.venv-metrics/bin/python",
+  "python": "3.11.18 (main, Oct 25 2026, 19:41:29) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 1,
+  "packages": {
+    "torch": "2.5.1",
+    "torchvision": "0.20.1",
+    "numpy": "1.26.4",
+    "pillow": "10.4.0",
+    "lpips": "0.1.4"
+  },
+  "shared_metrics_sha256": "87e449fe316b8aadd9e7250c01768cc3b9b40ee3c4109dc67845aa830a28688a",
+  "scorer_sha256": "9e8e793c33a70085358b97f9a24be23f3d89a6895ef6ecc084389a053ae3e9ba",
+  "lpips_protocol": {
+    "backbone": "pretrained AlexNet",
+    "version": "0.1",
+    "pretrained": true,
+    "eval": true,
+    "spatial": false,
+    "dtype": "float32",
+    "input": "RGB uint8 PNG -> float32 NCHW /255 *2 -1; normalize=False",
+    "crop": 0,
+    "resize": false,
+    "aggregation": "spatial=False learned channel weighting, spatial average at each feature layer, sum of layer distances; arithmetic mean across images",
+    "equivalence": "Explicit LPIPS protocol; exact PyIQA equivalence not asserted",
+    "weights_sha256": {
+      "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/.venv-metrics/lib/python3.11/site-packages/lpips/weights/v0.1/alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+      "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/.venv-metrics/torch-cache/checkpoints/alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+    }
+  },
+  "reference_environment_sha256": "ea9646e56fa90057c0cca3f0432e92c5a1c47b5b77fd54d2e1de902e5e720150",
+  "no_SR_inference_or_benchmarks": true
+}

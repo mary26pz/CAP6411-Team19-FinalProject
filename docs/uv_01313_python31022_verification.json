@@ -1,0 +1,13 @@
+{
+  "uv_version": "0.13.13",
+  "python_version": "3.10.22",
+  "python_request": "cpython-3.10.22-linux-x86_64-gnu",
+  "catalog_url": "https://raw.githubusercontent.com/astral-sh/uv/0.13.13/crates/uv-python-managed/download-metadata.json",
+  "catalog_sha256": "ceb01bdf95116b8d160e49e7ca9b59b15c3d814c0f4366a1d0896a3d9f6f0418",
+  "python_download_url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261009/cpython-3.10.22%2B20261009-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+  "python_archive_sha256": "caa66b308e10f35b8114054df7d927903f971f631cfa3237b84c40d5d5f35549",
+  "python_archive_bytes": 29319438,
+  "release_url": "https://github.com/astral-sh/python-build-standalone/releases/tag/20261009",
+  "uv_release_url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+  "verification": "Exact pinned uv catalog entry matches published GitHub release asset SHA256; no local interpreter/package installation or runtime execution."
+}

@@ -1,0 +1,45 @@
+{
+  "cohort": "full100",
+  "variant": "span_t4_fp16",
+  "pairs": 100,
+  "hardware": "Tesla T4",
+  "precision": "fp16",
+  "mean": {
+    "psnr_y_db": 27.540605182647706,
+    "ssim_y": 0.7736020382014935,
+    "lpips": 0.39166707687079905
+  },
+  "median_of_image_medians_ms": 14.810398500230804,
+  "raw_timings": 500,
+  "warmups_per_image": 2,
+  "measured_forwards_per_image": 5,
+  "peak_allocated_bytes": 36908032,
+  "peak_reserved_bytes": 50331648,
+  "footprint": {
+    "parameter_count": 2236728,
+    "parameter_bytes": 4473456,
+    "buffer_bytes": 0,
+    "unique_parameter_buffer_logical_bytes": 4473456,
+    "definition": "Unique registered parameter/buffer tensor objects, numel*element_size; excludes activations/allocator overhead/unregistered mean and fusion aliases; not peak memory."
+  },
+  "checkpoint_file_bytes": 18029841,
+  "timing_scope": "Standalone SPAN forward with repeated fusion; synchronization before/after; excludes loading/preprocessing/transfers/finite preflight/save/Drive/metrics",
+  "memory_scope": "Peak CUDA process allocator allocated/reserved during each forward, including SPAN/input/activations/fusion temporaries; no OSEDiff or RAM model in process. Not total GPU memory. Differs from OSEDiff pipeline peaks with RAM and diffusion/text/VAE resident.",
+  "comparison_limit": "FP32 SPAN versus FP16 OSEDiff is NOT precision matched; FP16 labels also do not prove identical internal arithmetic or pipeline scope.",
+  "saved_RGB_PNG_HR_scoring": true,
+  "lpips_identity_max_abs": 0.0,
+  "same_LPIPS_protocol_and_weights_as_previous_evidence": true,
+  "aggregate_local_minus_export": {
+    "psnr_y_db": 0.0,
+    "ssim_y": 0.0
+  },
+  "max_abs_per_image_local_minus_export": {
+    "psnr_y_db": 0,
+    "ssim_y": 2.220446049250313e-16
+  },
+  "missing_measurements": [],
+  "structural_audit_passed": true,
+  "archive_sha256": "1e510ee64c63f22497c6ff24cf811fa7af4d8b05266af8a6abe9229c2b1e1a52",
+  "model_independently_reconstructed": false,
+  "no_model_rerun": true
+}

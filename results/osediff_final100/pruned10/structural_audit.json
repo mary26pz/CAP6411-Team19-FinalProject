@@ -1,0 +1,20 @@
+{
+  "cohort": "full100",
+  "variant": "pruned10",
+  "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_pruned10_c07bf74f.zip",
+  "archive_sha256": "2aa0c17af4dc47dfd35b545ddfee3b190809be3acc1cb45c06ccb1fd9cb4bb1b",
+  "predictions": 100,
+  "timings": 500,
+  "median_of_image_medians_ms": 406.20231899993087,
+  "model_tensor_bytes": 2550148542,
+  "unet_tensor_bytes": 1702064520,
+  "peak_allocated_bytes": 4211898368,
+  "peak_reserved_bytes": 4506779648,
+  "packed_layers": 0,
+  "prompt_mismatches": [],
+  "errors": [],
+  "limitations": [
+    "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+  ],
+  "structural_audit_passed": true
+}

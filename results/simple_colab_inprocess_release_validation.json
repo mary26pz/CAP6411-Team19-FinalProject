@@ -1,0 +1,32 @@
+{
+  "limited_inprocess_checks_completed": true,
+  "native_child_cli_check": "FAILED / unresolved; see simple_colab_validation_failure.json",
+  "test_type": "CPU toy FFN + real HR identity PNG + explicitly synthetic TEST-ONLY timing records; no model inference",
+  "compression_checks": [
+    {
+      "ratio": 0.05,
+      "hidden": 96,
+      "packed_layers": 2
+    },
+    {
+      "ratio": 0.1,
+      "hidden": 96,
+      "packed_layers": 2
+    },
+    {
+      "ratio": 0.2,
+      "hidden": 96,
+      "packed_layers": 2
+    }
+  ],
+  "scale_linear_outputs_and_parameter_identities_unchanged": true,
+  "local_then_drive_copy_hashes_verified": true,
+  "new_process_completion_skip": true,
+  "config_drift_and_corrupt_image_rejected": true,
+  "unsealed_files_preserved": true,
+  "shared_score_identity_psnr": 80,
+  "shared_score_identity_ssim": 1,
+  "lpips_pending_not_zero": true,
+  "score_repeat_and_independent_variant_export": true,
+  "actual_colab_cuda_execution": false
+}

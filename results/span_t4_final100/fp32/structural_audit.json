@@ -1,0 +1,21 @@
+{
+  "precision": "fp32",
+  "passed": true,
+  "predictions": 100,
+  "raw_timings": 500,
+  "missing_measurements": [],
+  "source_hashes_verified": true,
+  "recorded_model_identity_matches_M4": true,
+  "model_independently_reconstructed": false,
+  "median_of_image_medians_ms": 14.741794500878314,
+  "peak_allocated_bytes": 72417792,
+  "peak_reserved_bytes": 90177536,
+  "environment_files": [
+    "environment_38267eff.json"
+  ],
+  "log_files": [
+    "fp32_score_7d87547a.log",
+    "fp32_ecccab3c.log"
+  ],
+  "no_inference": true
+}

@@ -1,0 +1,265 @@
+{
+  "exports": [
+    {
+      "cohort": "full100",
+      "variant": "original",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_original_d1cd61fd.zip",
+      "archive_sha256": "20cdc47ab7a1ee47a1104e23f784545d66daa5a01c6abff5156da5fc899b0f73",
+      "predictions": 100,
+      "timings": 500,
+      "median_of_image_medians_ms": 400.1827914999012,
+      "model_tensor_bytes": 2579905470,
+      "unet_tensor_bytes": 1731821448,
+      "peak_allocated_bytes": 4249016320,
+      "peak_reserved_bytes": 4525654016,
+      "packed_layers": 0,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "full100",
+      "variant": "packed_int8",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_packed_int8_e594183a.zip",
+      "archive_sha256": "c3fa3c28737861919f60dc74ca97c94c00f6c40a08ed9343053ccbf0ad457bdf",
+      "predictions": 100,
+      "timings": 500,
+      "median_of_image_medians_ms": 426.18857000024946,
+      "model_tensor_bytes": 2279724990,
+      "unet_tensor_bytes": 1431640968,
+      "peak_allocated_bytes": 3942368256,
+      "peak_reserved_bytes": 4221566976,
+      "packed_layers": 216,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "full100",
+      "variant": "pruned5",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_pruned5_e9b8b1c2.zip",
+      "archive_sha256": "e1b60e31c1653367e38c74ec330ce885b4b6903893a06f1d10524c8b1815fa97",
+      "predictions": 100,
+      "timings": 500,
+      "median_of_image_medians_ms": 399.6337069997935,
+      "model_tensor_bytes": 2565027006,
+      "unet_tensor_bytes": 1716942984,
+      "peak_allocated_bytes": 4228236288,
+      "peak_reserved_bytes": 4519362560,
+      "packed_layers": 0,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "full100",
+      "variant": "pruned10",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_pruned10_c07bf74f.zip",
+      "archive_sha256": "2aa0c17af4dc47dfd35b545ddfee3b190809be3acc1cb45c06ccb1fd9cb4bb1b",
+      "predictions": 100,
+      "timings": 500,
+      "median_of_image_medians_ms": 406.20231899993087,
+      "model_tensor_bytes": 2550148542,
+      "unet_tensor_bytes": 1702064520,
+      "peak_allocated_bytes": 4211898368,
+      "peak_reserved_bytes": 4506779648,
+      "packed_layers": 0,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "full100",
+      "variant": "pruned20",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_pruned20_cdb2a980.zip",
+      "archive_sha256": "54cba2a24d309d7ae862b54836fd88c30c9b35c278b8a07e47835d870c15a693",
+      "predictions": 100,
+      "timings": 500,
+      "median_of_image_medians_ms": 395.07525350018113,
+      "model_tensor_bytes": 2520391614,
+      "unet_tensor_bytes": 1672307592,
+      "peak_allocated_bytes": 4180273664,
+      "peak_reserved_bytes": 4471128064,
+      "packed_layers": 0,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "full100",
+      "variant": "combined5",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_combined5_0f35f09d.zip",
+      "archive_sha256": "ad71ecbcc9fd6e95c30d2d21392c89bbaaba305228a7f37a694ca31de50106b7",
+      "predictions": 100,
+      "timings": 500,
+      "median_of_image_medians_ms": 424.04874500016376,
+      "model_tensor_bytes": 2272260798,
+      "unet_tensor_bytes": 1424176776,
+      "peak_allocated_bytes": 3934469632,
+      "peak_reserved_bytes": 4232052736,
+      "packed_layers": 216,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "full100",
+      "variant": "combined10",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_combined10_336f0a13.zip",
+      "archive_sha256": "6d292817133e39580ad49c42e813af42ebceef8ecbb2bb6183cbd59fa61fa127",
+      "predictions": 100,
+      "timings": 500,
+      "median_of_image_medians_ms": 423.67113899990727,
+      "model_tensor_bytes": 2264796606,
+      "unet_tensor_bytes": 1416712584,
+      "peak_allocated_bytes": 3923404288,
+      "peak_reserved_bytes": 4204789760,
+      "packed_layers": 216,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "full100",
+      "variant": "combined20",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/full100_combined20_c3b6d32b.zip",
+      "archive_sha256": "96c4d5a76700dc3efcc57fc704fcb1c303a42f7a2682fded1b2562b76909dde4",
+      "predictions": 100,
+      "timings": 500,
+      "median_of_image_medians_ms": 417.410511000071,
+      "model_tensor_bytes": 2249868222,
+      "unet_tensor_bytes": 1401784200,
+      "peak_allocated_bytes": 3911903744,
+      "peak_reserved_bytes": 4200595456,
+      "packed_layers": 216,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "pilot10",
+      "variant": "combined5",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/pilot10_combined5_e221ddf1.zip",
+      "archive_sha256": "1f6bd0598dca5b78926f033f6709ed316e874af85ad7068d9335ea260a3be875",
+      "predictions": 10,
+      "timings": 50,
+      "median_of_image_medians_ms": 397.44555250013036,
+      "model_tensor_bytes": 2272260798,
+      "unet_tensor_bytes": 1424176776,
+      "peak_allocated_bytes": 3936566784,
+      "peak_reserved_bytes": 4229955584,
+      "packed_layers": 216,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "pilot10",
+      "variant": "combined10",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/pilot10_combined10_5cb980c0.zip",
+      "archive_sha256": "109215b3c42fc65a419b30be8f8c6021f335d8d454c8f6c62d3b78ac0c57f09b",
+      "predictions": 10,
+      "timings": 50,
+      "median_of_image_medians_ms": 394.9573305000058,
+      "model_tensor_bytes": 2264796606,
+      "unet_tensor_bytes": 1416712584,
+      "peak_allocated_bytes": 3923404288,
+      "peak_reserved_bytes": 4204789760,
+      "packed_layers": 216,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    },
+    {
+      "cohort": "pilot10",
+      "variant": "combined20",
+      "archive": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/pilot10_combined20_42179489.zip",
+      "archive_sha256": "6732f24234f8c3ade23bae0fe547cb65d29c775c37b046a500d0bd8de92daec2",
+      "predictions": 10,
+      "timings": 50,
+      "median_of_image_medians_ms": 390.62424550002106,
+      "model_tensor_bytes": 2249868222,
+      "unet_tensor_bytes": 1401784200,
+      "peak_allocated_bytes": 3911903744,
+      "peak_reserved_bytes": 4200595456,
+      "packed_layers": 216,
+      "prompt_mismatches": [],
+      "errors": [],
+      "limitations": [
+        "Recorded model-state SHA validated for format/consistency, not independently reconstructed without running/loading OSEDiff."
+      ],
+      "structural_audit_passed": true
+    }
+  ],
+  "totals": {
+    "full100_predictions": 800,
+    "full100_timings": 4000,
+    "combined_pilot_predictions": 30,
+    "combined_pilot_timings": 150
+  },
+  "same_experiment_config_across_all_exports": true,
+  "model_state_hashes": {
+    "original": {
+      "full100": "4ffc60c1cbc7940f5430e05baad797b04edbc2bbffb849f2835b5bb28ba5c7f1"
+    },
+    "packed_int8": {
+      "full100": "ec47e1e09beda790f91c180399917029e57e0780494f6638d91161fa2e5cbc9e"
+    },
+    "pruned5": {
+      "full100": "58be5171754cf23ffcb461446c87dfcd9ca2c6e6990d1aadfaac61a6e1f16a18"
+    },
+    "pruned10": {
+      "full100": "502e723a1ca62d1a1de6846f1e85c6e3b9882f207357baee98246317d0e0118b"
+    },
+    "pruned20": {
+      "full100": "3a30bbffb3887cf6e80abf81bd8a35f9d7d7874caf877276f24d5b133b2b2154"
+    },
+    "combined5": {
+      "full100": "a3a46921d40105f257dddf629caf4e1965c4431906e3b213f91ac375f9ad43cb",
+      "pilot10": "a3a46921d40105f257dddf629caf4e1965c4431906e3b213f91ac375f9ad43cb"
+    },
+    "combined10": {
+      "full100": "bc07c6ad4c957604b04872194b82e041fc5bc1feb3a0506e7f544ff132fe799f",
+      "pilot10": "bc07c6ad4c957604b04872194b82e041fc5bc1feb3a0506e7f544ff132fe799f"
+    },
+    "combined20": {
+      "full100": "67c85a7f7b2c74129f30ddcd87dbfac20efc73f6e9067846d81ba62ecb0628fc",
+      "pilot10": "67c85a7f7b2c74129f30ddcd87dbfac20efc73f6e9067846d81ba62ecb0628fc"
+    }
+  },
+  "all_structural_audits_passed": true,
+  "quality_recomputation": "pending",
+  "lpips": "pending",
+  "original_exports_preserved": true,
+  "no_inference_rerun": true
+}

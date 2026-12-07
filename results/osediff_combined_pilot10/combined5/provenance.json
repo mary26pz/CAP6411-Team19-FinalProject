@@ -1,0 +1,19 @@
+{
+  "case_id": "pilot10/combined5",
+  "snapshot_ids": {
+    "code": "executed_code_e507aa1b5307137c",
+    "runtime_source": "runtime_source_a1aa4e8a29f67821",
+    "experiment": "experiment_810fc7be3cf5b9b0",
+    "tokenizer": "tokenizer_validation_0fe734d0ecfe6233",
+    "environment": "run_environment_996e259a6b36c85d",
+    "metric_environment": "metric_environment_56653271c20c4bd6",
+    "executed_local_audit": "executed_audit_source_e8022333dfdfa51c"
+  },
+  "original_zip": {
+    "file_name": "pilot10_combined5_e221ddf1.zip",
+    "sha256": "1f6bd0598dca5b78926f033f6709ed316e874af85ad7068d9335ea260a3be875",
+    "bytes": 3568473
+  },
+  "public_download_url": null,
+  "availability": "Private local archive. Owner-supplied local access is required for PNG-level rescoring."
+}

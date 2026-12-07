@@ -1,0 +1,27 @@
+{
+  "cohort": "full100",
+  "variant": "original",
+  "pairs": 100,
+  "reference": "manifest-verified paired HR; reloaded saved RGB PNGs",
+  "mean": {
+    "psnr_y_db": 25.152092609405518,
+    "ssim_y": 0.734127834235913
+  },
+  "lpips": null,
+  "lpips_status": "Pending established isolated local CPU AlexNet-v0.1 evaluation; not zero",
+  "median_of_image_medians_ms": 400.1827914999012,
+  "model_tensor_bytes": 2579905470,
+  "unet_tensor_bytes": 1731821448,
+  "peak_allocated_bytes": 4249016320,
+  "peak_reserved_bytes": 4525654016,
+  "checkpoint_file_bytes": {
+    "ram_swin_large_14m.pth": 5625634877,
+    "DAPE.pth": 7194489,
+    "osediff.pkl": 20072053,
+    "sd21-base/text_encoder/model.safetensors": 1361597018,
+    "sd21-base/vae/diffusion_pytorch_model.safetensors": 334643276,
+    "sd21-base/unet/diffusion_pytorch_model.safetensors": 3463726498
+  },
+  "experiment_sha256": "b37544954a189c7e038b58fcc08e69bb0ad49ae61272b2105e717ff4f67c2a12",
+  "model_sha256": "3350b73a19e18727e35be7fe6170439bf9473493509952364b034dd98807b399"
+}

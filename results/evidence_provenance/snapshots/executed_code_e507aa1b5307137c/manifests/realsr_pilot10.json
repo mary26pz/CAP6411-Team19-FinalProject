@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "dataset_source": "https://github.com/cswry/OSEDiff/tree/cdd3b7b04850fa9bb7faf8f2187edd279cc96507/preset/datasets/benchmark_realsr",
+  "dataset_source_commit": "cdd3b7b04850fa9bb7faf8f2187edd279cc96507",
+  "data_root_relative_to_team": "../data/realsr_osediff",
+  "selection": "Exact filenames Canon_001_LR4.png through Canon_005_LR4.png and Nikon_001_LR4.png through Nikon_005_LR4.png; filename-based, no visual selection; no resizing or extra crops.",
+  "pairs": [
+    {
+      "scene_id": "Canon_001",
+      "filename": "Canon_001_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_001_LR4.png",
+        "sha256": "b1b946a84ed9117982021c74636d15edfa4c8516ef506953b9920feaf4a609a4",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_001_LR4.png",
+        "sha256": "93aa7efa55fa00d2162900c9c4609313558aec44a61901e90e3fe3b2b12180a4",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_002",
+      "filename": "Canon_002_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_002_LR4.png",
+        "sha256": "5cbb7137b945c6ca500fb22085df9f2633b96e8a687af40e7924bddf8f2c4288",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_002_LR4.png",
+        "sha256": "d20b3f5daad3a02b8e20e50cb3d57d3a05427e213f5ad774855a35756500f59b",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_003",
+      "filename": "Canon_003_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_003_LR4.png",
+        "sha256": "6686ca3ef952fdb40a3448785850fc742465be3872b5bfea7b8f58a90df6a405",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_003_LR4.png",
+        "sha256": "24b1a44234536a42f34f8bb5de2ce063bbfca60d14bb0e49e3339a4d41533671",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_004",
+      "filename": "Canon_004_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_004_LR4.png",
+        "sha256": "f0e768edd9f5619ac42ca7410604c034ea50e3fca4adb554369849604189ff3b",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_004_LR4.png",
+        "sha256": "2d2a4ce8bf6e76dd1647deb5fa3c507601415a4ab28858ec5519600f521ae250",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_005",
+      "filename": "Canon_005_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_005_LR4.png",
+        "sha256": "ca9c6e113256c86a121ff0ed11daa3bd982190998b9fd877dbdea80a6126d13b",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_005_LR4.png",
+        "sha256": "31b3811b5507e22a6a8507025afef1361fb32dd1edd834ed2374d35fbb4eceda",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_001",
+      "filename": "Nikon_001_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_001_LR4.png",
+        "sha256": "bf3c648f464cb51853daf1bf4efab3768500a045cb92212a6166d358a25fe5d2",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_001_LR4.png",
+        "sha256": "79a5b0731f9bdbd5c3506a713e04896bd51cc40c617255cf73820bd207c99acb",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_002",
+      "filename": "Nikon_002_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_002_LR4.png",
+        "sha256": "05508f23012d8856a5d942a39785e54876b983ae32cd1d9fa7dc3215a760a8e8",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_002_LR4.png",
+        "sha256": "313d4de595b939ca33790479b1c43e9ce5b70586f18db00b4e75bb22a3ffd9b2",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_003",
+      "filename": "Nikon_003_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_003_LR4.png",
+        "sha256": "5b3b294a0869e87183381142ba9fc41c303f8ec668860e73b2e0ea9cde8889b1",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_003_LR4.png",
+        "sha256": "41d9ec0f74885fcff58064d9851fd5ef5af758c2595ea9ef62aa81849b21c9a6",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_004",
+      "filename": "Nikon_004_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_004_LR4.png",
+        "sha256": "821b1a719d5100bda918272f1ba766f67881042469e753eedd3917feb2fa5162",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_004_LR4.png",
+        "sha256": "9d5a42c9e42e20462a72e27c377264bb22e6c49b0dca6c60efe48231491b5c3e",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_005",
+      "filename": "Nikon_005_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_005_LR4.png",
+        "sha256": "33be7a61036f17c9789434d6d1ef521174ce1d9e2c96a18ef8439fd50ff3a204",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_005_LR4.png",
+        "sha256": "94fbd2bc78cab5eb8d8e370d70aa5d5e0da9e798f402c0befadabd7a463c7863",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    }
+  ]
+}

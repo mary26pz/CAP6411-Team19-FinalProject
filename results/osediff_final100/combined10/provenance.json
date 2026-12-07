@@ -1,0 +1,19 @@
+{
+  "case_id": "full100/combined10",
+  "snapshot_ids": {
+    "code": "executed_code_e507aa1b5307137c",
+    "runtime_source": "runtime_source_a1aa4e8a29f67821",
+    "experiment": "experiment_810fc7be3cf5b9b0",
+    "tokenizer": "tokenizer_validation_0fe734d0ecfe6233",
+    "environment": "run_environment_996e259a6b36c85d",
+    "metric_environment": "metric_environment_56653271c20c4bd6",
+    "executed_local_audit": "executed_audit_source_e8022333dfdfa51c"
+  },
+  "original_zip": {
+    "file_name": "full100_combined10_336f0a13.zip",
+    "sha256": "6d292817133e39580ad49c42e813af42ebceef8ecbb2bb6183cbd59fa61fa127",
+    "bytes": 38037261
+  },
+  "public_download_url": null,
+  "availability": "Private local archive. Owner-supplied local access is required for PNG-level rescoring."
+}

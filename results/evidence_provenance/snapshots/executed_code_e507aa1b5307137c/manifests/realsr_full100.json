@@ -1,0 +1,2209 @@
+{
+  "schema_version": 1,
+  "dataset_source": "https://github.com/cswry/OSEDiff/tree/cdd3b7b04850fa9bb7faf8f2187edd279cc96507/preset/datasets/benchmark_realsr",
+  "dataset_source_commit": "cdd3b7b04850fa9bb7faf8f2187edd279cc96507",
+  "data_root_relative_to_team": "../data/realsr_osediff",
+  "selection": "All 100 OSEDiff-distributed RealSR test pairs, Canon_001..050 and Nikon_001..050, sorted exact filenames; no visual selection, resize, extra crop, or synthetic pairs.",
+  "pairs": [
+    {
+      "scene_id": "Canon_001",
+      "filename": "Canon_001_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_001_LR4.png",
+        "sha256": "b1b946a84ed9117982021c74636d15edfa4c8516ef506953b9920feaf4a609a4",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_001_LR4.png",
+        "sha256": "93aa7efa55fa00d2162900c9c4609313558aec44a61901e90e3fe3b2b12180a4",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_002",
+      "filename": "Canon_002_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_002_LR4.png",
+        "sha256": "5cbb7137b945c6ca500fb22085df9f2633b96e8a687af40e7924bddf8f2c4288",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_002_LR4.png",
+        "sha256": "d20b3f5daad3a02b8e20e50cb3d57d3a05427e213f5ad774855a35756500f59b",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_003",
+      "filename": "Canon_003_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_003_LR4.png",
+        "sha256": "6686ca3ef952fdb40a3448785850fc742465be3872b5bfea7b8f58a90df6a405",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_003_LR4.png",
+        "sha256": "24b1a44234536a42f34f8bb5de2ce063bbfca60d14bb0e49e3339a4d41533671",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_004",
+      "filename": "Canon_004_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_004_LR4.png",
+        "sha256": "f0e768edd9f5619ac42ca7410604c034ea50e3fca4adb554369849604189ff3b",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_004_LR4.png",
+        "sha256": "2d2a4ce8bf6e76dd1647deb5fa3c507601415a4ab28858ec5519600f521ae250",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_005",
+      "filename": "Canon_005_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_005_LR4.png",
+        "sha256": "ca9c6e113256c86a121ff0ed11daa3bd982190998b9fd877dbdea80a6126d13b",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_005_LR4.png",
+        "sha256": "31b3811b5507e22a6a8507025afef1361fb32dd1edd834ed2374d35fbb4eceda",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_006",
+      "filename": "Canon_006_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_006_LR4.png",
+        "sha256": "e37d73c156a3e3533f089bd26a3da6edcc91bb0319b1dfc4975d5a40dbaa81df",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_006_LR4.png",
+        "sha256": "482b52996c7bc76b51267a9be30837bd8c043abc3635cad2cfbe0f331f8af5ab",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_007",
+      "filename": "Canon_007_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_007_LR4.png",
+        "sha256": "7971bd418aee83998c4b6d4d95ad22eb5f8c2f99709a37f2bc8ed0c7fb84368c",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_007_LR4.png",
+        "sha256": "8c7da21b83493728fc133ce9ed7728f32e21cecb980f7986fa6440f49ae55665",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_008",
+      "filename": "Canon_008_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_008_LR4.png",
+        "sha256": "30e04c95b616380a46b17d1381cc47870505dd888837084c8188595aba112862",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_008_LR4.png",
+        "sha256": "c26b3365a876739f71485426e17f731b398f12935704a46bc59967064228e9b8",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_009",
+      "filename": "Canon_009_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_009_LR4.png",
+        "sha256": "23a207c1c20e8f73c7a2317b2b7053cf62cb4208b8cc894700e70bac69c4ccab",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_009_LR4.png",
+        "sha256": "78595ae2fc955ad62e695d8305947e5aa113559712f575ed3ea7199c51be30e0",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_010",
+      "filename": "Canon_010_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_010_LR4.png",
+        "sha256": "f58b229097379883124ab7f389375ac0ed75242a3342e1efc04e3f17fbda671f",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_010_LR4.png",
+        "sha256": "29be52bac2fcb73bab0979d566e0245feeb70a5e9388ea10e8124cb104c3b1f0",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_011",
+      "filename": "Canon_011_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_011_LR4.png",
+        "sha256": "2e2d871130d061f08fe10134388b42ba9fbe56647a4c924e7b01e9d4ff725de9",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_011_LR4.png",
+        "sha256": "7cbf32627e2272c1dd32d58dfa001cac6a89100cbe735971d43fd893f78bb542",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_012",
+      "filename": "Canon_012_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_012_LR4.png",
+        "sha256": "d7b3c428e8c4f76f159ca30dfe849a30233b446e3f93365650ad82cc98fa1677",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_012_LR4.png",
+        "sha256": "7f75e7ef9e36e77e1141e6c94e2aa29c87d02a0ada01a6fc4cdb5754e9a12f35",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_013",
+      "filename": "Canon_013_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_013_LR4.png",
+        "sha256": "4d97ebab7cd44d982876f5106003305588233fe97b240a1eeb22b2adbddbe798",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_013_LR4.png",
+        "sha256": "172ae05e6ee4248769df63023d0e1c8b595c2521939e7304e12c28da0000504c",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_014",
+      "filename": "Canon_014_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_014_LR4.png",
+        "sha256": "c34a8f4cb52921f0532fc6a52587ae3d12cda5f2709585b1e83cd8c281c0a29a",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_014_LR4.png",
+        "sha256": "f06d67d1ae45acd970d3eb376e34bcc97b449fd7ffd378132a1998d938b5b049",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_015",
+      "filename": "Canon_015_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_015_LR4.png",
+        "sha256": "b51887a257691cbb3d9a3ea9b92846fd177d9c1dfff87326a8f9eadeb5c85940",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_015_LR4.png",
+        "sha256": "3d43479e90d080590f6e5ff4a1f8fb47cd881bc110fcd57243dd30eb6424536a",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_016",
+      "filename": "Canon_016_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_016_LR4.png",
+        "sha256": "c08b4f023c8f5c339ad6faca83f38fdf7b46b66d691e7e0b08eb98cb5c4ae18d",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_016_LR4.png",
+        "sha256": "4f348756f7cb688af5dabe5e47570137714b8d9faae0cc8fd1a192da551fc915",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_017",
+      "filename": "Canon_017_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_017_LR4.png",
+        "sha256": "2f4b545cdbb27b6321af36d9c8f41aa9b5a6a202da36490f9503b734a5a1bfd5",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_017_LR4.png",
+        "sha256": "84253699276a2797200a4ca5dfc4b698786e3b9dfa7a8350de448840530aa5cd",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_018",
+      "filename": "Canon_018_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_018_LR4.png",
+        "sha256": "dfa04341e775cbf4928842f2f20d81dfd8a1143b69945b63eeb45e286622bb48",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_018_LR4.png",
+        "sha256": "cc477fe2b65693b4475409f4def0a89449e40e5e6b369c2dcceb1a3fd643df15",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_019",
+      "filename": "Canon_019_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_019_LR4.png",
+        "sha256": "b6a34cf02ef6ff6f88f2bf10de986f0479b03e2645c1a9edb9901a5bd4082c75",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_019_LR4.png",
+        "sha256": "3105a19eb69e125f1df3953848818ac9b4bfd7e427425223b4b9b325f294269f",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_020",
+      "filename": "Canon_020_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_020_LR4.png",
+        "sha256": "e6c5e4075cae05f9f28982ed11512add5093223b8707c03959401f85618e47d5",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_020_LR4.png",
+        "sha256": "e59e6a80946ca0a0802dd4fbd5ff6e36707bfd9e1c0f50db18f7ec943c2bdc28",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_021",
+      "filename": "Canon_021_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_021_LR4.png",
+        "sha256": "281f0d8159b6f78a288fe574377785486fc97b81c809b7309d3f7fdb34534c9e",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_021_LR4.png",
+        "sha256": "af712609baa14d9538e05d08f7ab8ebd43405fd141978842f8e7b25bdbc65ece",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_022",
+      "filename": "Canon_022_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_022_LR4.png",
+        "sha256": "56538ef3ecd458f1538fc06050591231197304596a991ff0f4d9d58f4cff0203",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_022_LR4.png",
+        "sha256": "15b6ed1dff2896e75a1373f85c9506d658a0b8da09a336e1ae067a30345c68ce",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_023",
+      "filename": "Canon_023_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_023_LR4.png",
+        "sha256": "d11f478c9393acc466f50d975379ab69b159fca1d606ffb673e1d0e13cefef79",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_023_LR4.png",
+        "sha256": "90dc65c93cb80e88c8d523c6202ab218ed01883b6a7e93323d79d0a07a3c95b5",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_024",
+      "filename": "Canon_024_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_024_LR4.png",
+        "sha256": "d6c6fa3053dcb62540021e8695bc8df3fa3b6dc6f756549bf8c68b9acb668266",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_024_LR4.png",
+        "sha256": "92bf1b1b82c484bd695dd024cdc360e0c458f786ec54e2b64e483e3848ed832e",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_025",
+      "filename": "Canon_025_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_025_LR4.png",
+        "sha256": "a554656d56cc355a4b0bed18c0815dfe10b3fe4c53b0891e3a24f315ba7ef313",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_025_LR4.png",
+        "sha256": "73bf50744ac49505a4470414b0382c314da66e1d544c6c62104b2d62cde29924",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_026",
+      "filename": "Canon_026_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_026_LR4.png",
+        "sha256": "a6f1b451cc6d802e3e67300830a275622fd17ce1e9c4424140a29e6534ff43fc",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_026_LR4.png",
+        "sha256": "c1ad078fb951a7a28b5e2fc3e2844afbe0bd635499f2313a6db77caea2791f08",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_027",
+      "filename": "Canon_027_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_027_LR4.png",
+        "sha256": "1dd784ad48f8b29e9c8804daaf3659a7d26286cda0e336bbcc97582d5a032a68",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_027_LR4.png",
+        "sha256": "de08852174da1b145203610b0bcc2b0f030ea202a6fe1418b0acfcb6a9cb8a8d",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_028",
+      "filename": "Canon_028_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_028_LR4.png",
+        "sha256": "75cede7c7c202251b8ca506cd9b0be839650d051628c426b85ee27d9bd123da4",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_028_LR4.png",
+        "sha256": "297139f382d4853f9a6642b2668c0eabfda2462e6f8692033e0c0fe68d9fc115",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_029",
+      "filename": "Canon_029_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_029_LR4.png",
+        "sha256": "5b422b77493c97f131bc09e646c6d1ed62a6a378dbdde4bba28d05a0fac4d085",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_029_LR4.png",
+        "sha256": "f62d8eb1623a72d84b1f240e50576110d5f89e8660e88dc26e6041ac97d0d26c",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_030",
+      "filename": "Canon_030_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_030_LR4.png",
+        "sha256": "cf1e712a559e09fb83a048252d160806573437c30cafe35bc0244d357930c33d",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_030_LR4.png",
+        "sha256": "b03815bf2fbe2357df7127f2359e69a050acc50d2394115c1433d7a9e96cff37",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_031",
+      "filename": "Canon_031_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_031_LR4.png",
+        "sha256": "ba6cccc6b3d4ea017264ed0ba5f65658e94e5911f13ab5b26d80a7d566812932",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_031_LR4.png",
+        "sha256": "cfbeab8bbea94cef6b55c424b88f7cd07f5a4b5e7fbb5cd8c522b92081ed489a",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_032",
+      "filename": "Canon_032_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_032_LR4.png",
+        "sha256": "6fb4fef052549959542d641b74084a7778de71d6f9a60b843d086a21cda93d36",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_032_LR4.png",
+        "sha256": "7f79cce10e1a8ec761b81426536b194f69c8f6be54cda776b192a02a79f46ef4",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_033",
+      "filename": "Canon_033_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_033_LR4.png",
+        "sha256": "d49e44c1cdae72720585ebc5f92fa0eb8013258f0e10449dc321377ab5bd166c",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_033_LR4.png",
+        "sha256": "f2783f097af998f7aaa3012398d45ccbec720878bd240858530401091ee7a40d",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_034",
+      "filename": "Canon_034_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_034_LR4.png",
+        "sha256": "93084dc721afb38942265b74550c4bd66a5ebcbe04985e2ae4f2a0b0b0c5ceb4",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_034_LR4.png",
+        "sha256": "9afd5f0b8dcfa9d317a243694418372d0357b1a268ecffe2fb986a28a9920612",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_035",
+      "filename": "Canon_035_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_035_LR4.png",
+        "sha256": "f45f7e41143a52e5d68ed0ff45418fe3d69195a57555736b3829ccf5d31ddc71",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_035_LR4.png",
+        "sha256": "caa2ef397dc15851c38508f7af414fa79d3b8ad92390d50253f7f63659f6d816",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_036",
+      "filename": "Canon_036_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_036_LR4.png",
+        "sha256": "41ccc9753a3ce521d503f0ae12ae252b281b4627530138580ea8e4823d4cf80e",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_036_LR4.png",
+        "sha256": "25ce7a60ebb956a3eda882a1b8ee41228184ef3cd9baf070d9267e7b35c66396",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_037",
+      "filename": "Canon_037_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_037_LR4.png",
+        "sha256": "6b0a4906ec7d46b0aa15b36d0564d0163f843a50dbfcc4d2fa5c992f3dd477a8",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_037_LR4.png",
+        "sha256": "60cb241ddeebcef2d9c67b2ef2ad42d63befc45fb6bbf1060b785eadc97c4480",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_038",
+      "filename": "Canon_038_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_038_LR4.png",
+        "sha256": "6ed03c6af6b3a9937ee35eaad37651fe9fb2330fe5ab7a1a3c4d74f47ae88831",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_038_LR4.png",
+        "sha256": "323847429b8b4eb13cf9d62a55782dfeffcc0bf66235ad477dff758e93bdd764",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_039",
+      "filename": "Canon_039_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_039_LR4.png",
+        "sha256": "9d3372c271bd52186da3a7eb686c8970aa01161efa1a95d8da882e8459b8d919",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_039_LR4.png",
+        "sha256": "ece026cac37665924753b4aed1519a6a1e4ba12bacb6f639dddb863a96a41783",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_040",
+      "filename": "Canon_040_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_040_LR4.png",
+        "sha256": "ee269d51ab5ac1ebf6556fca694387d9516654e2ddcd43df99a29fe26538df61",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_040_LR4.png",
+        "sha256": "3898f7575b5d4ad25ad1ab6ec11d71d9468376218cbe03471fde2945538d4252",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_041",
+      "filename": "Canon_041_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_041_LR4.png",
+        "sha256": "bf8e196fea692d63e55c594e5d8d3d867508215a942b213bb9404397ae8d7344",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_041_LR4.png",
+        "sha256": "c20a7b466eda8eb46db70ca6a290f444093ed0a1d4a119fb99568ac84354f0c3",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_042",
+      "filename": "Canon_042_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_042_LR4.png",
+        "sha256": "429d6a78d480137cabb12075ad4849a939d9017aa93498edb5e2280eaca94a96",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_042_LR4.png",
+        "sha256": "0fc50a100784c54d4d1a028dd4cfe1f2f94928c975c43825777ff84e3de693db",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_043",
+      "filename": "Canon_043_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_043_LR4.png",
+        "sha256": "27023dc27564c10f7036484fdb8295f32923f6794e785c7bfd9d7b7696930a0e",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_043_LR4.png",
+        "sha256": "7e588162b475bc259ab1d953e8df98a37bc35d139d20ec0747e7e501d7bf2772",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_044",
+      "filename": "Canon_044_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_044_LR4.png",
+        "sha256": "573e1a99d77f7f1c6d1b0d220bf4fb98ffef940963583fcae0cee398a073eac6",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_044_LR4.png",
+        "sha256": "1f4ca093c08de6223ce2513d7396db83463259457f825879aaf9a82dd1d40b3f",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_045",
+      "filename": "Canon_045_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_045_LR4.png",
+        "sha256": "ee4df460ee3de4c7ec80983b06959f741e4767c4c34cb226c48ab7e093b1ed2c",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_045_LR4.png",
+        "sha256": "8ad0b38ef5e509261522829cc3f29d141b3f26adaff044cf344435317c71fc4a",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_046",
+      "filename": "Canon_046_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_046_LR4.png",
+        "sha256": "8d11a743e61c7d23b27529342ec455ca6967d307ab7049094b0dd6f9b7f10a86",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_046_LR4.png",
+        "sha256": "da2bb7a0126785d78e98009c4b91b1164d22cd8459428ca423e99701a6d965a8",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_047",
+      "filename": "Canon_047_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_047_LR4.png",
+        "sha256": "de6eaab895567fc72a8e61acdb7943344dba91caf131f11d0b5a782cc7cec205",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_047_LR4.png",
+        "sha256": "0a6213871bd3d562b80ec927f5744a37286a00c5eb1f67aca2dd400b65a4c757",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_048",
+      "filename": "Canon_048_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_048_LR4.png",
+        "sha256": "d73c259668d30728968e797f73dfb3dbf50ce693d60e5ded18081ddee2de66cc",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_048_LR4.png",
+        "sha256": "b58b6a565909cd4088ae6807154116925e330ff82dda3138e211bcb68085b5b0",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_049",
+      "filename": "Canon_049_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_049_LR4.png",
+        "sha256": "2b2b06fb15b47eaf535613eb3a6edb844ec2d3656d0f7e33f0b27f0a3b45bdc5",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_049_LR4.png",
+        "sha256": "4111080ebeeb6907915fc1450da3a735e3e65cf0c1f793b2076a66cf8b6bfa16",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Canon_050",
+      "filename": "Canon_050_LR4.png",
+      "lr": {
+        "path": "test_LR/Canon_050_LR4.png",
+        "sha256": "0880f0c7ed1123528a56e32af85b7528c607f1537f47007cae48024ce0dcee5e",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Canon_050_LR4.png",
+        "sha256": "a1c8604150de306550f65dff6ebba5a4fff6fb9975a67a121bdb0e4c4ae7d590",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_001",
+      "filename": "Nikon_001_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_001_LR4.png",
+        "sha256": "bf3c648f464cb51853daf1bf4efab3768500a045cb92212a6166d358a25fe5d2",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_001_LR4.png",
+        "sha256": "79a5b0731f9bdbd5c3506a713e04896bd51cc40c617255cf73820bd207c99acb",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_002",
+      "filename": "Nikon_002_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_002_LR4.png",
+        "sha256": "05508f23012d8856a5d942a39785e54876b983ae32cd1d9fa7dc3215a760a8e8",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_002_LR4.png",
+        "sha256": "313d4de595b939ca33790479b1c43e9ce5b70586f18db00b4e75bb22a3ffd9b2",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_003",
+      "filename": "Nikon_003_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_003_LR4.png",
+        "sha256": "5b3b294a0869e87183381142ba9fc41c303f8ec668860e73b2e0ea9cde8889b1",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_003_LR4.png",
+        "sha256": "41d9ec0f74885fcff58064d9851fd5ef5af758c2595ea9ef62aa81849b21c9a6",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_004",
+      "filename": "Nikon_004_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_004_LR4.png",
+        "sha256": "821b1a719d5100bda918272f1ba766f67881042469e753eedd3917feb2fa5162",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_004_LR4.png",
+        "sha256": "9d5a42c9e42e20462a72e27c377264bb22e6c49b0dca6c60efe48231491b5c3e",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_005",
+      "filename": "Nikon_005_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_005_LR4.png",
+        "sha256": "33be7a61036f17c9789434d6d1ef521174ce1d9e2c96a18ef8439fd50ff3a204",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_005_LR4.png",
+        "sha256": "94fbd2bc78cab5eb8d8e370d70aa5d5e0da9e798f402c0befadabd7a463c7863",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_006",
+      "filename": "Nikon_006_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_006_LR4.png",
+        "sha256": "981e59e26ee36fc2aa0c1d50d4cd5be183706da5f636c967f3f5409e23b8079d",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_006_LR4.png",
+        "sha256": "166dbd1cd6b93d1b311618ab3880d428b2bf597c01418b955f55caaf16004a21",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_007",
+      "filename": "Nikon_007_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_007_LR4.png",
+        "sha256": "70f1455c64d91a8551e1306197b6447f58fdebb4d4f72d27929eccf9412f8987",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_007_LR4.png",
+        "sha256": "0189c569949927174a62c7985d61d9809b8fc65dab757862258ee931c7155e2d",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_008",
+      "filename": "Nikon_008_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_008_LR4.png",
+        "sha256": "655e0fe3322d85ec5c4c7160c720f38221e9c3437b259334352575ef07c399d8",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_008_LR4.png",
+        "sha256": "6f6347c1b0db035083d42f8d968b30a18f50fec39267c5a5c581d858dce6d759",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_009",
+      "filename": "Nikon_009_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_009_LR4.png",
+        "sha256": "38b531ea8d14942c2cc0e9e7f5cfc60658ffa5155c89ad794eb18394384aebad",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_009_LR4.png",
+        "sha256": "8e02463de3e7ae400a182247ce7515907b7fe93a670ea1d02b4cd182c1fc1947",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_010",
+      "filename": "Nikon_010_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_010_LR4.png",
+        "sha256": "00c8dec7da391d54b045d06bebb6d1edc1b973e63d5daccbaba162cb9e9c9052",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_010_LR4.png",
+        "sha256": "c76b80d659516d8729cdac5b01c0de45915d11af4386cdaed2cb7dba29b2a797",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_011",
+      "filename": "Nikon_011_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_011_LR4.png",
+        "sha256": "414746e14d4bab5b7810d68b51c7599aacbedba4771f382a3e7710691e00dd87",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_011_LR4.png",
+        "sha256": "77f48bd2cb18114af353f001573d9d4cae0bc4f69130a4c386d49391dffdd950",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_012",
+      "filename": "Nikon_012_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_012_LR4.png",
+        "sha256": "4bfe97d54ff700e45c60c7f43804122eef65cf633ee60e259af0a7926b24c8e1",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_012_LR4.png",
+        "sha256": "405f2d8eb4500f4ae285f4f35707644fd42f49a7fe5c13540178d5da333a6de3",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_013",
+      "filename": "Nikon_013_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_013_LR4.png",
+        "sha256": "2b351ce0578f13212f101d327ac3c4cdf7cccb49c30729b10807c151017ef6f4",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_013_LR4.png",
+        "sha256": "bc4a2f20fc832f092872bfeaf00a11d19b267cf63a1c82f2ee55efc9880bf98b",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_014",
+      "filename": "Nikon_014_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_014_LR4.png",
+        "sha256": "608d17c186e02742576431c1bacf374872908f8a493a73ab0bd32a1a27561020",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_014_LR4.png",
+        "sha256": "d41af860f0a08b66f326d8239ccf037af5871bfc5971f362ebce764d9daff1dd",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_015",
+      "filename": "Nikon_015_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_015_LR4.png",
+        "sha256": "4b6b3f88d05b3ec73aa7b461b13b64abcf2ee8fee6561b5e365a0c165f2a252a",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_015_LR4.png",
+        "sha256": "07aae08e9c60fe6a52753a85b78977dce353672336392428d3ba6a6382c2eb22",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_016",
+      "filename": "Nikon_016_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_016_LR4.png",
+        "sha256": "39bef55144b4d6cfb3eb27d21f0f6f86b36c10d2f10e01ae57471b828eed5a05",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_016_LR4.png",
+        "sha256": "b99a01e67f11471779dfb721f5a0f64277df936347d39a78d6a9d64174351001",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_017",
+      "filename": "Nikon_017_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_017_LR4.png",
+        "sha256": "74ef369d98f677ef1ba4ab1f63555f397949702adefb2746fee8b2ce919ada3c",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_017_LR4.png",
+        "sha256": "64d48b20c930257c62e1db85d5cc0d71834fc5a188620d240287fd8a2f8ef206",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_018",
+      "filename": "Nikon_018_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_018_LR4.png",
+        "sha256": "cf26906555cafda935deafb87660afb31428c9d72eef5e37c255aa08c14c5471",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_018_LR4.png",
+        "sha256": "9176a62df3815509733d4fa31e25892d0114c6e08424a4b87ef81145d68afccb",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_019",
+      "filename": "Nikon_019_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_019_LR4.png",
+        "sha256": "2df6942d358fc6fd061c4629e5f8337fad3a13808d2b0f220e8e1d02b64135db",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_019_LR4.png",
+        "sha256": "dd4f7273a6cf90e7685e02453fa81e4d3b7d19c26cf189bdc2f1ee162f823a3e",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_020",
+      "filename": "Nikon_020_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_020_LR4.png",
+        "sha256": "5b22933a805b3036ecdb8516781660d4f94b332e8eb8a5a14817955d0fa31de8",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_020_LR4.png",
+        "sha256": "777dd2ee0aa6fa2f4ca96ca1ebef06c734cda978f71deb910ddbbd632d0bdd9b",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_021",
+      "filename": "Nikon_021_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_021_LR4.png",
+        "sha256": "fe963572f7fb02231831e3209a1225d37c04aeb8bc469ce3d7f7894691d67397",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_021_LR4.png",
+        "sha256": "b8d455e36258d5faac68374c8345bbc9d18044a4787180045bf4cdafa2ff0d49",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_022",
+      "filename": "Nikon_022_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_022_LR4.png",
+        "sha256": "bc720644311a10ed573ecd1bda6d8c5d71b552589bb1cb17df21ea2e812b8945",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_022_LR4.png",
+        "sha256": "d4ea9d83b8a39cbec885f3bbc1b8c67519a25914a5bbc1ea1c41324a0b1a0ec0",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_023",
+      "filename": "Nikon_023_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_023_LR4.png",
+        "sha256": "03df42e687b9d1f9be6a3344834631e6d71c5b17ff3c233a627154cb5c7baaab",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_023_LR4.png",
+        "sha256": "ab12a3c2f2ed7ff0c14770e143f28fc8b23242f34708b85785af1113174a3218",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_024",
+      "filename": "Nikon_024_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_024_LR4.png",
+        "sha256": "85c438ab74c85af224bacb1d1789cc9c1542b543c0b6bc8de86904895fdce5d2",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_024_LR4.png",
+        "sha256": "4912ce44cc83bacd2ef238cee0cb7f879d90416a62d03e57af3053b637568d8e",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_025",
+      "filename": "Nikon_025_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_025_LR4.png",
+        "sha256": "06e9a12daaf7b9e283b4598e758f9ac09cec037251e8fd5e08a252505cdfc3d7",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_025_LR4.png",
+        "sha256": "0b873e7910c9ca9fc789bbcebf5e9944e5b483a83fd4f272a85a005bbdf19afe",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_026",
+      "filename": "Nikon_026_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_026_LR4.png",
+        "sha256": "e15b43695c1f2cc846a6057aae4b524362acc12a393cdfd464499ba728e48c43",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_026_LR4.png",
+        "sha256": "5033db6955304a7507ce816011b632d9fd2a14e8aa27fc30f01dc98fd4e04f00",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_027",
+      "filename": "Nikon_027_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_027_LR4.png",
+        "sha256": "73360b8792f28343e12c2bf206b5212eb299e3ea63bb61f5f4149dce0a64e722",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_027_LR4.png",
+        "sha256": "e777ffb657ceb5b5283678a06b4105f280dd7f5e11172ba6af6fb3fbd8780bc7",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_028",
+      "filename": "Nikon_028_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_028_LR4.png",
+        "sha256": "0a37e7eb7987a6008e53655fb00dddb1201a08b1649205c050e2b07c2830c7d4",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_028_LR4.png",
+        "sha256": "33a6fd5340b620a3d338a71027576e7b169680d4f9eb0b2e4c60c25c7c65825b",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_029",
+      "filename": "Nikon_029_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_029_LR4.png",
+        "sha256": "9152254d718c794d34b858a6991a10a3b45be8223dece0ca7d8d0cb6b0349c57",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_029_LR4.png",
+        "sha256": "a1a2e0f5501cea0a6fe5f3daa4d41858c3e0eb524ca24cc9feff64f1722878f5",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_030",
+      "filename": "Nikon_030_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_030_LR4.png",
+        "sha256": "89ee9421b8ceb21361866cee19704834312b9cd902eac6a2ad6704992751d218",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_030_LR4.png",
+        "sha256": "e53cfb712f28a595d47a6dbe2c0f0130c2ae9c9e70473c52568a67a0f5b3ad41",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_031",
+      "filename": "Nikon_031_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_031_LR4.png",
+        "sha256": "5b1f6084a9494864e0d5efdaa6a28fc44e44b69c91b916fe5b601e3ff7882500",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_031_LR4.png",
+        "sha256": "e8cba2fdce230a86b4c99ef993b6afa651bfd2fbfa71980eafe8c4f2b85fe804",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_032",
+      "filename": "Nikon_032_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_032_LR4.png",
+        "sha256": "ebf296d745288f5974deac12c4a06698839088ff36a29e4672dfa633b179ad09",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_032_LR4.png",
+        "sha256": "502197501772a3e66707f19c9b0b42a6b4973eac85834e6e23adb3677a29e373",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_033",
+      "filename": "Nikon_033_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_033_LR4.png",
+        "sha256": "579223c3d35a07224e582ddd27a3a4ccda500dfb442cb0af0a7462bfe1a2ec8e",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_033_LR4.png",
+        "sha256": "e5c584f1e1524aab34e733b8beea4c5cd9610b26a7d66ffcdf1ee78b422decf5",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_034",
+      "filename": "Nikon_034_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_034_LR4.png",
+        "sha256": "975f10332eb5f2d621fe3e0439318dcfdfbd136e416238c07dc5b529b31261da",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_034_LR4.png",
+        "sha256": "da3ef46314f51b224db66766e8f718b9697a54be310f72e700ed0aec062c235d",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_035",
+      "filename": "Nikon_035_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_035_LR4.png",
+        "sha256": "6f2d2da896058047bb573ae928d1b36d4efc50689aa20e473caf5e5f4ce83ced",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_035_LR4.png",
+        "sha256": "d24f8d376d712951497bb6cc4e50f8004a9e8a124b95972035e0ccf992a7a172",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_036",
+      "filename": "Nikon_036_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_036_LR4.png",
+        "sha256": "3d8568eb600ffcb149b8faba8bc306b65aef42b1b361585b8ee13d993f03dde7",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_036_LR4.png",
+        "sha256": "aa6718a566b6a2502f8229fbba37984cf6a259b72258929ef2fdb02cb01a69cf",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_037",
+      "filename": "Nikon_037_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_037_LR4.png",
+        "sha256": "0b0657942223f2c16880566eb873f97614728f55929f08009234ff05cb69fff8",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_037_LR4.png",
+        "sha256": "25f376d1618365f6ab378bda8ee2c785db3d2f54b969b11af79e0b8aa99d9cd4",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_038",
+      "filename": "Nikon_038_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_038_LR4.png",
+        "sha256": "fa33946991cf012da6a47ee16115ba77d9f1d96b069fd11a74c679192f5e18ca",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_038_LR4.png",
+        "sha256": "d184b709db043d63f10240adca622137f3b95f7e56cbda443da6f75b397fd715",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_039",
+      "filename": "Nikon_039_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_039_LR4.png",
+        "sha256": "8a10965cd9b338579453c4fa2a270593737ba530f897aae8050cbaee90a01cc8",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_039_LR4.png",
+        "sha256": "58c36df6369bd0058b15daef6235b66a092df495b70b6b8b0aa392c8900c98cf",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_040",
+      "filename": "Nikon_040_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_040_LR4.png",
+        "sha256": "bf17ee0dff8aca9d1979f95480bec0e9e1ae3fd69b8b48a42a0765927df0d4c7",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_040_LR4.png",
+        "sha256": "1724bd37cf656ddbfd3bc797d6ceed5e1ca3c1051a2e550d690a81d763d77ca3",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_041",
+      "filename": "Nikon_041_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_041_LR4.png",
+        "sha256": "f9db21a47e10b61660ee0d0f6f782f7f98de719f1e4d45a655c690b37bda67bd",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_041_LR4.png",
+        "sha256": "31520e3cc9ef7130e1254852188c4ef489ce65559f58677a401b9bcb5cb30489",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_042",
+      "filename": "Nikon_042_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_042_LR4.png",
+        "sha256": "85c41d87b5454288699a023982f6eb204cf0a0be9646384924d001d33ec5f71b",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_042_LR4.png",
+        "sha256": "79a47fe3c5c4689be26ea78dec2c3593e976416a4ac150d27ca74fab8e731588",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_043",
+      "filename": "Nikon_043_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_043_LR4.png",
+        "sha256": "57d871fb5f5e5089607c0d2e4a05086e66fa067b78ecf18c46da4af8a51edcaf",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_043_LR4.png",
+        "sha256": "f5318219adac374fe270e0501d9ccec19b556806670de11612b20a6d6800b37e",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_044",
+      "filename": "Nikon_044_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_044_LR4.png",
+        "sha256": "3fb2dcbcfcf9b9c664456021957cbe93a34225742a3dde375ad8e97d30fb91a8",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_044_LR4.png",
+        "sha256": "7bcd1afca3d4a2f53ce5ede6040c7abe4551323c549f056d6242bb043cc9d26a",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_045",
+      "filename": "Nikon_045_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_045_LR4.png",
+        "sha256": "50dd7009bf238aeea40a69038551df278ec3ad648d09d18010de6a5c8f067e6a",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_045_LR4.png",
+        "sha256": "e7902c6e3f7f2ab8af754d6045b136f7c664a8e364538b4b89d6abadb30b06ed",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_046",
+      "filename": "Nikon_046_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_046_LR4.png",
+        "sha256": "8f181e16ba76f105f47d0ec83cf28e69d8dc7cb912d4ae4fcdb3299743c10911",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_046_LR4.png",
+        "sha256": "9ccd969eb7af3b45e77462c248ed2cd0e781119d730a9308638478a14c909ee0",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_047",
+      "filename": "Nikon_047_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_047_LR4.png",
+        "sha256": "9fbdabf7eff2a2826e3728adaf99ef8ec4d6842c2c6d1f36da7f748bb1c20801",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_047_LR4.png",
+        "sha256": "440a25155ae85380470f5ee85d70ad327191b5e17dc43e83c2939188ff31b57e",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_048",
+      "filename": "Nikon_048_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_048_LR4.png",
+        "sha256": "9466232dfe3b665ad33de40a2cceebac9967a915cf023463edf8e3347cba1b8e",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_048_LR4.png",
+        "sha256": "5ffb473dd35186b7a07381515ebe29d4dfa43469f73eff3e1f8975208e40fab4",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_049",
+      "filename": "Nikon_049_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_049_LR4.png",
+        "sha256": "4f1fbab148de73a87352e0813a078a6f36d6102367920533c09ccce490a3cace",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_049_LR4.png",
+        "sha256": "ea6332f3f609a8a25ac47bd3fae44ff565e30029c2adad9a58eba2a22e093d65",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    },
+    {
+      "scene_id": "Nikon_050",
+      "filename": "Nikon_050_LR4.png",
+      "lr": {
+        "path": "test_LR/Nikon_050_LR4.png",
+        "sha256": "d242c94da55f71927a2eacf3e0d1a86ac0de94c5c6baa07dd8ce5a88d1d78d18",
+        "dimensions_wh": [
+          128,
+          128
+        ],
+        "mode": "RGB"
+      },
+      "hr": {
+        "path": "test_HR/Nikon_050_LR4.png",
+        "sha256": "36b47e7e5a7edfd2f3fb631d51af22138f4f15e0c2434ca58f2b126dc93a9793",
+        "dimensions_wh": [
+          512,
+          512
+        ],
+        "mode": "RGB"
+      }
+    }
+  ]
+}
