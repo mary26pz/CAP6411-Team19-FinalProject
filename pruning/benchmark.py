@@ -81,6 +81,7 @@ def run_pruning_benchmarks(
     warmup=2,
     repeats=5,
     seed=42,
+    combined=False,
 ):
     osediff_dir = Path(osediff_dir).resolve()
     python = osediff_dir / "osediff-venv" / "bin" / "python"
@@ -110,15 +111,17 @@ def run_pruning_benchmarks(
     if not input_files:
         raise FileNotFoundError(f"No PNG inputs found in {input_dir}")
 
-    results_dir = PROJECT_DIR / "results" / "pruning-metrics"
+    experiment_name = "combined" if combined else "pruning"
+    results_dir = PROJECT_DIR / "results" / f"{experiment_name}-metrics"
     results_dir.mkdir(parents=True, exist_ok=True)
     variant_metrics = []
     output_dirs = {}
 
     for percent, ratio in PRUNING_RATIOS.items():
-        output_dir = output_root / f"output_pruned_{percent}"
+        output_suffix = "combined" if combined else "pruned"
+        output_dir = output_root / f"output_{output_suffix}_{percent}"
         output_dir.mkdir(parents=True, exist_ok=True)
-        metrics_path = results_dir / f"pruned_{percent}_metrics.json"
+        metrics_path = results_dir / f"{experiment_name}_{percent}_metrics.json"
         metrics_path.unlink(missing_ok=True)
         quality_baseline_dir = output_dir if percent == 0 else output_dirs[0]
         command = [
@@ -161,6 +164,8 @@ def run_pruning_benchmarks(
             "--prune_ffn_alignment",
             "32",
         ]
+        if combined and percent > 0:
+            command.append("--quantize")
         start = time.perf_counter()
         subprocess.run(command, cwd=osediff_dir, check=True)
         elapsed_seconds = time.perf_counter() - start
@@ -169,7 +174,7 @@ def run_pruning_benchmarks(
         expected_outputs = {path.name for path in input_files}
         if actual_outputs != expected_outputs:
             raise RuntimeError(
-                f"Unexpected output files for {percent}% pruning: "
+                f"Unexpected output files for {percent}% {experiment_name}: "
                 f"expected {sorted(expected_outputs)}, got {sorted(actual_outputs)}"
             )
         data["pruning_percent"] = percent
@@ -213,7 +218,15 @@ def run_pruning_benchmarks(
         summary_rows.append(
             {
                 "pruning_percent": data["pruning_percent"],
-                "Pruning": f"{data['pruning_percent']}%",
+                "Pruning": (
+                    "0% FP16 baseline"
+                    if combined and data["pruning_percent"] == 0
+                    else (
+                        f"{data['pruning_percent']}% pruning + INT8"
+                        if combined
+                        else f"{data['pruning_percent']}%"
+                    )
+                ),
                 "Overall model size (MiB)": data["model_tensor_bytes"] / 2**20,
                 "U-Net size (MiB)": data["unet_tensor_bytes"] / 2**20,
                 "Peak allocated GPU memory (MiB)": max(
@@ -296,3 +309,18 @@ def run_pruning_benchmarks(
         json.dump(variant_metrics, metrics_file, indent=2)
 
     return summary, quality, results_dir
+
+
+def run_combined_benchmarks(
+    osediff_dir,
+    warmup=2,
+    repeats=5,
+    seed=42,
+):
+    return run_pruning_benchmarks(
+        osediff_dir,
+        warmup=warmup,
+        repeats=repeats,
+        seed=seed,
+        combined=True,
+    )

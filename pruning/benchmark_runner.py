@@ -19,6 +19,7 @@ from PIL import Image
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_DIR))
 import updated_osediff as model_module
+from quantization.weight_packing import pack_unet
 
 
 def tensor_bytes(module):
@@ -40,6 +41,7 @@ def load_image_tensor(path, device):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--ratio", type=float, required=True)
+    parser.add_argument("--quantize", action="store_true")
     parser.add_argument("--metrics", type=Path, required=True)
     parser.add_argument("--warmup", type=int, required=True)
     parser.add_argument("--repeats", type=int, required=True)
@@ -76,6 +78,10 @@ def main():
             seed_all()
             super().__init__(model_args)
             self.eval()
+            if args.quantize:
+                with torch.no_grad():
+                    metrics["quantization"] = pack_unet(self.unet)
+                self.unet.eval()
             metrics["model_tensor_bytes"] = tensor_bytes(self)
             metrics["unet_tensor_bytes"] = tensor_bytes(self.unet)
 
