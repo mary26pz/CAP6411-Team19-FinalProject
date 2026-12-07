@@ -1,0 +1,20 @@
+{
+  "checkpoint_commit": "a97603b1fddb531cb79239f5a57576b949bde7b2",
+  "merge_commit": "4c423f05301dfece3c7e5fd81e48677b414b2ed8",
+  "checkpoint_full": "a97603b1fddb531cb79239f5a57576b949bde7b2",
+  "fetched_main": "6fd717a88fb4faba425347b5bab71ab235e547cb",
+  "combine_branch": "306d66d5a0b097b51d3d286b43d6d0be3709c6d8",
+  "quantization_module_branch": "75d9eb25e15207f59a4be48265a3e87f65c97240",
+  "pr1": "merged",
+  "pr2": "merged",
+  "combined_pr": "none returned by API at inspection",
+  "quantization_results_directory": "results/quantization-metrics",
+  "active_moved_path_reference_check": "No active old-root results/baseline_metrics.json/int8_metrics.json/efficiency.csv/quality.csv references found in README, scripts or notebook sources.",
+  "full100_outputs": "results/realsr_final100",
+  "lpips_outputs": "results/realsr_final100_lpips",
+  "no_push": true,
+  "initial_merge_commit": "abe11d6da386d704afe55b9a10f86fe17b63006b",
+  "pr3": "merged",
+  "combine3_branch": "6fd717a88fb4faba425347b5bab71ab235e547cb",
+  "combine3_review": "Identical to current main at inspection; no combined implementation or PR. Quantization module merged via PR#3."
+}

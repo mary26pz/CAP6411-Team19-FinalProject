@@ -1,0 +1,66 @@
+[
+  {
+    "case": "random",
+    "actual": {
+      "psnr_y_db": 31.790782928466797,
+      "ssim_y": 0.9877374626275499,
+      "lpips": null
+    },
+    "reference": {
+      "psnr_y_db": 31.790782928466797,
+      "ssim_y": 0.9877374626275499
+    },
+    "absolute_error": {
+      "psnr_y_db": 0.0,
+      "ssim_y": 0.0
+    }
+  },
+  {
+    "case": "identity",
+    "actual": {
+      "psnr_y_db": 80.0,
+      "ssim_y": 1.0,
+      "lpips": null
+    },
+    "reference": {
+      "psnr_y_db": 80.0,
+      "ssim_y": 1.0
+    },
+    "absolute_error": {
+      "psnr_y_db": 0.0,
+      "ssim_y": 0.0
+    }
+  },
+  {
+    "case": "black_white",
+    "actual": {
+      "psnr_y_db": 1.3219220638275146,
+      "ssim_y": 0.13564251174590797,
+      "lpips": null
+    },
+    "reference": {
+      "psnr_y_db": 1.3219220638275146,
+      "ssim_y": 0.13564251174590797
+    },
+    "absolute_error": {
+      "psnr_y_db": 0.0,
+      "ssim_y": 0.0
+    }
+  },
+  {
+    "case": "real_bicubic_pair",
+    "actual": {
+      "psnr_y_db": 28.03380584716797,
+      "ssim_y": 0.853291716039762,
+      "lpips": null
+    },
+    "reference": {
+      "psnr_y_db": 28.03380584716797,
+      "ssim_y": 0.853291716039762
+    },
+    "absolute_error": {
+      "psnr_y_db": 0.0,
+      "ssim_y": 0.0
+    }
+  }
+]

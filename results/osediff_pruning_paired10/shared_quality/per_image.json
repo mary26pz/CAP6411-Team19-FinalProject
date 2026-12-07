@@ -1,0 +1,302 @@
+[
+  {
+    "filename": "Canon_001_LR4.png",
+    "hr_sha256": "93aa7efa55fa00d2162900c9c4609313558aec44a61901e90e3fe3b2b12180a4",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 25.793949127197266,
+        "ssim_y": 0.8511852857609541,
+        "lpips": null,
+        "prediction_sha256": "d35ccfb8896697d2dadb1441cf6bae562fba681cb85f238ca72a83ae3931b2f3"
+      },
+      "pruned_5": {
+        "psnr_y_db": 26.04698944091797,
+        "ssim_y": 0.8521039685409681,
+        "lpips": null,
+        "prediction_sha256": "8c8a8f9fa3e1abd05580afc25ad28e0488672c93cc522f916c75ae8e654be38c"
+      },
+      "pruned_10": {
+        "psnr_y_db": 25.945880889892578,
+        "ssim_y": 0.8425127413413133,
+        "lpips": null,
+        "prediction_sha256": "1cd2ccfb5da1c8c1899917f56d33f1bce46123eb5e83e8d1c5423997d86f65eb"
+      },
+      "pruned_20": {
+        "psnr_y_db": 25.58574676513672,
+        "ssim_y": 0.8328067022449042,
+        "lpips": null,
+        "prediction_sha256": "6ff9c0cc7c65fae25367b80642547844067172ef32a3ef18fe58554cfaac4595"
+      }
+    }
+  },
+  {
+    "filename": "Canon_002_LR4.png",
+    "hr_sha256": "d20b3f5daad3a02b8e20e50cb3d57d3a05427e213f5ad774855a35756500f59b",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 24.04581069946289,
+        "ssim_y": 0.7351389246738176,
+        "lpips": null,
+        "prediction_sha256": "d553cc1bad5fc1d230d50cf69e8bf9a07518625234f2173f86d7f6b793166239"
+      },
+      "pruned_5": {
+        "psnr_y_db": 23.825275421142578,
+        "ssim_y": 0.7198532943116642,
+        "lpips": null,
+        "prediction_sha256": "b27728d6790a3ca5218d220d811cc330205453146fdca3f7aba901c4cec5c532"
+      },
+      "pruned_10": {
+        "psnr_y_db": 23.559825897216797,
+        "ssim_y": 0.7104059952563647,
+        "lpips": null,
+        "prediction_sha256": "11e7768c91620ab9a5cbe00b791c6feb42b3f90e5e97fd9777b419d84b2a91f4"
+      },
+      "pruned_20": {
+        "psnr_y_db": 22.814254760742188,
+        "ssim_y": 0.6673045522116423,
+        "lpips": null,
+        "prediction_sha256": "7d295974b1df2e3b77126b95717a5a37f325bd4dcc1dbaedc37b4adbdb28848e"
+      }
+    }
+  },
+  {
+    "filename": "Canon_003_LR4.png",
+    "hr_sha256": "24b1a44234536a42f34f8bb5de2ce063bbfca60d14bb0e49e3339a4d41533671",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 23.225078582763672,
+        "ssim_y": 0.8559598846342346,
+        "lpips": null,
+        "prediction_sha256": "5b25d944395fe3e53b7d7fa94f79a7ff2ff1d7de1778477a6bf773a5d128e31c"
+      },
+      "pruned_5": {
+        "psnr_y_db": 23.040687561035156,
+        "ssim_y": 0.851564176875857,
+        "lpips": null,
+        "prediction_sha256": "6e8fef22cda7746ae6e8044f1947d6aa96105d60fb1fa089f502a678e98c4e9d"
+      },
+      "pruned_10": {
+        "psnr_y_db": 22.999723434448242,
+        "ssim_y": 0.8463707133068961,
+        "lpips": null,
+        "prediction_sha256": "513ffc508cebd27d9b7704f4f6b558d24e86ad54b24718a37566d3cd9b0f181a"
+      },
+      "pruned_20": {
+        "psnr_y_db": 22.545215606689453,
+        "ssim_y": 0.8373841141541801,
+        "lpips": null,
+        "prediction_sha256": "33f26768418381421d0469c0cfd7f50944bdfad7edbfc0afda184f96c91ec8e4"
+      }
+    }
+  },
+  {
+    "filename": "Canon_004_LR4.png",
+    "hr_sha256": "2d2a4ce8bf6e76dd1647deb5fa3c507601415a4ab28858ec5519600f521ae250",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 27.958656311035156,
+        "ssim_y": 0.9203188770271727,
+        "lpips": null,
+        "prediction_sha256": "2c81be0c91ce66b5061fee2332257eb6c1aaeb939810409bd372648ffca80f54"
+      },
+      "pruned_5": {
+        "psnr_y_db": 27.509565353393555,
+        "ssim_y": 0.9096725867630358,
+        "lpips": null,
+        "prediction_sha256": "66244adf52cf965c5ebc9a8b41d5c41dc1eb2c82addde8589a16355d41742398"
+      },
+      "pruned_10": {
+        "psnr_y_db": 27.27918243408203,
+        "ssim_y": 0.906912705780381,
+        "lpips": null,
+        "prediction_sha256": "e513bf5cda5ea8c8056b3bf35a7dccc3842c0fdad0457b843a49f2a18e0dd19c"
+      },
+      "pruned_20": {
+        "psnr_y_db": 26.391132354736328,
+        "ssim_y": 0.8920920299442444,
+        "lpips": null,
+        "prediction_sha256": "1b0caf01bf736e63ee4c6c007a081e5b8536128dd4de69de67c630dca70ac049"
+      }
+    }
+  },
+  {
+    "filename": "Canon_005_LR4.png",
+    "hr_sha256": "31b3811b5507e22a6a8507025afef1361fb32dd1edd834ed2374d35fbb4eceda",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 26.75830078125,
+        "ssim_y": 0.8285693576712112,
+        "lpips": null,
+        "prediction_sha256": "91e1ebfcc8e3ec978e2d62d518073ee12624bcceaabb33678c5082c7e897ece7"
+      },
+      "pruned_5": {
+        "psnr_y_db": 26.63128662109375,
+        "ssim_y": 0.8271109076917287,
+        "lpips": null,
+        "prediction_sha256": "432117b31fc471d3c7d42ebb88a6b6b01dac43b4e9770590c402c39d6b91f360"
+      },
+      "pruned_10": {
+        "psnr_y_db": 26.23757553100586,
+        "ssim_y": 0.8191276820746491,
+        "lpips": null,
+        "prediction_sha256": "e7df00f5a1692a4c7810fca8c39222a795893fca6baa2588f70c240f0050a1b6"
+      },
+      "pruned_20": {
+        "psnr_y_db": 26.045808792114258,
+        "ssim_y": 0.8112899428127748,
+        "lpips": null,
+        "prediction_sha256": "857eb80283f89c61d05a101de4119ee8e6985ddae49f9a77e4a375601f21d291"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_001_LR4.png",
+    "hr_sha256": "79a5b0731f9bdbd5c3506a713e04896bd51cc40c617255cf73820bd207c99acb",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 22.736738204956055,
+        "ssim_y": 0.8206299674384888,
+        "lpips": null,
+        "prediction_sha256": "b338cfbe8e7fe62feb0b393a274fa2ee60447fa8212d05ae12a4bcd276c02e35"
+      },
+      "pruned_5": {
+        "psnr_y_db": 22.345516204833984,
+        "ssim_y": 0.8093180729400699,
+        "lpips": null,
+        "prediction_sha256": "0aff8750f0957f7d18f003ef8b367118edc4ee85c63f3b09a0a2c6280c69dbe9"
+      },
+      "pruned_10": {
+        "psnr_y_db": 22.270160675048828,
+        "ssim_y": 0.8075970650872323,
+        "lpips": null,
+        "prediction_sha256": "93518d2004dfb0e8639c9af1db2072ec1aec32be8ce0b01737b1de26ac8391f7"
+      },
+      "pruned_20": {
+        "psnr_y_db": 21.468624114990234,
+        "ssim_y": 0.7875822893572725,
+        "lpips": null,
+        "prediction_sha256": "a6c1db7f96e18b5f27e5ea746df7b23d4ce8e2504f4f0954a5fa35c7c08e73b7"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_002_LR4.png",
+    "hr_sha256": "313d4de595b939ca33790479b1c43e9ce5b70586f18db00b4e75bb22a3ffd9b2",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 25.77876091003418,
+        "ssim_y": 0.8666701423886011,
+        "lpips": null,
+        "prediction_sha256": "abe78b713e74d4c38d3c3cee663c3d59df0d73132bc08028a6bcee098e84b3f0"
+      },
+      "pruned_5": {
+        "psnr_y_db": 25.66084861755371,
+        "ssim_y": 0.862706749681143,
+        "lpips": null,
+        "prediction_sha256": "d1281e985b68b732bd74312419037e67f22606f319d5671f46b1e389e05ef5e1"
+      },
+      "pruned_10": {
+        "psnr_y_db": 25.348012924194336,
+        "ssim_y": 0.8542637437689745,
+        "lpips": null,
+        "prediction_sha256": "5ee3d5297328b44be9519adc638837bfa49d6b7b0390df376e2ee568f4226145"
+      },
+      "pruned_20": {
+        "psnr_y_db": 25.154712677001953,
+        "ssim_y": 0.8483559666868847,
+        "lpips": null,
+        "prediction_sha256": "106df9c6c81e709be7a3a2381e53a7be7f703c3943007513e8b97438d7f77471"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_003_LR4.png",
+    "hr_sha256": "41d9ec0f74885fcff58064d9851fd5ef5af758c2595ea9ef62aa81849b21c9a6",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 21.91328239440918,
+        "ssim_y": 0.8398197963745404,
+        "lpips": null,
+        "prediction_sha256": "a9f24c8bdb6cca179a117e36491d9d1c9640a4dae26002d72f5e15d534e06f7a"
+      },
+      "pruned_5": {
+        "psnr_y_db": 21.791996002197266,
+        "ssim_y": 0.8359164713680483,
+        "lpips": null,
+        "prediction_sha256": "8bd2dd0688bf47dd248906f97c66a8d476abc872fc71b34cae4566448a7cf7f3"
+      },
+      "pruned_10": {
+        "psnr_y_db": 21.401330947875977,
+        "ssim_y": 0.8327114884923199,
+        "lpips": null,
+        "prediction_sha256": "c315da49744be7064eddf23bb73924d9786d1314ff13481d6f7dd5d2ae304663"
+      },
+      "pruned_20": {
+        "psnr_y_db": 21.271686553955078,
+        "ssim_y": 0.8257587578582527,
+        "lpips": null,
+        "prediction_sha256": "2de018cb23f99d653caa50e24d964c70905f17a34d6a1d6523beab3b0dda82cd"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_004_LR4.png",
+    "hr_sha256": "9d5a42c9e42e20462a72e27c377264bb22e6c49b0dca6c60efe48231491b5c3e",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 25.875621795654297,
+        "ssim_y": 0.8489712862245142,
+        "lpips": null,
+        "prediction_sha256": "a0f67dbe5b68b0bf9a310423acc854ada2585119f64b26025da1889e1d66fed3"
+      },
+      "pruned_5": {
+        "psnr_y_db": 25.643409729003906,
+        "ssim_y": 0.8354226620599596,
+        "lpips": null,
+        "prediction_sha256": "ad972303d52f582b6ed12a1e627835d1e9a147fc31e847f43cafdb676f415c86"
+      },
+      "pruned_10": {
+        "psnr_y_db": 24.925670623779297,
+        "ssim_y": 0.8268658058356642,
+        "lpips": null,
+        "prediction_sha256": "77c337d75d85e04fe76b015d048ad06c5e4e204c6a409f325ff2bca96ca41dbd"
+      },
+      "pruned_20": {
+        "psnr_y_db": 24.336139678955078,
+        "ssim_y": 0.7982452007130758,
+        "lpips": null,
+        "prediction_sha256": "c4d6c38a2a0c329fb412e7fbf147c9ed3e9a8e0237a2ce88cc3187278be3ce02"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_005_LR4.png",
+    "hr_sha256": "94fbd2bc78cab5eb8d8e370d70aa5d5e0da9e798f402c0befadabd7a463c7863",
+    "methods": {
+      "pruned_0": {
+        "psnr_y_db": 23.25547218322754,
+        "ssim_y": 0.6067005915031447,
+        "lpips": null,
+        "prediction_sha256": "c633e5c2e70f6ac3e3138a46868848c3f6caefd28701914645d0f5a1b9902def"
+      },
+      "pruned_5": {
+        "psnr_y_db": 23.138551712036133,
+        "ssim_y": 0.607265804167712,
+        "lpips": null,
+        "prediction_sha256": "b2e6663a364e718c0ca787a3cad439463701a65d6c12a826807f51098c06a8a0"
+      },
+      "pruned_10": {
+        "psnr_y_db": 22.7677001953125,
+        "ssim_y": 0.586302955260612,
+        "lpips": null,
+        "prediction_sha256": "3c398a74c91b9cc4e4791773806669bdee0118b329d701971dd2525cc10acc56"
+      },
+      "pruned_20": {
+        "psnr_y_db": 22.236488342285156,
+        "ssim_y": 0.556904169419012,
+        "lpips": null,
+        "prediction_sha256": "b02da7e642e878345333ce20570b6be857e6f5550e10632a3bba163405172c4c"
+      }
+    }
+  }
+]

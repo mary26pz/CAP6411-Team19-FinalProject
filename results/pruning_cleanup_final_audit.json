@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "original_history_sha256": "dbb54c0353e024fae7992ea8ab5faf412f7acf64ca06d08cc07f361c1e16d1e2",
+  "original_archive_sha256": "9c785e546b9c6c9934fc19b0e1a6e8a24683be5d71983e791e3668dd7ad2a7a2",
+  "all_imported_original_evidence_hashes_unchanged": true,
+  "earlier_pilot_and_teammate_notebook_hashes_unchanged": true,
+  "span_core_versions_unchanged": {
+    "torch": "2.15.0",
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0"
+  },
+  "addon_zip_sha256": "87a81c155c85358e28b831921c4bfb05bb731b7ce46dafcc3bf8e95fc2bbc365",
+  "notebook_sha256": "9e018accf18b4dcb425a235ce350f54a01157676cc85807b4397d69044c1a253",
+  "farhan_sources_byte_identical_to_pin": "39dc0715b260a748f0c7bde7289a3a95776cb6e4",
+  "cleaned_notebook_code_cells": 5,
+  "code_sha256": {
+    "validate_pruning_variant_returns.py": "c22e2e151ffe3bc07be710cb6fa69503aeff0ba29330aa53c53949c2f9d8a8f3",
+    "pruning_evidence.py": "14842ccd4a2359bc56d16253623ec8b7e969fb6c5e0f50fdba46ae90333cda31",
+    "validate_pruning_cleanup.py": "89cffcef2ed3d9a6a88cea4d7f341a0a0bf46570936bef87ee0733344086db18",
+    "merged_scale_compat.py": "9eef416c742cdbdc40b7ac0afa5381eac8a5ff24954f947203feaa3d1f9e9ccf",
+    "pruning_workflow.py": "029866feb1d23e6a2a8ae43899a9e715d74252ddcd22c3f8da204bddfd0261c5",
+    "pruning_preflight.py": "f9c0178409ccac7c8d6525a3ecdaa3a279ded4862294196d4c34dbcce79f983d",
+    "pruning_paired_runner.py": "88165dc8be3a4acedee368306cc834a1810f8e76521af4990dc9704582433cc3"
+  },
+  "cpu_tests": [
+    "pruning_cleanup_validation_final.json",
+    "pruning_cleanup_variant_return_validation_final.json"
+  ],
+  "gpu_inference_rerun": false,
+  "full100_started": false,
+  "cleaned_notebook_rerun_end_to_end": false
+}

@@ -1,0 +1,37 @@
+{
+  "sys_executable": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/.venv/bin/python",
+  "python": "3.11.18 (main, Oct 25 2026, 19:41:29) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "argv": [
+    "team19/scripts/score_predictions.py",
+    "--manifest",
+    "team19/manifests/realsr_pilot10.json",
+    "--data",
+    "data/realsr_osediff",
+    "--prediction",
+    "bicubic=team19/results/realsr_pilot10/bicubic",
+    "--prediction",
+    "span=team19/results/realsr_pilot10/span",
+    "--output",
+    "team19/results/prediction_scorer_validation"
+  ],
+  "device": "cpu",
+  "packages": {
+    "setuptools": "84.2.1",
+    "pip": "26.3",
+    "networkx": "3.6.1",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "fsspec": "2026.9.0",
+    "Jinja2": "3.1.6",
+    "filelock": "4.2.7",
+    "typing_extensions": "4.16.0",
+    "MarkupSafe": "3.0.4",
+    "torch": "2.15.0"
+  },
+  "manifest_sha256": "88199a7370635a695e172d4771670e5238ba8bf0e0dda12f8e4f92ef9e5ee637",
+  "script_sha256": "24dce7ba80aa600db75e39eeca69c17c0147889309de52eaa718790185c8b052",
+  "shared_metrics_sha256": "87e449fe316b8aadd9e7250c01768cc3b9b40ee3c4109dc67845aa830a28688a"
+}

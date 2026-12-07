@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "pairs": 10,
+  "predictions": 20,
+  "timings": 300,
+  "images": [
+    {
+      "filename": "Canon_001_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.268479003570974
+    },
+    {
+      "filename": "Canon_002_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.291354003129527
+    },
+    {
+      "filename": "Canon_003_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.196645998803433
+    },
+    {
+      "filename": "Canon_004_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.272250496200286
+    },
+    {
+      "filename": "Canon_005_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.2544375040452
+    },
+    {
+      "filename": "Nikon_001_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.310354504326824
+    },
+    {
+      "filename": "Nikon_002_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.263936994306277
+    },
+    {
+      "filename": "Nikon_003_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.278166497300845
+    },
+    {
+      "filename": "Nikon_004_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.253958505927585
+    },
+    {
+      "filename": "Nikon_005_LR4.png",
+      "pair_identity_and_prediction_hashes_verified": true,
+      "both_metrics_match_pinned_reference": true,
+      "bicubic_exact": true,
+      "timing_count": 30,
+      "span_median_ms": 10.293645507772453
+    }
+  ],
+  "hardware": {
+    "chip": "Apple M4",
+    "unified_memory_bytes": 17179869184
+  },
+  "limitations": [
+    "LPIPS unavailable",
+    "Peak GPU memory unavailable",
+    "Ten-scene pilot only"
+  ]
+}

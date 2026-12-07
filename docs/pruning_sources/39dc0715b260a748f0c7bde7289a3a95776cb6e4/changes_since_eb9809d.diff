@@ -1,0 +1,192 @@
+diff --git a/pruning/benchmark.py b/pruning/benchmark.py
+index f8ec037..5bb0052 100644
+--- a/pruning/benchmark.py
++++ b/pruning/benchmark.py
+@@ -78,7 +78,6 @@ def _compare_images(reference, prediction):
+ 
+ def run_pruning_benchmarks(
+     osediff_dir,
+-    hr_dir=None,
+     warmup=2,
+     repeats=5,
+     seed=42,
+@@ -110,10 +109,6 @@ def run_pruning_benchmarks(
+     input_files = sorted(input_dir.glob("*.png"))
+     if not input_files:
+         raise FileNotFoundError(f"No PNG inputs found in {input_dir}")
+-    if hr_dir is not None:
+-        hr_dir = Path(hr_dir).resolve()
+-        if not hr_dir.is_dir():
+-            raise NotADirectoryError(f"HR directory does not exist: {hr_dir}")
+ 
+     results_dir = PROJECT_DIR / "results" / "pruning-metrics"
+     results_dir.mkdir(parents=True, exist_ok=True)
+@@ -125,6 +120,7 @@ def run_pruning_benchmarks(
+         output_dir.mkdir(parents=True, exist_ok=True)
+         metrics_path = results_dir / f"pruned_{percent}_metrics.json"
+         metrics_path.unlink(missing_ok=True)
++        quality_baseline_dir = output_dir if percent == 0 else output_dirs[0]
+         command = [
+             str(python),
+             str(runner_path),
+@@ -138,6 +134,12 @@ def run_pruning_benchmarks(
+             str(repeats),
+             "--seed",
+             str(seed),
++            "--quality-input-dir",
++            str(input_dir),
++            "--quality-output-dir",
++            str(output_dir),
++            "--quality-baseline-dir",
++            str(quality_baseline_dir),
+             "-i",
+             str(input_dir),
+             "-o",
+@@ -179,9 +181,14 @@ def run_pruning_benchmarks(
+ 
+     quality_rows = []
+     baseline_dir = output_dirs[0]
++    lpips_by_key = {
++        (data["pruning_percent"], row["image"]): row
++        for data in variant_metrics
++        for row in data["quality"]
++    }
++
+     for input_file in input_files:
+         baseline_image = _load_rgb(baseline_dir / input_file.name)
+-        hr_image = _load_rgb(hr_dir / input_file.name) if hr_dir else None
+         for percent, output_dir in output_dirs.items():
+             prediction = _load_rgb(output_dir / input_file.name)
+             psnr, ssim = _compare_images(baseline_image, prediction)
+@@ -191,10 +198,8 @@ def run_pruning_benchmarks(
+                 "psnr_vs_baseline": psnr,
+                 "ssim_vs_baseline": ssim,
+             }
+-            if hr_image is not None:
+-                hr_psnr, hr_ssim = _compare_images(hr_image, prediction)
+-                row["psnr_vs_hr"] = hr_psnr
+-                row["ssim_vs_hr"] = hr_ssim
++            lpips_metrics = lpips_by_key[(percent, input_file.name)]
++            row["lpips_vs_baseline"] = lpips_metrics["lpips_vs_baseline"]
+             quality_rows.append(row)
+ 
+     quality = pd.DataFrame(quality_rows)
+@@ -263,8 +268,7 @@ def run_pruning_benchmarks(
+             "Run time reduction (%)": "Run reduction %",
+             "psnr_vs_baseline": "PSNR vs baseline",
+             "ssim_vs_baseline": "SSIM vs baseline",
+-            "psnr_vs_hr": "PSNR vs HR",
+-            "ssim_vs_hr": "SSIM vs HR",
++            "lpips_vs_baseline": "LPIPS vs baseline",
+         }
+     )
+     summary = summary.round(2)
+@@ -284,9 +288,8 @@ def run_pruning_benchmarks(
+         "Run reduction %",
+         "PSNR vs baseline",
+         "SSIM vs baseline",
++        "LPIPS vs baseline",
+     ]
+-    if "PSNR vs HR" in summary.columns:
+-        columns.extend(["PSNR vs HR", "SSIM vs HR"])
+     summary = summary[columns]
+     summary.to_csv(results_dir / "summary.csv", index=False)
+     with (results_dir / "benchmark_metrics.json").open("w") as metrics_file:
+diff --git a/pruning/benchmark_runner.py b/pruning/benchmark_runner.py
+index 973d891..9daf8d4 100644
+--- a/pruning/benchmark_runner.py
++++ b/pruning/benchmark_runner.py
+@@ -1,5 +1,6 @@
+ import argparse
+ import json
++import os
+ import random
+ import runpy
+ import statistics
+@@ -7,8 +8,12 @@ import sys
+ import time
+ from pathlib import Path
+ 
++os.environ["MPLBACKEND"] = "Agg"
++
+ import numpy as np
++import pyiqa
+ import torch
++from PIL import Image
+ 
+ 
+ PROJECT_DIR = Path(__file__).resolve().parents[1]
+@@ -26,6 +31,12 @@ def tensor_bytes(module):
+     return total
+ 
+ 
++def load_image_tensor(path, device):
++    with Image.open(path) as image:
++        pixels = np.asarray(image.convert("RGB"), dtype=np.float32) / 255.0
++    return torch.from_numpy(pixels).permute(2, 0, 1).unsqueeze(0).to(device)
++
++
+ def main():
+     parser = argparse.ArgumentParser()
+     parser.add_argument("--ratio", type=float, required=True)
+@@ -33,6 +44,9 @@ def main():
+     parser.add_argument("--warmup", type=int, required=True)
+     parser.add_argument("--repeats", type=int, required=True)
+     parser.add_argument("--seed", type=int, required=True)
++    parser.add_argument("--quality-input-dir", type=Path, required=True)
++    parser.add_argument("--quality-output-dir", type=Path, required=True)
++    parser.add_argument("--quality-baseline-dir", type=Path, required=True)
+     args, inference_args = parser.parse_known_args()
+ 
+     if not torch.cuda.is_available():
+@@ -113,6 +127,20 @@ def main():
+     )
+     if not metrics["images"]:
+         raise RuntimeError("The benchmark did not process any images")
++    lpips_metric = pyiqa.create_metric("lpips", device=torch.device("cuda"))
++    metrics["quality"] = []
++    with torch.inference_mode():
++        for input_path in sorted(args.quality_input_dir.glob("*.png")):
++            output_path = args.quality_output_dir / input_path.name
++            baseline = load_image_tensor(
++                args.quality_baseline_dir / input_path.name, torch.device("cuda")
++            )
++            prediction = load_image_tensor(output_path, torch.device("cuda"))
++            quality = {
++                "image": input_path.name,
++                "lpips_vs_baseline": float(lpips_metric(baseline, prediction).item()),
++            }
++            metrics["quality"].append(quality)
+     args.metrics.write_text(json.dumps(metrics, indent=2))
+ 
+ 
+diff --git a/results/pruning-metrics/quality_per_image.csv b/results/pruning-metrics/quality_per_image.csv
+index 66727bc..a9f0349 100644
+--- a/results/pruning-metrics/quality_per_image.csv
++++ b/results/pruning-metrics/quality_per_image.csv
+@@ -1,5 +1,5 @@
+-pruning_percent,image,psnr_vs_baseline,ssim_vs_baseline
+-0,0801_pch_00001.png,inf,1.0
+-5,0801_pch_00001.png,27.145003908543824,0.8063150929523145
+-10,0801_pch_00001.png,25.205145206700543,0.7064822063803498
+-20,0801_pch_00001.png,22.919475832999957,0.5377410509301802
++pruning_percent,image,psnr_vs_baseline,ssim_vs_baseline,lpips_vs_baseline
++0,0801_pch_00001.png,inf,1.0,0.0
++5,0801_pch_00001.png,27.145003908543824,0.8063150929523145,0.10847664624452591
++10,0801_pch_00001.png,25.205145206700543,0.7064822063803498,0.1567768156528473
++20,0801_pch_00001.png,22.919475832999957,0.5377410509301802,0.2588767111301422
+diff --git a/results/pruning-metrics/summary.csv b/results/pruning-metrics/summary.csv
+index 65daf83..1bbd88b 100644
+--- a/results/pruning-metrics/summary.csv
++++ b/results/pruning-metrics/summary.csv
+@@ -1,5 +1,5 @@
+-Pruning,Model MiB,Model reduction %,U-Net MiB,U-Net reduction %,Allocated MiB,Allocated reduction %,Reserved MiB,Reserved reduction %,Latency ms,Latency reduction %,Run sec,Run reduction %,PSNR vs baseline,SSIM vs baseline
+-0%,2460.39,0.0,1651.59,0.0,4083.13,0.0,5386.0,0.0,275.84,0.0,30.54,0.0,inf,1.0
+-5%,2446.2,0.58,1637.4,0.86,4064.39,0.46,5360.0,0.48,266.19,3.5,31.49,-3.12,27.15,0.81
+-10%,2432.01,1.15,1623.22,1.72,4048.67,0.84,5342.0,0.82,255.05,7.53,29.46,3.53,25.21,0.71
+-20%,2403.63,2.31,1594.84,3.44,4019.83,1.55,5314.0,1.34,253.53,8.09,31.4,-2.8,22.92,0.54
++Pruning,Model MiB,Model reduction %,U-Net MiB,U-Net reduction %,Allocated MiB,Allocated reduction %,Reserved MiB,Reserved reduction %,Latency ms,Latency reduction %,Run sec,Run reduction %,PSNR vs baseline,SSIM vs baseline,LPIPS vs baseline
++0%,2460.39,0.0,1651.59,0.0,4083.13,0.0,5386.0,0.0,256.34,0.0,33.2,0.0,inf,1.0,0.0
++5%,2446.2,0.58,1637.4,0.86,4064.39,0.46,5360.0,0.48,256.1,0.1,43.61,-31.36,27.15,0.81,0.11
++10%,2432.01,1.15,1623.22,1.72,4048.67,0.84,5342.0,0.82,253.04,1.29,35.22,-6.08,25.21,0.71,0.16
++20%,2403.63,2.31,1594.84,3.44,4019.83,1.55,5314.0,1.34,254.01,0.91,39.72,-19.63,22.92,0.54,0.26

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checkpoint": "a97603b1fddb531cb79239f5a57576b949bde7b2",
+  "merge": "4c423f05301dfece3c7e5fd81e48677b414b2ed8",
+  "checkpoint_exclusion_audit": true,
+  "main_teammate_blobs_preserved": true,
+  "pilot_export_evidence_hashes_preserved": true,
+  "full100_manifest_sha256": "2d7c6c42f1b6094910efc48a2354fdbd5a1bad00e24e98584e28e48d444447e9",
+  "full100_local_audit_passed": true,
+  "colab_bundle_sha256": "5d4d5af1e832a69d3a67b53885cb3ee18d208e2fa9d87a9cc84ac814fdd54f93",
+  "colab_notebook_sha256": "f10ad8336053372dce6c9b73f28edf4aad143e9034d8cc35cdd7acfb35033313",
+  "colab_configuration_validation_passed": true,
+  "colab_execution_validated": false,
+  "colab_launched": false,
+  "combined_compression_implemented": false,
+  "pushed": false,
+  "new_full100_artifacts_committed": false,
+  "initial_merge": "abe11d6da386d704afe55b9a10f86fe17b63006b",
+  "fetched_main": "6fd717a88fb4faba425347b5bab71ab235e547cb",
+  "combine3_reviewed": "6fd717a88fb4faba425347b5bab71ab235e547cb"
+}

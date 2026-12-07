@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "script_syntax": true,
+  "full100_notebook_syntax_only": true,
+  "all100_dataset_files_verified": true,
+  "teammate_readme_sections_byte_preserved": true,
+  "local_readme_links_resolved": true,
+  "required_check_discovery": "No AGENTS.md/CI/Makefile/pyproject check command in repository",
+  "result_audit": "results/realsr_final100/audit.json",
+  "pending": [
+    "final100 OSEDiff",
+    "combined results"
+  ],
+  "overleaf_modified": false,
+  "publication_scope": "code/results/manifests/reproducibility docs only",
+  "report_drafts_outside_repository": true,
+  "report_files_committed": false
+}

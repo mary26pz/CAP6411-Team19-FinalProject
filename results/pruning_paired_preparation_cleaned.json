@@ -1,0 +1,11 @@
+{
+  "pin": "39dc0715b260a748f0c7bde7289a3a95776cb6e4",
+  "addon_zip": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/osediff_pruning_addon.zip",
+  "addon_zip_sha256": "87a81c155c85358e28b831921c4bfb05bb731b7ce46dafcc3bf8e95fc2bbc365",
+  "addon_zip_bytes": 54426,
+  "notebook_sha256": "9e018accf18b4dcb425a235ce350f54a01157676cc85807b4397d69044c1a253",
+  "code_cells_syntax_validated": 5,
+  "pilot_successfully_executed_in_history": true,
+  "cleaned_notebook_rerun_end_to_end": false,
+  "originals_preserved": "docs/pruning_cleanup_previous; root debug history and original result ZIP unchanged"
+}

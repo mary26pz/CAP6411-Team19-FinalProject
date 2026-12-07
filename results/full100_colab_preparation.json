@@ -1,0 +1,23 @@
+{
+  "notebook": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/team19/notebooks/osediff_full100_continuation.ipynb",
+  "notebook_sha256": "f10ad8336053372dce6c9b73f28edf4aad143e9034d8cc35cdd7acfb35033313",
+  "input_zip": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/osediff_full100_input.zip",
+  "input_zip_sha256": "5d4d5af1e832a69d3a67b53885cb3ee18d208e2fa9d87a9cc84ac814fdd54f93",
+  "input_zip_bytes": 38934556,
+  "pairs": 100,
+  "images": 200,
+  "all_pair_hashes_dimensions_validated": true,
+  "bundle_checksums_validated": true,
+  "all_code_cells_and_runner_syntax_validated": true,
+  "main_measured_runs": [
+    "original_control0 (pruned_0 alias)",
+    "packed_int8",
+    "pruned_5",
+    "pruned_10",
+    "pruned_20"
+  ],
+  "per_main_variant_timings_expected": 500,
+  "colab_launched": false,
+  "execution_validated": false,
+  "pruning_pin": "39dc0715b260a748f0c7bde7289a3a95776cb6e4"
+}

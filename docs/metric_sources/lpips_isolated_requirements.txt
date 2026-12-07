@@ -1,0 +1,15 @@
+torch==2.5.1
+torchvision==0.20.1
+lpips==0.1.4
+numpy==1.26.4
+pillow==10.4.0
+sympy==1.13.1
+mpmath==1.3.0
+scipy==1.17.1
+tqdm==4.70.1
+typing_extensions==4.16.0
+filelock==4.3.3
+fsspec==2026.9.0
+Jinja2==3.1.6
+MarkupSafe==3.0.4
+networkx==3.6.1

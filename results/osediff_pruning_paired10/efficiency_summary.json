@@ -1,0 +1,30 @@
+{
+  "0": {
+    "median_of_image_medians_ms": 376.5735939996375,
+    "model_tensor_bytes": 2579905470,
+    "unet_tensor_bytes": 1731821448,
+    "peak_allocated_bytes": 4265027072,
+    "peak_reserved_bytes": 4911529984
+  },
+  "5": {
+    "median_of_image_medians_ms": 405.6426610000017,
+    "model_tensor_bytes": 2565027006,
+    "unet_tensor_bytes": 1716942984,
+    "peak_allocated_bytes": 4242269184,
+    "peak_reserved_bytes": 4968153088
+  },
+  "10": {
+    "median_of_image_medians_ms": 379.6003589995962,
+    "model_tensor_bytes": 2550148542,
+    "unet_tensor_bytes": 1702064520,
+    "peak_allocated_bytes": 4226703360,
+    "peak_reserved_bytes": 4928307200
+  },
+  "20": {
+    "median_of_image_medians_ms": 394.53710799989494,
+    "model_tensor_bytes": 2520391614,
+    "unet_tensor_bytes": 1672307592,
+    "peak_allocated_bytes": 4194985472,
+    "peak_reserved_bytes": 4817158144
+  }
+}

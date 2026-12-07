@@ -1,0 +1,20 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+diffusers==0.25.0
+torch==2.7.1
+torchvision==0.22.1
+transformers==4.38.2
+xformers==0.0.31
+einops==0.7.0
+open-clip-torch==2.20.0
+peft==0.9.0
+Pillow==9.5.0
+PyYAML==6.0.2
+pyiqa==0.1.10
+huggingface_hub==0.25.0
+basicsr==1.4.2
+loralib==0.1.2
+fairscale==0.4.13
+accelerate==0.27.2
+numpy==1.26.4
+opencv-python==4.11.0.86

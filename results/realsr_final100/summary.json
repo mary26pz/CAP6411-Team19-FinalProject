@@ -1,0 +1,29 @@
+{
+  "pairs": 100,
+  "quality_mean": {
+    "bicubic": {
+      "psnr_y_db": 27.112750339508057,
+      "ssim_y": 0.7555043658974943,
+      "lpips": null
+    },
+    "span": {
+      "psnr_y_db": 27.541827774047853,
+      "ssim_y": 0.7736042686482354,
+      "lpips": null
+    }
+  },
+  "span_median_of_image_medians_ms": 10.168624998186715,
+  "footprint": {
+    "parameter_count": 2236728,
+    "parameter_bytes": 8946912,
+    "buffer_bytes": 0,
+    "unique_parameter_buffer_logical_bytes": 8946912,
+    "unique_parameter_tensors": 204,
+    "unique_buffer_tensors": 0,
+    "definition": "Unique registered parameter/buffer tensor objects, numel * element_size. Excludes activations, allocator overhead and unregistered attributes (mean and fusion aliases). Not peak GPU memory.",
+    "peak_gpu_memory_bytes": null
+  },
+  "checkpoint_file_bytes": 18029841,
+  "all_outputs_verified": true,
+  "timing_record_count": 3000
+}

@@ -1,0 +1,17 @@
+{
+  "html_url": "https://github.com/mary26pz/CAP6411-Team19-FinalProject/pull/1",
+  "title": "OSEDiff pruning experimentation",
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_commit_sha": "c1bcc46b46db3a1da84f09f76fa76262a1f0f4be",
+  "updated_at": "2026-12-07T01:16:45Z",
+  "head": {
+    "ref": "pruning-2",
+    "sha": "39dc0715b260a748f0c7bde7289a3a95776cb6e4"
+  },
+  "base": {
+    "ref": "main",
+    "sha": "97fe0979801e2fc919a269e29db73f7a6a9a4e79"
+  }
+}

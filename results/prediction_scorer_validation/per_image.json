@@ -1,0 +1,182 @@
+[
+  {
+    "filename": "Canon_001_LR4.png",
+    "hr_sha256": "93aa7efa55fa00d2162900c9c4609313558aec44a61901e90e3fe3b2b12180a4",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.03380584716797,
+        "ssim_y": 0.853291716039762,
+        "lpips": null,
+        "prediction_sha256": "ab960dc46aec9da4200fd7315a621dc4301bf3df5b00bb45b218646c8daa1a4a"
+      },
+      "span": {
+        "psnr_y_db": 28.54947280883789,
+        "ssim_y": 0.8659640120257371,
+        "lpips": null,
+        "prediction_sha256": "d39fc8a4f22d0010e8158faf405a714e96cdea149cd76dbefd93e401d3b7d394"
+      }
+    }
+  },
+  {
+    "filename": "Canon_002_LR4.png",
+    "hr_sha256": "d20b3f5daad3a02b8e20e50cb3d57d3a05427e213f5ad774855a35756500f59b",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.231731414794922,
+        "ssim_y": 0.6749632626881044,
+        "lpips": null,
+        "prediction_sha256": "7d72e4a202f222a2567b22d719fddce876e453497657a62eba921ff2469452e8"
+      },
+      "span": {
+        "psnr_y_db": 24.69230842590332,
+        "ssim_y": 0.7018592478163796,
+        "lpips": null,
+        "prediction_sha256": "ee9af832046da4135a8b2b0282c7570a6c9c9c86fc7327133c1a91246a64c81a"
+      }
+    }
+  },
+  {
+    "filename": "Canon_003_LR4.png",
+    "hr_sha256": "24b1a44234536a42f34f8bb5de2ce063bbfca60d14bb0e49e3339a4d41533671",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.24830436706543,
+        "ssim_y": 0.7061878167837298,
+        "lpips": null,
+        "prediction_sha256": "5ac288f8086edf0c6c02206146e0c13659d6eef4d61dc7f55079b5574c9fc32d"
+      },
+      "span": {
+        "psnr_y_db": 22.473907470703125,
+        "ssim_y": 0.7234948963448611,
+        "lpips": null,
+        "prediction_sha256": "f7886a18b07945943436b363bacf21483ef41247e833eab9a9d41b7ddb9130f1"
+      }
+    }
+  },
+  {
+    "filename": "Canon_004_LR4.png",
+    "hr_sha256": "2d2a4ce8bf6e76dd1647deb5fa3c507601415a4ab28858ec5519600f521ae250",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 25.654163360595703,
+        "ssim_y": 0.795886451171894,
+        "lpips": null,
+        "prediction_sha256": "16c2f778e04562e77ae4afdb6eb677df27cd0071dffd16673204ab57d778c4ef"
+      },
+      "span": {
+        "psnr_y_db": 26.43014144897461,
+        "ssim_y": 0.8231589228609427,
+        "lpips": null,
+        "prediction_sha256": "7392f2dd9f8432d30313fcbde83f55feaf4b86d8947ca1991915b444c0b6c895"
+      }
+    }
+  },
+  {
+    "filename": "Canon_005_LR4.png",
+    "hr_sha256": "31b3811b5507e22a6a8507025afef1361fb32dd1edd834ed2374d35fbb4eceda",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 28.457828521728516,
+        "ssim_y": 0.8226346618047444,
+        "lpips": null,
+        "prediction_sha256": "be1db7a653feb3daf10b38ed9970703af99ac5dad0ed9706bcaadb45ac9494e0"
+      },
+      "span": {
+        "psnr_y_db": 28.66339111328125,
+        "ssim_y": 0.8297419661295731,
+        "lpips": null,
+        "prediction_sha256": "b5a50f264ae2f7d2e6b9cb76ed2ed2c7dac3dc0789345cf379ef2de58339a288"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_001_LR4.png",
+    "hr_sha256": "79a5b0731f9bdbd5c3506a713e04896bd51cc40c617255cf73820bd207c99acb",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.530452728271484,
+        "ssim_y": 0.7739821627218559,
+        "lpips": null,
+        "prediction_sha256": "f2837d50104ccc9efa5a8c6635c073213ebb9c2b6ef365b1cf921c9f1821e10d"
+      },
+      "span": {
+        "psnr_y_db": 23.721538543701172,
+        "ssim_y": 0.8266567393250356,
+        "lpips": null,
+        "prediction_sha256": "a109c43b432486ab3cdf4f3fbbcb6901ec81b05fbc14e9c1994eb933526e0f15"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_002_LR4.png",
+    "hr_sha256": "313d4de595b939ca33790479b1c43e9ce5b70586f18db00b4e75bb22a3ffd9b2",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 29.207365036010742,
+        "ssim_y": 0.8915176483038484,
+        "lpips": null,
+        "prediction_sha256": "40e5f062277b43919e4bec89c9f9036fb51b79dcf5825c927f5435443d01894e"
+      },
+      "span": {
+        "psnr_y_db": 29.845497131347656,
+        "ssim_y": 0.900717955996294,
+        "lpips": null,
+        "prediction_sha256": "32b2bbf7672846d78ae1022ec0f691701b0fea66ec13a1788b143e19531da68c"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_003_LR4.png",
+    "hr_sha256": "41d9ec0f74885fcff58064d9851fd5ef5af758c2595ea9ef62aa81849b21c9a6",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 22.802051544189453,
+        "ssim_y": 0.8395491463296685,
+        "lpips": null,
+        "prediction_sha256": "473ff5cdda8a2f13a8ecb44b365427b491fcb09696c1e274d8ad627f06b9ea80"
+      },
+      "span": {
+        "psnr_y_db": 22.769981384277344,
+        "ssim_y": 0.8567142187482255,
+        "lpips": null,
+        "prediction_sha256": "0e41b6bc21fac907ea9c8982fb069b42a6cc868184134c201300b73ae5af835d"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_004_LR4.png",
+    "hr_sha256": "9d5a42c9e42e20462a72e27c377264bb22e6c49b0dca6c60efe48231491b5c3e",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 27.73615264892578,
+        "ssim_y": 0.8328210707309046,
+        "lpips": null,
+        "prediction_sha256": "42a12da0395cf54b5f2134593382a3f8c143f145ba05cea524b5baebfa28e365"
+      },
+      "span": {
+        "psnr_y_db": 28.624059677124023,
+        "ssim_y": 0.8572084986368764,
+        "lpips": null,
+        "prediction_sha256": "249a087d9c34f6c236ec0c5f48e0b3f7ace8aacd09eac02c5815f39f8e74d074"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_005_LR4.png",
+    "hr_sha256": "94fbd2bc78cab5eb8d8e370d70aa5d5e0da9e798f402c0befadabd7a463c7863",
+    "methods": {
+      "bicubic": {
+        "psnr_y_db": 24.897850036621094,
+        "ssim_y": 0.6536146640842996,
+        "lpips": null,
+        "prediction_sha256": "1df3f7bb65c2fbdc676982f00f90d8dcb680592e9d743fbc453e4e2a8bc10255"
+      },
+      "span": {
+        "psnr_y_db": 25.366907119750977,
+        "ssim_y": 0.685697843233671,
+        "lpips": null,
+        "prediction_sha256": "a3c2e1618db7b54d82828731f743efedeb5cb45fda45753aacf8b6f3df0d1632"
+      }
+    }
+  }
+]

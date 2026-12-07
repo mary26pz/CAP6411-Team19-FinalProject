@@ -1,0 +1,195 @@
+{
+  "variants": {
+    "pruned_0": {
+      "predictions": 10,
+      "raw_timings": 50,
+      "median_of_image_medians_ms": 376.5735939996375,
+      "model_tensor_bytes": 2579905470,
+      "unet_tensor_bytes": 1731821448
+    },
+    "pruned_5": {
+      "predictions": 10,
+      "raw_timings": 50,
+      "median_of_image_medians_ms": 405.6426610000017,
+      "model_tensor_bytes": 2565027006,
+      "unet_tensor_bytes": 1716942984
+    },
+    "pruned_10": {
+      "predictions": 10,
+      "raw_timings": 50,
+      "median_of_image_medians_ms": 379.6003589995962,
+      "model_tensor_bytes": 2550148542,
+      "unet_tensor_bytes": 1702064520
+    },
+    "pruned_20": {
+      "predictions": 10,
+      "raw_timings": 50,
+      "median_of_image_medians_ms": 394.53710799989494,
+      "model_tensor_bytes": 2520391614,
+      "unet_tensor_bytes": 1672307592
+    }
+  },
+  "source_sha256": {
+    "pruning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pruning/benchmark.py": "cacb3cca3a9d92fa36f6588dbbfbc1035d11ab971e09ffb63045cfca3ddd7f61",
+    "pruning/benchmark_runner.py": "583e6f80a942e68c62552118ebd41c0af230a728ab7382ccf5e2682022ac0747",
+    "pruning/feed_forward_pruning.py": "45868c69f8fe4e39752b4ebc12a9ec2f2d600d1864e8bf5ac7e4aa7f359e0836",
+    "updated_osediff.py": "a0c64a064d0c2bdc029567587947f2215b67785674f6c2253b1175d8e8768fe4",
+    "updated_test_osediff.py": "9e2053d07f581c3efb6544c04581c370f2bbe446bcceaa46ab0b596763a5bbf5",
+    "upstream_osediff.py": "5f7b607067381dd517614b8980e91c8a7d11b6d4133f82fe612de9694fff1073",
+    "upstream_test_osediff.py": "5fa36ba75eadc2922a13283912f1a4784dba5a32934c3d16f1eb179eb18aaabd"
+  },
+  "actual_executed_runner_sha256": "2f59db4dbef08b3afb9793394fcec0be6cef190e33742c096dda8631846570e5",
+  "prepared_unpatched_runner_sha256": "37f60381490ba9d849d70d9568bb3e187ee39ace68690ecbbce443a8e1f70802",
+  "configuration_limitations": [
+    "config.fresh_output is stale: points to pre-retry root; archive filename/actual history identifies retry root",
+    "prepared_sources runner is unpatched; actual executed runner is pruning_paired_runner_used.py",
+    "Original smoke_5 attempt failed; successful 5% smoke resides in fixed5_6df63f0a, with metrics.json/log."
+  ],
+  "effective_execution_output_path": "/content/osediff_pruning_paired_20261207_014229_e8b2ba88_retry_2d4700b5",
+  "exported_config_output_path": "/content/osediff_pruning_paired_20261207_014229_e8b2ba88",
+  "raw_timings_count": 200,
+  "successful_smoke_location": "fixed5_6df63f0a",
+  "repeat_control_reported": {
+    "repeat_vs_fresh": {
+      "identical": false,
+      "max_difference": 5.0,
+      "mean_absolute_difference": 0.09344228108723958,
+      "agreement_psnr": 58.36515316950578
+    },
+    "repeat_vs_previous": {
+      "identical": false,
+      "max_difference": 4.0,
+      "mean_absolute_difference": 0.08318837483723958,
+      "agreement_psnr": 58.90278100977479
+    }
+  },
+  "fresh_vs_historical": {
+    "Canon_001_LR4.png": {
+      "first_sha256": "d52697fd8f5072d4a19f72539a62620ed6261ea5b49014485326c83e4d1105f2",
+      "second_sha256": "d35ccfb8896697d2dadb1441cf6bae562fba681cb85f238ca72a83ae3931b2f3",
+      "identical_pixels": false,
+      "max_channel_difference": 3.0,
+      "mean_absolute_channel_difference": 0.07724634806315105,
+      "fraction_changed_channels": 0.07701492309570312,
+      "agreement_psnr_rgb_db": 59.22522665407557,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    },
+    "Canon_002_LR4.png": {
+      "first_sha256": "47bb89b4ca16e38df9610521dc44b8c6e1dc1fcac1124e4ef1cdc1c12ee12454",
+      "second_sha256": "d553cc1bad5fc1d230d50cf69e8bf9a07518625234f2173f86d7f6b793166239",
+      "identical_pixels": false,
+      "max_channel_difference": 5.0,
+      "mean_absolute_channel_difference": 0.0892333984375,
+      "fraction_changed_channels": 0.08768717447916667,
+      "agreement_psnr_rgb_db": 58.45145098589804,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    },
+    "Canon_003_LR4.png": {
+      "first_sha256": "5c22c9d26a32badb9abece811ce4285721db970bf93972116a51f79c5113baca",
+      "second_sha256": "5b25d944395fe3e53b7d7fa94f79a7ff2ff1d7de1778477a6bf773a5d128e31c",
+      "identical_pixels": false,
+      "max_channel_difference": 4.0,
+      "mean_absolute_channel_difference": 0.1057751973470052,
+      "fraction_changed_channels": 0.10494359334309895,
+      "agreement_psnr_rgb_db": 57.81694705763332,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    },
+    "Canon_004_LR4.png": {
+      "first_sha256": "aedcc3a4cd1a7c727e14972ba9cfc9f1ccb214f5116c8e4579c6118bd30290a0",
+      "second_sha256": "2c81be0c91ce66b5061fee2332257eb6c1aaeb939810409bd372648ffca80f54",
+      "identical_pixels": false,
+      "max_channel_difference": 2.0,
+      "mean_absolute_channel_difference": 0.06642659505208333,
+      "fraction_changed_channels": 0.06629435221354167,
+      "agreement_psnr_rgb_db": 59.8901260564883,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    },
+    "Canon_005_LR4.png": {
+      "first_sha256": "8be36f42e9dcdd5f61308007d6fe1eaf84fe7b47b9f6083e78297b48711e045d",
+      "second_sha256": "91e1ebfcc8e3ec978e2d62d518073ee12624bcceaabb33678c5082c7e897ece7",
+      "identical_pixels": false,
+      "max_channel_difference": 3.0,
+      "mean_absolute_channel_difference": 0.05869928995768229,
+      "fraction_changed_channels": 0.05828857421875,
+      "agreement_psnr_rgb_db": 60.38133923109829,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    },
+    "Nikon_001_LR4.png": {
+      "first_sha256": "9d8048da220fb33bd21b651f464929709e4682974881e8f8c5df58fa9b1fb138",
+      "second_sha256": "b338cfbe8e7fe62feb0b393a274fa2ee60447fa8212d05ae12a4bcd276c02e35",
+      "identical_pixels": false,
+      "max_channel_difference": 8.0,
+      "mean_absolute_channel_difference": 0.19783782958984375,
+      "fraction_changed_channels": 0.19642512003580728,
+      "agreement_psnr_rgb_db": 55.0933195927783,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    },
+    "Nikon_002_LR4.png": {
+      "first_sha256": "a1dce4538af0bc00e64da38ef9c815eac9e3b285bc006fcce7d1d872984d662c",
+      "second_sha256": "abe78b713e74d4c38d3c3cee663c3d59df0d73132bc08028a6bcee098e84b3f0",
+      "identical_pixels": false,
+      "max_channel_difference": 5.0,
+      "mean_absolute_channel_difference": 0.06131744384765625,
+      "fraction_changed_channels": 0.06069819132486979,
+      "agreement_psnr_rgb_db": 60.158241502297386,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    },
+    "Nikon_003_LR4.png": {
+      "first_sha256": "92e5794b815015c904b1de5202cbc858831fd91b900f94a3f690e43ff0e4df2f",
+      "second_sha256": "a9f24c8bdb6cca179a117e36491d9d1c9640a4dae26002d72f5e15d534e06f7a",
+      "identical_pixels": false,
+      "max_channel_difference": 3.0,
+      "mean_absolute_channel_difference": 0.0528717041015625,
+      "fraction_changed_channels": 0.05280176798502604,
+      "agreement_psnr_rgb_db": 60.88688808444839,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    },
+    "Nikon_004_LR4.png": {
+      "first_sha256": "38ac2deadea5e7da651909f0f0283db32e0a33e4bd9617a1a222099ace3bbb53",
+      "second_sha256": "a0f67dbe5b68b0bf9a310423acc854ada2585119f64b26025da1889e1d66fed3",
+      "identical_pixels": false,
+      "max_channel_difference": 3.0,
+      "mean_absolute_channel_difference": 0.07916005452473958,
+      "fraction_changed_channels": 0.0789629618326823,
+      "agreement_psnr_rgb_db": 59.1236150090785,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    },
+    "Nikon_005_LR4.png": {
+      "first_sha256": "9b511d1d3a916dfe8e9e9ccd86241262c33f047be09404cd9900bc5bc9a61fb5",
+      "second_sha256": "c633e5c2e70f6ac3e3138a46868848c3f6caefd28701914645d0f5a1b9902def",
+      "identical_pixels": false,
+      "max_channel_difference": 10.0,
+      "mean_absolute_channel_difference": 0.2460479736328125,
+      "fraction_changed_channels": 0.2323735555013021,
+      "agreement_psnr_rgb_db": 53.61489604653617,
+      "identity_psnr_note": null,
+      "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+    }
+  },
+  "smoke0_vs_ten_pair0": {
+    "first_sha256": "324a86f9804db72993efd25b38ef66c7ef2e3a15f45f6960c591156172d18ef3",
+    "second_sha256": "d35ccfb8896697d2dadb1441cf6bae562fba681cb85f238ca72a83ae3931b2f3",
+    "identical_pixels": false,
+    "max_channel_difference": 4.0,
+    "mean_absolute_channel_difference": 0.11394627888997395,
+    "fraction_changed_channels": 0.11350631713867188,
+    "agreement_psnr_rgb_db": 57.52789347301645,
+    "identity_psnr_note": null,
+    "interpretation": "Diagnostic repeat/control comparison, not a quality acceptance gate or proof of cause."
+  },
+  "limitations": [
+    "Archived metrics do not independently hash the runner; association is supported by executed notebook, archived runner and patch metadata.",
+    "Repeat-control variability was observed; its precise cause is not proven. No historical equality gate.",
+    "Retry config retained stale pre-retry path and INT8 method text. Originals preserved; audit records actual retry path."
+  ]
+}
