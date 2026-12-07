@@ -1,0 +1,5 @@
+Pruning,Model MiB,Model reduction %,U-Net MiB,U-Net reduction %,Allocated MiB,Allocated reduction %,Reserved MiB,Reserved reduction %,Latency ms,Latency reduction %,Run sec,Run reduction %,PSNR vs baseline,SSIM vs baseline,LPIPS vs baseline
+0% FP16 baseline,2460.39,0.0,1651.59,0.0,4083.13,0.0,5386.0,0.0,299.46,0.0,37.71,0.0,inf,1.0,0.0
+5% pruning + INT8,2167.0,11.92,1358.2,17.76,3774.34,7.56,4856.0,9.84,267.26,10.75,35.44,6.04,27.12,0.81,0.11
+10% pruning + INT8,2159.88,12.21,1351.08,18.2,3758.94,7.94,4884.0,9.32,268.98,10.18,51.25,-35.89,25.22,0.71,0.16
+20% pruning + INT8,2145.64,12.79,1336.85,19.06,3761.44,7.88,5052.0,6.2,269.76,9.92,54.32,-44.03,22.95,0.54,0.26
