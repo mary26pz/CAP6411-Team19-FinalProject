@@ -1,0 +1,62 @@
+{
+  "pairs": 10,
+  "means": {
+    "pruned_0": {
+      "psnr_y_db": 24.734167098999023,
+      "ssim_y": 0.8173964113696679,
+      "lpips": 0.19251663014292716
+    },
+    "pruned_5": {
+      "psnr_y_db": 24.5634126663208,
+      "ssim_y": 0.8110934694400186,
+      "lpips": 0.1893054112792015
+    },
+    "pruned_10": {
+      "psnr_y_db": 24.273506355285644,
+      "ssim_y": 0.8033070896204407,
+      "lpips": 0.190218485891819
+    },
+    "pruned_20": {
+      "psnr_y_db": 23.784980964660644,
+      "ssim_y": 0.7857723725402244,
+      "lpips": 0.2044955648481846
+    }
+  },
+  "discrepancies": {
+    "per_image": [
+      {
+        "filename": "Canon_002_LR4.png",
+        "variant": "pruned_0",
+        "metric": "ssim_y",
+        "local_minus_export": 2.220446049250313e-16
+      },
+      {
+        "filename": "Canon_005_LR4.png",
+        "variant": "pruned_20",
+        "metric": "ssim_y",
+        "local_minus_export": 1.1102230246251565e-16
+      },
+      {
+        "filename": "Nikon_002_LR4.png",
+        "variant": "pruned_5",
+        "metric": "ssim_y",
+        "local_minus_export": -1.1102230246251565e-16
+      },
+      {
+        "filename": "Nikon_002_LR4.png",
+        "variant": "pruned_20",
+        "metric": "ssim_y",
+        "local_minus_export": -2.220446049250313e-16
+      }
+    ],
+    "max_absolute_difference": 2.220446049250313e-16,
+    "lpips_protocol_and_weight_hashes_match_previous": true,
+    "prediction_hashes_match_export": true
+  },
+  "limitations": [
+    "Ten-scene pilot; quality comparisons use fresh0% control.",
+    "Completed pilot succeeded through documented retries. Cleaned notebook has not yet been rerun end-to-end.",
+    "Historical config contains stale pre-retry output path and INT8 method text; originals unchanged and corrected effective provenance is in structural audit.",
+    "Precise cause of observed repeated-control pixel variability is not proven."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "repeat_vs_fresh": {
+    "identical": false,
+    "max_difference": 5.0,
+    "mean_absolute_difference": 0.09344228108723958,
+    "agreement_psnr": 58.36515316950578
+  },
+  "repeat_vs_previous": {
+    "identical": false,
+    "max_difference": 4.0,
+    "mean_absolute_difference": 0.08318837483723958,
+    "agreement_psnr": 58.90278100977479
+  }
+}

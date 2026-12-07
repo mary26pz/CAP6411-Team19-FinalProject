@@ -1,0 +1,16 @@
+{
+  "commit": "cdd3b7b04850fa9bb7faf8f2187edd279cc96507",
+  "manifest_sha256": "88199a7370635a695e172d4771670e5238ba8bf0e0dda12f8e4f92ef9e5ee637",
+  "input": "/content/paired_input_6768afd2/data/test_LR",
+  "hr_dir": "/content/paired_input_6768afd2/data/test_HR",
+  "merge_lora": true,
+  "warmup": 2,
+  "repeats": 5,
+  "seed": 42,
+  "precision": "fp16",
+  "upscale": 4,
+  "process_size": 512,
+  "align_method": "adain",
+  "method": "symmetric per-output-channel INT8 weight storage; FP16 linear compute",
+  "notebook_source": "Mary notebooks/osediff_quantization.ipynb; derived paired evaluation"
+}

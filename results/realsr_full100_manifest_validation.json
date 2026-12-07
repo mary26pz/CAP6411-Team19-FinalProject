@@ -1,0 +1,23 @@
+{
+  "manifest_sha256": "2d7c6c42f1b6094910efc48a2354fdbd5a1bad00e24e98584e28e48d444447e9",
+  "pairs": 100,
+  "lr_images": 100,
+  "hr_images": 100,
+  "scenes_by_camera": {
+    "Canon": 50,
+    "Nikon": 50
+  },
+  "all_lr_dimensions": [
+    128,
+    128
+  ],
+  "all_hr_dimensions": [
+    512,
+    512
+  ],
+  "all_hr_exactly_4x_lr": true,
+  "all_pilot_pairs_retained_with_same_hashes": true,
+  "all_images_decoded_verified": true,
+  "dataset_source_commit": "cdd3b7b04850fa9bb7faf8f2187edd279cc96507",
+  "runs_launched": false
+}

@@ -1,0 +1,295 @@
+{
+  "pr": {
+    "html_url": "https://github.com/mary26pz/CAP6411-Team19-FinalProject/pull/1",
+    "state": "open",
+    "merged": false,
+    "merged_at": null,
+    "updated_at": "2026-12-07T01:16:45Z",
+    "head": {
+      "ref": "pruning-2",
+      "sha": "39dc0715b260a748f0c7bde7289a3a95776cb6e4"
+    },
+    "base": {
+      "ref": "main",
+      "sha": "97fe0979801e2fc919a269e29db73f7a6a9a4e79"
+    },
+    "body": "Includes\n\n* OSEDiff pruning (internal updates to `osediff.py` and `test_osediff.py`\n* Pruning OSEDiff execution\n* Metrics for various pruning ratios (5%, 10%, and 20%)"
+  },
+  "commits": [
+    {
+      "sha": "fa317b670cb7e8c32a7a09d460587000e8c2d53e",
+      "message": "Update dependencies to work on local computer (RTX 5060)"
+    },
+    {
+      "sha": "7e53a3329bbe20af3499467f95d4d6121a663112",
+      "message": "Add pruning logic"
+    },
+    {
+      "sha": "712f27e914925b20e0beda11e4b1092b4873ae2c",
+      "message": "Update OSEDiff to include pruning logic"
+    },
+    {
+      "sha": "27e7e71065927db20573e8da556b0cbc1c915895",
+      "message": "Include pruning parameters and updated OSEDiff"
+    },
+    {
+      "sha": "fc68bb7cb5765ac36ea5ded6f06b39ddaf49be00",
+      "message": "Add OSEDiff pruning experimentation"
+    },
+    {
+      "sha": "9616e8afc0437683ac5efe0b272e470c9b5da542",
+      "message": "Rerun OSEDiff experiments"
+    },
+    {
+      "sha": "d652b4318b1199db88b7623baa8797387fbec84d",
+      "message": "Gather metrics for OSEDiff pruning"
+    },
+    {
+      "sha": "8abba0337c8d3187c05a3032c8bdb6d0805dcd88",
+      "message": "Refine pruning metrics"
+    },
+    {
+      "sha": "55d381bb7d74c0c41d8da0a5029e682f90b9754f",
+      "message": "Modified osediff_pruning documentation"
+    },
+    {
+      "sha": "eb9809d3a24ac06c412818b8101870efde238a28",
+      "message": "Modify result image"
+    },
+    {
+      "sha": "ec7eca5cf7da9d89ccbd9aa6cd3c5a7544b8f1ff",
+      "message": "Include LPIPS metric"
+    },
+    {
+      "sha": "ccbc3a040ffb5ba9c12db6dcef2474de2a4d2ad2",
+      "message": "Update documentation"
+    },
+    {
+      "sha": "39dc0715b260a748f0c7bde7289a3a95776cb6e4",
+      "message": "Remove HR image option flag"
+    }
+  ],
+  "reviews": [
+    {
+      "html_url": "https://github.com/mary26pz/CAP6411-Team19-FinalProject/pull/1#pullrequestreview-6214213878",
+      "user": {
+        "login": "mary26pz",
+        "id": 66336931,
+        "node_id": "MDQ6VXNlcjY2MzM2OTMx",
+        "avatar_url": "https://avatars.githubusercontent.com/u/66336931?u=d04e6ed2f3f0dc8c724d16c3cd51759d8281507c&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/mary26pz",
+        "html_url": "https://github.com/mary26pz",
+        "followers_url": "https://api.github.com/users/mary26pz/followers",
+        "following_url": "https://api.github.com/users/mary26pz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mary26pz/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/mary26pz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mary26pz/subscriptions",
+        "organizations_url": "https://api.github.com/users/mary26pz/orgs",
+        "repos_url": "https://api.github.com/users/mary26pz/repos",
+        "events_url": "https://api.github.com/users/mary26pz/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/mary26pz/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "state": "COMMENTED",
+      "body": "",
+      "path": null,
+      "line": null,
+      "commit_id": "eb9809d3a24ac06c412818b8101870efde238a28",
+      "created_at": null,
+      "submitted_at": "2026-12-07T00:30:30Z"
+    },
+    {
+      "html_url": "https://github.com/mary26pz/CAP6411-Team19-FinalProject/pull/1#pullrequestreview-6214428608",
+      "user": {
+        "login": "Farbubby",
+        "id": 113227176,
+        "node_id": "U_kgDOBr-1qA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/113227176?u=77e02fd9e88ed3a9054eec069ae42abdcfa70842&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Farbubby",
+        "html_url": "https://github.com/Farbubby",
+        "followers_url": "https://api.github.com/users/Farbubby/followers",
+        "following_url": "https://api.github.com/users/Farbubby/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Farbubby/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Farbubby/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Farbubby/subscriptions",
+        "organizations_url": "https://api.github.com/users/Farbubby/orgs",
+        "repos_url": "https://api.github.com/users/Farbubby/repos",
+        "events_url": "https://api.github.com/users/Farbubby/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Farbubby/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "state": "COMMENTED",
+      "body": "",
+      "path": null,
+      "line": null,
+      "commit_id": "eb9809d3a24ac06c412818b8101870efde238a28",
+      "created_at": null,
+      "submitted_at": "2026-12-07T01:12:56Z"
+    },
+    {
+      "html_url": "https://github.com/mary26pz/CAP6411-Team19-FinalProject/pull/1#pullrequestreview-6214449782",
+      "user": {
+        "login": "Farbubby",
+        "id": 113227176,
+        "node_id": "U_kgDOBr-1qA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/113227176?u=77e02fd9e88ed3a9054eec069ae42abdcfa70842&v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Farbubby",
+        "html_url": "https://github.com/Farbubby",
+        "followers_url": "https://api.github.com/users/Farbubby/followers",
+        "following_url": "https://api.github.com/users/Farbubby/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Farbubby/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Farbubby/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Farbubby/subscriptions",
+        "organizations_url": "https://api.github.com/users/Farbubby/orgs",
+        "repos_url": "https://api.github.com/users/Farbubby/repos",
+        "events_url": "https://api.github.com/users/Farbubby/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Farbubby/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "state": "COMMENTED",
+      "body": "",
+      "path": null,
+      "line": null,
+      "commit_id": "eb9809d3a24ac06c412818b8101870efde238a28",
+      "created_at": null,
+      "submitted_at": "2026-12-07T01:16:45Z"
+    }
+  ],
+  "review_comments": [
+    {
+      "html_url": "https://github.com/mary26pz/CAP6411-Team19-FinalProject/pull/1#discussion_r4819711449",
+      "user": {
+        "login": "mary26pz",
+        "id": 66336931,
+        "node_id": "MDQ6VXNlcjY2MzM2OTMx",
+        "avatar_url": "https://avatars.githubusercontent.com/u/66336931?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/mary26pz",
+        "html_url": "https://github.com/mary26pz",
+        "followers_url": "https://api.github.com/users/mary26pz/followers",
+        "following_url": "https://api.github.com/users/mary26pz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mary26pz/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/mary26pz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mary26pz/subscriptions",
+        "organizations_url": "https://api.github.com/users/mary26pz/orgs",
+        "repos_url": "https://api.github.com/users/mary26pz/repos",
+        "events_url": "https://api.github.com/users/mary26pz/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/mary26pz/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "state": null,
+      "body": "Please clarify in the report that PSNR and SSIM are measured against the unpruned baseline rather than ground-truth HR images.",
+      "path": "pruning/benchmark.py",
+      "line": 194,
+      "commit_id": "39dc0715b260a748f0c7bde7289a3a95776cb6e4",
+      "created_at": "2026-12-07T00:30:30Z",
+      "submitted_at": null
+    },
+    {
+      "html_url": "https://github.com/mary26pz/CAP6411-Team19-FinalProject/pull/1#discussion_r4819892340",
+      "user": {
+        "login": "Farbubby",
+        "id": 113227176,
+        "node_id": "U_kgDOBr-1qA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/113227176?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Farbubby",
+        "html_url": "https://github.com/Farbubby",
+        "followers_url": "https://api.github.com/users/Farbubby/followers",
+        "following_url": "https://api.github.com/users/Farbubby/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Farbubby/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Farbubby/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Farbubby/subscriptions",
+        "organizations_url": "https://api.github.com/users/Farbubby/orgs",
+        "repos_url": "https://api.github.com/users/Farbubby/repos",
+        "events_url": "https://api.github.com/users/Farbubby/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Farbubby/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "state": null,
+      "body": "I'll note that",
+      "path": "pruning/benchmark.py",
+      "line": 194,
+      "commit_id": "39dc0715b260a748f0c7bde7289a3a95776cb6e4",
+      "created_at": "2026-12-07T01:12:56Z",
+      "submitted_at": null
+    },
+    {
+      "html_url": "https://github.com/mary26pz/CAP6411-Team19-FinalProject/pull/1#discussion_r4819909231",
+      "user": {
+        "login": "Farbubby",
+        "id": 113227176,
+        "node_id": "U_kgDOBr-1qA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/113227176?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Farbubby",
+        "html_url": "https://github.com/Farbubby",
+        "followers_url": "https://api.github.com/users/Farbubby/followers",
+        "following_url": "https://api.github.com/users/Farbubby/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Farbubby/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Farbubby/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Farbubby/subscriptions",
+        "organizations_url": "https://api.github.com/users/Farbubby/orgs",
+        "repos_url": "https://api.github.com/users/Farbubby/repos",
+        "events_url": "https://api.github.com/users/Farbubby/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Farbubby/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "state": null,
+      "body": "I removed the flag to only use unpruned baseline",
+      "path": "pruning/benchmark.py",
+      "line": 194,
+      "commit_id": "39dc0715b260a748f0c7bde7289a3a95776cb6e4",
+      "created_at": "2026-12-07T01:16:45Z",
+      "submitted_at": null
+    }
+  ],
+  "conversation": [
+    {
+      "html_url": "https://github.com/mary26pz/CAP6411-Team19-FinalProject/pull/1#issuecomment-7468127741",
+      "user": {
+        "login": "mary26pz",
+        "id": 66336931,
+        "node_id": "MDQ6VXNlcjY2MzM2OTMx",
+        "avatar_url": "https://avatars.githubusercontent.com/u/66336931?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/mary26pz",
+        "html_url": "https://github.com/mary26pz",
+        "followers_url": "https://api.github.com/users/mary26pz/followers",
+        "following_url": "https://api.github.com/users/mary26pz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mary26pz/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/mary26pz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mary26pz/subscriptions",
+        "organizations_url": "https://api.github.com/users/mary26pz/orgs",
+        "repos_url": "https://api.github.com/users/mary26pz/repos",
+        "events_url": "https://api.github.com/users/mary26pz/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/mary26pz/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "state": null,
+      "body": "In `notebooks/osediff_pruning.ipynb`:\r\n\r\n- Please update the author name, which currently still lists my name.\r\n- Please update the hardware and environment documentation to reflect your RTX 5060 setup rather than Google Colab/Tesla T4.\r\n\r\nIdeally, we should also benchmark pruning on a Tesla T4 under the same experimental settings to ensure consistency with the quantization results. If time doesn't permit, we should document the hardware differences and compare relative improvements against our respective baselines rather than directly comparing absolute inference times.",
+      "path": null,
+      "line": null,
+      "commit_id": null,
+      "created_at": "2026-12-07T00:38:36Z",
+      "submitted_at": null
+    }
+  ]
+}

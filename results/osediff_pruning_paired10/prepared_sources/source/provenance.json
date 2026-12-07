@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/mary26pz/CAP6411-Team19-FinalProject",
+  "commit": "39dc0715b260a748f0c7bde7289a3a95776cb6e4",
+  "files_sha256": {
+    "updated_osediff.py": "a0c64a064d0c2bdc029567587947f2215b67785674f6c2253b1175d8e8768fe4",
+    "updated_test_osediff.py": "9e2053d07f581c3efb6544c04581c370f2bbe446bcceaa46ab0b596763a5bbf5",
+    "pruning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pruning/feed_forward_pruning.py": "45868c69f8fe4e39752b4ebc12a9ec2f2d600d1864e8bf5ac7e4aa7f359e0836",
+    "pruning/benchmark_runner.py": "583e6f80a942e68c62552118ebd41c0af230a728ab7382ccf5e2682022ac0747",
+    "pruning/benchmark.py": "cacb3cca3a9d92fa36f6588dbbfbc1035d11ab971e09ffb63045cfca3ddd7f61",
+    "upgraded-requirements.txt": "b29d821f6b7be7a492e8d11425d78467a2906fdce35b3edd4bbbb0953b045f96"
+  }
+}

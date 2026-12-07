@@ -1,0 +1,232 @@
+{
+  "mode": "baseline",
+  "gpu": "Tesla T4",
+  "torch": "2.0.1+cu117",
+  "warmup": 2,
+  "repeats": 5,
+  "seed": 42,
+  "images": [
+    {
+      "index": 0,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "wall, building, cigarette, pole, sign, smoke, street sign, tile wall, ,",
+      "latency_ms": [
+        361.7852260000518,
+        361.8557710000232,
+        361.4046690000805,
+        366.46911799994086,
+        359.03289999998833
+      ],
+      "median_latency_ms": 361.7852260000518,
+      "peak_allocated_bytes": 4263192064,
+      "peak_reserved_bytes": 4907335680
+    },
+    {
+      "index": 1,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": ", ,",
+      "latency_ms": [
+        373.73222200005785,
+        375.92732600001,
+        370.53980799998953,
+        367.42725099998097,
+        376.32839799994144
+      ],
+      "median_latency_ms": 373.73222200005785,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984
+    },
+    {
+      "index": 2,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "red, text, writing, ,",
+      "latency_ms": [
+        384.26600700006475,
+        364.241346999961,
+        378.4213769999951,
+        363.07207100003325,
+        352.86604700002044
+      ],
+      "median_latency_ms": 364.241346999961,
+      "peak_allocated_bytes": 4265027072,
+      "peak_reserved_bytes": 4911529984
+    },
+    {
+      "index": 3,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "attach, parking sign, pole, road sign, sign, speed limit sign, street sign, traffic sign, warning sign, writing, yellow, ,",
+      "latency_ms": [
+        362.7204709999887,
+        364.6303470000021,
+        361.3590119999799,
+        380.47185499999614,
+        366.69974100004765
+      ],
+      "median_latency_ms": 364.6303470000021,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984
+    },
+    {
+      "index": 4,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "clock, bell tower, building, church, church tower, peak, tower, sky, spire, tree, white, ,",
+      "latency_ms": [
+        364.11332200009383,
+        364.12508299997626,
+        364.69870899998114,
+        366.255492999926,
+        372.9635900000403
+      ],
+      "median_latency_ms": 364.69870899998114,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984
+    },
+    {
+      "index": 5,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "circuit board, electronic, ,",
+      "latency_ms": [
+        366.393460999916,
+        368.0351939999582,
+        371.409921999998,
+        377.21517300008145,
+        363.92056799991224
+      ],
+      "median_latency_ms": 368.0351939999582,
+      "peak_allocated_bytes": 4265027072,
+      "peak_reserved_bytes": 4911529984
+    },
+    {
+      "index": 6,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "bird, branch, parrot, perch, sit, tree branch, ,",
+      "latency_ms": [
+        382.38582299993595,
+        373.7030830000094,
+        374.10256700002265,
+        381.4585809999471,
+        373.5862089999955
+      ],
+      "median_latency_ms": 374.10256700002265,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984
+    },
+    {
+      "index": 7,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "black, building, office building, ,",
+      "latency_ms": [
+        367.48790499996176,
+        364.6100070000102,
+        362.2895180000114,
+        367.82312599996203,
+        366.32097599999724
+      ],
+      "median_latency_ms": 366.32097599999724,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984
+    },
+    {
+      "index": 8,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "animal, plant, tree, ,",
+      "latency_ms": [
+        371.41352100002223,
+        371.06426399998327,
+        373.2892619999575,
+        370.6191229999831,
+        375.1923769999621
+      ],
+      "median_latency_ms": 371.41352100002223,
+      "peak_allocated_bytes": 4265027072,
+      "peak_reserved_bytes": 4911529984
+    },
+    {
+      "index": 9,
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "prompt": "bench, park bench, ,",
+      "latency_ms": [
+        369.5272950000117,
+        371.9010070000195,
+        372.65132499999254,
+        371.3484759999801,
+        367.34611300005326
+      ],
+      "median_latency_ms": 371.3484759999801,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984
+    }
+  ],
+  "merge_lora": true,
+  "model_before_bytes": 2579905470,
+  "unet_before_bytes": 1731821448,
+  "model_tensor_bytes": 2579905470,
+  "unet_tensor_bytes": 1731821448,
+  "process_wall_seconds": 118.30486425499998,
+  "experiment_config": {
+    "commit": "cdd3b7b04850fa9bb7faf8f2187edd279cc96507",
+    "manifest_sha256": "88199a7370635a695e172d4771670e5238ba8bf0e0dda12f8e4f92ef9e5ee637",
+    "input": "/content/paired_input_6768afd2/data/test_LR",
+    "hr_dir": "/content/paired_input_6768afd2/data/test_HR",
+    "merge_lora": true,
+    "warmup": 2,
+    "repeats": 5,
+    "seed": 42,
+    "precision": "fp16",
+    "upscale": 4,
+    "process_size": 512,
+    "align_method": "adain",
+    "method": "symmetric per-output-channel INT8 weight storage; FP16 linear compute",
+    "notebook_source": "Mary notebooks/osediff_quantization.ipynb; derived paired evaluation"
+  }
+}

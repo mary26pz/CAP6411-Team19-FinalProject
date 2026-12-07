@@ -1,0 +1,421 @@
+{
+  "ratio": 0.0,
+  "seed": 42,
+  "warmup": 2,
+  "repeats": 5,
+  "precision": "fp16",
+  "merge_lora": true,
+  "gpu": "Tesla T4",
+  "torch": "2.0.1+cu117",
+  "images": [
+    {
+      "filename": "Canon_001_LR4.png",
+      "index": 0,
+      "prompt": "wall, building, cigarette, pole, sign, smoke, street sign, tile wall, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        378.64586300020164,
+        375.6103939995228,
+        374.6183370003564,
+        373.65066100028343,
+        378.48145499992825
+      ],
+      "median_latency_ms": 375.6103939995228,
+      "peak_allocated_bytes": 4263192064,
+      "peak_reserved_bytes": 4907335680,
+      "allocated_bytes_per_forward": [
+        4263192064,
+        4263192064,
+        4263192064,
+        4263192064,
+        4263192064
+      ],
+      "reserved_bytes_per_forward": [
+        4907335680,
+        4907335680,
+        4907335680,
+        4907335680,
+        4907335680
+      ]
+    },
+    {
+      "filename": "Canon_002_LR4.png",
+      "index": 1,
+      "prompt": ", ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        389.8207359998196,
+        367.9909470001803,
+        369.87364500055264,
+        367.7463230005742,
+        367.6678070005437
+      ],
+      "median_latency_ms": 367.9909470001803,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984,
+      "allocated_bytes_per_forward": [
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928
+      ],
+      "reserved_bytes_per_forward": [
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984
+      ]
+    },
+    {
+      "filename": "Canon_003_LR4.png",
+      "index": 2,
+      "prompt": "red, text, writing, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        368.9053710004373,
+        371.3524310005596,
+        372.26652299978014,
+        397.67497299999377,
+        370.04327999966335
+      ],
+      "median_latency_ms": 371.3524310005596,
+      "peak_allocated_bytes": 4265027072,
+      "peak_reserved_bytes": 4911529984,
+      "allocated_bytes_per_forward": [
+        4265027072,
+        4265027072,
+        4265027072,
+        4265027072,
+        4265027072
+      ],
+      "reserved_bytes_per_forward": [
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984
+      ]
+    },
+    {
+      "filename": "Canon_004_LR4.png",
+      "index": 3,
+      "prompt": "attach, parking sign, pole, road sign, sign, speed limit sign, street sign, traffic sign, warning sign, writing, yellow, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        371.3542559999041,
+        373.13344499943923,
+        372.09361899931537,
+        372.6301759998023,
+        372.34108699976787
+      ],
+      "median_latency_ms": 372.34108699976787,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984,
+      "allocated_bytes_per_forward": [
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928
+      ],
+      "reserved_bytes_per_forward": [
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984
+      ]
+    },
+    {
+      "filename": "Canon_005_LR4.png",
+      "index": 4,
+      "prompt": "clock, bell tower, building, church, church tower, peak, tower, sky, spire, tree, white, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        373.6487109999871,
+        374.0984770001887,
+        374.4688130000213,
+        376.76308499976585,
+        374.5090100001107
+      ],
+      "median_latency_ms": 374.4688130000213,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984,
+      "allocated_bytes_per_forward": [
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928
+      ],
+      "reserved_bytes_per_forward": [
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984
+      ]
+    },
+    {
+      "filename": "Nikon_001_LR4.png",
+      "index": 5,
+      "prompt": "circuit board, electronic, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        386.5593110003829,
+        393.248997000228,
+        389.66951299971697,
+        384.06249699983164,
+        383.1538799995542
+      ],
+      "median_latency_ms": 386.5593110003829,
+      "peak_allocated_bytes": 4265027072,
+      "peak_reserved_bytes": 4911529984,
+      "allocated_bytes_per_forward": [
+        4265027072,
+        4265027072,
+        4265027072,
+        4265027072,
+        4265027072
+      ],
+      "reserved_bytes_per_forward": [
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984
+      ]
+    },
+    {
+      "filename": "Nikon_002_LR4.png",
+      "index": 6,
+      "prompt": "bird, branch, parrot, perch, sit, tree branch, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        372.5515899996026,
+        377.53679399975226,
+        379.4670950001091,
+        374.7876860006727,
+        379.0530910000598
+      ],
+      "median_latency_ms": 377.53679399975226,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984,
+      "allocated_bytes_per_forward": [
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928
+      ],
+      "reserved_bytes_per_forward": [
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984
+      ]
+    },
+    {
+      "filename": "Nikon_003_LR4.png",
+      "index": 7,
+      "prompt": "black, building, office building, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        376.3955039994471,
+        381.32434399994963,
+        381.66937100049836,
+        376.04377700063196,
+        377.71882099968934
+      ],
+      "median_latency_ms": 377.71882099968934,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984,
+      "allocated_bytes_per_forward": [
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928
+      ],
+      "reserved_bytes_per_forward": [
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984
+      ]
+    },
+    {
+      "filename": "Nikon_004_LR4.png",
+      "index": 8,
+      "prompt": "animal, plant, tree, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        381.066527999792,
+        383.043390000239,
+        378.16818700048316,
+        382.95704899974226,
+        379.1647569996712
+      ],
+      "median_latency_ms": 381.066527999792,
+      "peak_allocated_bytes": 4265027072,
+      "peak_reserved_bytes": 4911529984,
+      "allocated_bytes_per_forward": [
+        4265027072,
+        4265027072,
+        4265027072,
+        4265027072,
+        4265027072
+      ],
+      "reserved_bytes_per_forward": [
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984
+      ]
+    },
+    {
+      "filename": "Nikon_005_LR4.png",
+      "index": 9,
+      "prompt": "bench, park bench, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        385.962097000629,
+        384.73137299934024,
+        387.56507899961434,
+        387.3895030001222,
+        396.2754670001232
+      ],
+      "median_latency_ms": 387.3895030001222,
+      "peak_allocated_bytes": 4264764928,
+      "peak_reserved_bytes": 4911529984,
+      "allocated_bytes_per_forward": [
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928,
+        4264764928
+      ],
+      "reserved_bytes_per_forward": [
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984,
+        4911529984
+      ]
+    }
+  ],
+  "source_sha256": {
+    "updated_osediff.py": "a0c64a064d0c2bdc029567587947f2215b67785674f6c2253b1175d8e8768fe4",
+    "updated_test_osediff.py": "9e2053d07f581c3efb6544c04581c370f2bbe446bcceaa46ab0b596763a5bbf5",
+    "upstream_osediff.py": "5f7b607067381dd517614b8980e91c8a7d11b6d4133f82fe612de9694fff1073",
+    "upstream_test_osediff.py": "5fa36ba75eadc2922a13283912f1a4784dba5a32934c3d16f1eb179eb18aaabd",
+    "pruning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pruning/benchmark_runner.py": "583e6f80a942e68c62552118ebd41c0af230a728ab7382ccf5e2682022ac0747",
+    "pruning/feed_forward_pruning.py": "45868c69f8fe4e39752b4ebc12a9ec2f2d600d1864e8bf5ac7e4aa7f359e0836",
+    "pruning/benchmark.py": "cacb3cca3a9d92fa36f6588dbbfbc1035d11ab971e09ffb63045cfca3ddd7f61"
+  },
+  "timing_scope": "OSEDiff model forward only; seed reset before interval; CUDA synchronize before/after. Excludes RAM captioning, input preprocessing/transfers, loading, saving and metrics.",
+  "memory_scope": "CUDA process allocator peak during measured forward including resident models; not total hardware usage. Logical tensor bytes exclude the separate RAM caption model.",
+  "model_tensor_bytes": 2579905470,
+  "unet_tensor_bytes": 1731821448,
+  "model_parameter_count": 1289952427,
+  "unet_parameter_count": 865910724,
+  "ffn_widths": {
+    "down_blocks.0.attentions.0.transformer_blocks.0.ff": 1280,
+    "down_blocks.0.attentions.1.transformer_blocks.0.ff": 1280,
+    "down_blocks.1.attentions.0.transformer_blocks.0.ff": 2560,
+    "down_blocks.1.attentions.1.transformer_blocks.0.ff": 2560,
+    "down_blocks.2.attentions.0.transformer_blocks.0.ff": 5120,
+    "down_blocks.2.attentions.1.transformer_blocks.0.ff": 5120,
+    "up_blocks.1.attentions.0.transformer_blocks.0.ff": 5120,
+    "up_blocks.1.attentions.1.transformer_blocks.0.ff": 5120,
+    "up_blocks.1.attentions.2.transformer_blocks.0.ff": 5120,
+    "up_blocks.2.attentions.0.transformer_blocks.0.ff": 2560,
+    "up_blocks.2.attentions.1.transformer_blocks.0.ff": 2560,
+    "up_blocks.2.attentions.2.transformer_blocks.0.ff": 2560,
+    "up_blocks.3.attentions.0.transformer_blocks.0.ff": 1280,
+    "up_blocks.3.attentions.1.transformer_blocks.0.ff": 1280,
+    "up_blocks.3.attentions.2.transformer_blocks.0.ff": 1280,
+    "mid_block.attentions.0.transformer_blocks.0.ff": 5120
+  },
+  "process_wall_seconds": 113.9298595350001,
+  "prediction_sha256": {
+    "Canon_001_LR4.png": "d35ccfb8896697d2dadb1441cf6bae562fba681cb85f238ca72a83ae3931b2f3",
+    "Canon_002_LR4.png": "d553cc1bad5fc1d230d50cf69e8bf9a07518625234f2173f86d7f6b793166239",
+    "Canon_003_LR4.png": "5b25d944395fe3e53b7d7fa94f79a7ff2ff1d7de1778477a6bf773a5d128e31c",
+    "Canon_004_LR4.png": "2c81be0c91ce66b5061fee2332257eb6c1aaeb939810409bd372648ffca80f54",
+    "Canon_005_LR4.png": "91e1ebfcc8e3ec978e2d62d518073ee12624bcceaabb33678c5082c7e897ece7",
+    "Nikon_001_LR4.png": "b338cfbe8e7fe62feb0b393a274fa2ee60447fa8212d05ae12a4bcd276c02e35",
+    "Nikon_002_LR4.png": "abe78b713e74d4c38d3c3cee663c3d59df0d73132bc08028a6bcee098e84b3f0",
+    "Nikon_003_LR4.png": "a9f24c8bdb6cca179a117e36491d9d1c9640a4dae26002d72f5e15d534e06f7a",
+    "Nikon_004_LR4.png": "a0f67dbe5b68b0bf9a310423acc854ada2585119f64b26025da1889e1d66fed3",
+    "Nikon_005_LR4.png": "c633e5c2e70f6ac3e3138a46868848c3f6caefd28701914645d0f5a1b9902def"
+  },
+  "fresh_control_matches_previous_original": {
+    "Canon_001_LR4.png": false,
+    "Canon_002_LR4.png": false,
+    "Canon_003_LR4.png": false,
+    "Canon_004_LR4.png": false,
+    "Canon_005_LR4.png": false,
+    "Nikon_001_LR4.png": false,
+    "Nikon_002_LR4.png": false,
+    "Nikon_003_LR4.png": false,
+    "Nikon_004_LR4.png": false,
+    "Nikon_005_LR4.png": false
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "filename": "Canon_001_LR4.png",
+    "hr_sha256": "93aa7efa55fa00d2162900c9c4609313558aec44a61901e90e3fe3b2b12180a4",
+    "methods": {
+      "original": {
+        "psnr_y_db": 25.795551300048828,
+        "ssim_y": 0.8511624209204711,
+        "lpips": null,
+        "prediction_sha256": "d52697fd8f5072d4a19f72539a62620ed6261ea5b49014485326c83e4d1105f2"
+      },
+      "packed_int8": {
+        "psnr_y_db": 25.83521842956543,
+        "ssim_y": 0.8528682583411388,
+        "lpips": null,
+        "prediction_sha256": "575080f6752e5210572f411cfad7721140bee9ffed766e274d765f3ef2247e23"
+      }
+    }
+  },
+  {
+    "filename": "Canon_002_LR4.png",
+    "hr_sha256": "d20b3f5daad3a02b8e20e50cb3d57d3a05427e213f5ad774855a35756500f59b",
+    "methods": {
+      "original": {
+        "psnr_y_db": 24.043371200561523,
+        "ssim_y": 0.7350495105828746,
+        "lpips": null,
+        "prediction_sha256": "47bb89b4ca16e38df9610521dc44b8c6e1dc1fcac1124e4ef1cdc1c12ee12454"
+      },
+      "packed_int8": {
+        "psnr_y_db": 24.032411575317383,
+        "ssim_y": 0.7355062294767474,
+        "lpips": null,
+        "prediction_sha256": "89ceb7bc91f6adcf326c3f30eb98162cfd37bb2d5d5347c238b53a8f5791b902"
+      }
+    }
+  },
+  {
+    "filename": "Canon_003_LR4.png",
+    "hr_sha256": "24b1a44234536a42f34f8bb5de2ce063bbfca60d14bb0e49e3339a4d41533671",
+    "methods": {
+      "original": {
+        "psnr_y_db": 23.223587036132812,
+        "ssim_y": 0.8558820146594639,
+        "lpips": null,
+        "prediction_sha256": "5c22c9d26a32badb9abece811ce4285721db970bf93972116a51f79c5113baca"
+      },
+      "packed_int8": {
+        "psnr_y_db": 23.21493148803711,
+        "ssim_y": 0.8558654953524398,
+        "lpips": null,
+        "prediction_sha256": "6d2784ff69f730876cf203af391e444dc8ceaa4eeffbd1e86f97dfff1c8e2b4c"
+      }
+    }
+  },
+  {
+    "filename": "Canon_004_LR4.png",
+    "hr_sha256": "2d2a4ce8bf6e76dd1647deb5fa3c507601415a4ab28858ec5519600f521ae250",
+    "methods": {
+      "original": {
+        "psnr_y_db": 27.963790893554688,
+        "ssim_y": 0.92034083910431,
+        "lpips": null,
+        "prediction_sha256": "aedcc3a4cd1a7c727e14972ba9cfc9f1ccb214f5116c8e4579c6118bd30290a0"
+      },
+      "packed_int8": {
+        "psnr_y_db": 27.971420288085938,
+        "ssim_y": 0.9203673153558438,
+        "lpips": null,
+        "prediction_sha256": "79530bbae3bb906ff6cc82518e93a3a1272f80d5bdae7d010f4e3ad084ef4ddb"
+      }
+    }
+  },
+  {
+    "filename": "Canon_005_LR4.png",
+    "hr_sha256": "31b3811b5507e22a6a8507025afef1361fb32dd1edd834ed2374d35fbb4eceda",
+    "methods": {
+      "original": {
+        "psnr_y_db": 26.758031845092773,
+        "ssim_y": 0.8286264877093861,
+        "lpips": null,
+        "prediction_sha256": "8be36f42e9dcdd5f61308007d6fe1eaf84fe7b47b9f6083e78297b48711e045d"
+      },
+      "packed_int8": {
+        "psnr_y_db": 26.76755142211914,
+        "ssim_y": 0.8290123280799051,
+        "lpips": null,
+        "prediction_sha256": "5510c30503f44575e949ce394b2e412c2dff05fec39bcdfbf479f4dafa912d36"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_001_LR4.png",
+    "hr_sha256": "79a5b0731f9bdbd5c3506a713e04896bd51cc40c617255cf73820bd207c99acb",
+    "methods": {
+      "original": {
+        "psnr_y_db": 22.74038314819336,
+        "ssim_y": 0.8203797729817223,
+        "lpips": null,
+        "prediction_sha256": "9d8048da220fb33bd21b651f464929709e4682974881e8f8c5df58fa9b1fb138"
+      },
+      "packed_int8": {
+        "psnr_y_db": 22.713783264160156,
+        "ssim_y": 0.820186117073828,
+        "lpips": null,
+        "prediction_sha256": "1100522e85754b1cf8890aadd3b2798f4ec2f98d7ee2536088ee881f97e9bb6d"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_002_LR4.png",
+    "hr_sha256": "313d4de595b939ca33790479b1c43e9ce5b70586f18db00b4e75bb22a3ffd9b2",
+    "methods": {
+      "original": {
+        "psnr_y_db": 25.780136108398438,
+        "ssim_y": 0.8666934968639833,
+        "lpips": null,
+        "prediction_sha256": "a1dce4538af0bc00e64da38ef9c815eac9e3b285bc006fcce7d1d872984d662c"
+      },
+      "packed_int8": {
+        "psnr_y_db": 25.802513122558594,
+        "ssim_y": 0.8671683920281795,
+        "lpips": null,
+        "prediction_sha256": "eff65b1f28090edbcf7d07c16d5f4b136880d8dce76eb8021539846bdd7bad1f"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_003_LR4.png",
+    "hr_sha256": "41d9ec0f74885fcff58064d9851fd5ef5af758c2595ea9ef62aa81849b21c9a6",
+    "methods": {
+      "original": {
+        "psnr_y_db": 21.913930892944336,
+        "ssim_y": 0.839845068836701,
+        "lpips": null,
+        "prediction_sha256": "92e5794b815015c904b1de5202cbc858831fd91b900f94a3f690e43ff0e4df2f"
+      },
+      "packed_int8": {
+        "psnr_y_db": 21.837562561035156,
+        "ssim_y": 0.838194376438528,
+        "lpips": null,
+        "prediction_sha256": "4e89023a1c2a1c9d028c911770692a628ec4cc231bad6469a7915b4fe3a6f14c"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_004_LR4.png",
+    "hr_sha256": "9d5a42c9e42e20462a72e27c377264bb22e6c49b0dca6c60efe48231491b5c3e",
+    "methods": {
+      "original": {
+        "psnr_y_db": 25.875133514404297,
+        "ssim_y": 0.8489082706243276,
+        "lpips": null,
+        "prediction_sha256": "38ac2deadea5e7da651909f0f0283db32e0a33e4bd9617a1a222099ace3bbb53"
+      },
+      "packed_int8": {
+        "psnr_y_db": 25.907976150512695,
+        "ssim_y": 0.8494988243002096,
+        "lpips": null,
+        "prediction_sha256": "ab6b22b30333f389289325753e341dfea39dc90e8dc543d70727bf3744ddd8af"
+      }
+    }
+  },
+  {
+    "filename": "Nikon_005_LR4.png",
+    "hr_sha256": "94fbd2bc78cab5eb8d8e370d70aa5d5e0da9e798f402c0befadabd7a463c7863",
+    "methods": {
+      "original": {
+        "psnr_y_db": 23.24932861328125,
+        "ssim_y": 0.6066599885740823,
+        "lpips": null,
+        "prediction_sha256": "9b511d1d3a916dfe8e9e9ccd86241262c33f047be09404cd9900bc5bc9a61fb5"
+      },
+      "packed_int8": {
+        "psnr_y_db": 23.258974075317383,
+        "ssim_y": 0.6068944285848306,
+        "lpips": null,
+        "prediction_sha256": "5b5a40f59ccb6e4c5267ba6220fbf35a74df04dee46cce560f1262d0dd76cadd"
+      }
+    }
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": [
+    "scale positional/keyword acceptance matches archived fix and ordinary linear for FP32/FP64; parameter ids/storage/values/logical bytes unchanged; unmerged rejected",
+    "explicit resume reuses all four validated copied variants and scoring without invoking a subprocess; all percentages return results",
+    "resume rejects config drift",
+    "resume rejects source mutation",
+    "resume rejects prediction mutation",
+    "resume rejects unsealed/partial completed directory",
+    "resume rejects failed partial stage",
+    "resume rejects modified raw measurements",
+    "semantic validation rejects negative timing independently of checksum",
+    "resume rejects partial scoring stage",
+    "failure shows actual traceback tail; full log preserved and overwrite refused",
+    "copied-evidence export records actual path, executed runner/sources and verified file checksums; no pycache",
+    "all script/notebook syntax valid; imported original evidence byte-identical"
+  ],
+  "torch": "2.5.1",
+  "device": "CPU",
+  "gpu_inference_rerun": false,
+  "fixture_limit": "Resume tests use temporary copies of real archived predictions/measurements with explicit new-schema provenance fixtures. They do not claim cleaned-run GPU execution.",
+  "cleaned_notebook_rerun_end_to_end": false
+}

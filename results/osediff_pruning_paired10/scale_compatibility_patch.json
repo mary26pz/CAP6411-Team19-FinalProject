@@ -1,0 +1,6 @@
+{
+  "reason": "Legacy Diffusers passes scale to pruned linear layers",
+  "scope": "Benchmark wrapper only; merged LoRA required",
+  "original_sha256": "37f60381490ba9d849d70d9568bb3e187ee39ace68690ecbbce443a8e1f70802",
+  "patched_sha256": "2f59db4dbef08b3afb9793394fcec0be6cef190e33742c096dda8631846570e5"
+}

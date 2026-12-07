@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "scene": "Canon_001_LR4.png",
+  "compatibility_fix": "Accept unused scale argument after LoRA merging"
+}

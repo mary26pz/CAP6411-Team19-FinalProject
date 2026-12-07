@@ -1,0 +1,33 @@
+{
+  "pairs": 10,
+  "means": {
+    "original": {
+      "psnr_y_db": 24.73432445526123,
+      "ssim_y": 0.8173547870857322,
+      "lpips": 0.19259281381964682
+    },
+    "packed_int8": {
+      "psnr_y_db": 24.734234237670897,
+      "ssim_y": 0.817556176503165,
+      "lpips": 0.19283943772315978
+    }
+  },
+  "discrepancies": {
+    "max_abs_exported_vs_local_psnr_ssim_difference": 1.1102230246251565e-16,
+    "all_exactly_equal": false,
+    "prediction_hashes_match_export": true,
+    "lpips_protocol_and_weight_hashes_match_span_bicubic": true
+  },
+  "efficiency": {
+    "baseline": {
+      "median_of_image_medians_ms": 367.1780849999777,
+      "model_tensor_bytes": 2579905470,
+      "unet_tensor_bytes": 1731821448
+    },
+    "int8": {
+      "median_of_image_medians_ms": 404.6246999999994,
+      "model_tensor_bytes": 2279724990,
+      "unet_tensor_bytes": 1431640968
+    }
+  }
+}

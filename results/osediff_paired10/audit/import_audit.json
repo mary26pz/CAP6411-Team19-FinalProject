@@ -1,0 +1,358 @@
+{
+  "archive_sha256": "3c767f89cd5eca9823596d91e352b5fb161775d2c1e27e5da8140c3882ce749c",
+  "archive_bytes": 8168699,
+  "extracted_file_sha256": {
+    "efficiency.csv": "06c7836d06063278258132281a355634c5bfd0400c7e59201281f6d1e673ff3d",
+    "qualitative_comparison.png": "b9dde26703bbe1497d585c847b6f45dd2a6dea888f8e00a17e0a37821a38a3bf",
+    "baseline_metrics.json": "f8b85c27463b6e375659cf5807a86fc14021bd372eed61a0c27cde6d711a8775",
+    "int8_metrics.json": "2ec8b6a8ce93f87cdd4ed282ff473b993610539f63952ef01d468809fb09f1b7",
+    "config.json": "bd32d42b3560ca380baad29e00019eea476dfd074273702cdaa6b495d2e5e532",
+    "quant_benchmark.py": "0a7a875b7adc082e9f83b34652ce99d40d5b3d77fef22a9bdc09e19b5a848aed",
+    "requirements_resolved.txt": "dfbd07def42fba87117a5ee4cb8796a12a7813bf1767452905ad8ddd9fb4eb95",
+    "environment.json": "03382843e7e73b57e04973ca34d03de648ac079d2bb05335342ddb1b6ff10cc4",
+    "baseline/Nikon_005_LR4.png": "9b511d1d3a916dfe8e9e9ccd86241262c33f047be09404cd9900bc5bc9a61fb5",
+    "baseline/Canon_004_LR4.png": "aedcc3a4cd1a7c727e14972ba9cfc9f1ccb214f5116c8e4579c6118bd30290a0",
+    "baseline/Nikon_004_LR4.png": "38ac2deadea5e7da651909f0f0283db32e0a33e4bd9617a1a222099ace3bbb53",
+    "baseline/Canon_005_LR4.png": "8be36f42e9dcdd5f61308007d6fe1eaf84fe7b47b9f6083e78297b48711e045d",
+    "baseline/Canon_003_LR4.png": "5c22c9d26a32badb9abece811ce4285721db970bf93972116a51f79c5113baca",
+    "baseline/Nikon_002_LR4.png": "a1dce4538af0bc00e64da38ef9c815eac9e3b285bc006fcce7d1d872984d662c",
+    "baseline/Canon_002_LR4.png": "47bb89b4ca16e38df9610521dc44b8c6e1dc1fcac1124e4ef1cdc1c12ee12454",
+    "baseline/Nikon_003_LR4.png": "92e5794b815015c904b1de5202cbc858831fd91b900f94a3f690e43ff0e4df2f",
+    "baseline/Nikon_001_LR4.png": "9d8048da220fb33bd21b651f464929709e4682974881e8f8c5df58fa9b1fb138",
+    "baseline/Canon_001_LR4.png": "d52697fd8f5072d4a19f72539a62620ed6261ea5b49014485326c83e4d1105f2",
+    "baseline/txt/Canon_004_LR4.txt": "d71b27db39236b9ceb7cbf7054a5f73e27d37a858ac7e0f4fde23a42355e6e95",
+    "baseline/txt/Nikon_005_LR4.txt": "8ce2e2cee4ee444cf586350cb115ff9c08dff2678678ff48dc5ea0ec0757919a",
+    "baseline/txt/Canon_005_LR4.txt": "7b06fe33eef098be80fdcb28faf4c610e69a52f4b2cf539a105d938cda4c8aed",
+    "baseline/txt/Nikon_004_LR4.txt": "6db2ed33196f30aa1ed11a01ddb899c35b3b6357ad36b3040b0b9c195faca8c0",
+    "baseline/txt/Nikon_001_LR4.txt": "b82d91a9ea52c124ffa682a2c7a8d53920e9ffb166d08820c497323a4cae513a",
+    "baseline/txt/Canon_001_LR4.txt": "cd547245c7b7c07642447296432e274af6c688bbbffcf61aa709a8d041db288b",
+    "baseline/txt/Nikon_002_LR4.txt": "24fa6fc4a7e1b9d959b8f1b12bb13b6a5cc58d6084de0fba3fa33912e78c36af",
+    "baseline/txt/Canon_003_LR4.txt": "55439143e1897c372496e9ffd7fae1a1a0b3d8932896c09f7f33d9bded10cec9",
+    "baseline/txt/Nikon_003_LR4.txt": "02a201f4b69076f01a815482589ff10bcd97ed39871b76e0be4a67ddc27a46b3",
+    "baseline/txt/Canon_002_LR4.txt": "30da5214bce8e13e83682b78747c23b2ed0a78260a36bda5c47ef8c9c6678e32",
+    "docs/evaluation_protocol.md": "d3e44ceecf14c4af0e473287000522fa190fe96a2721cf83394bfcb7a6400857",
+    "docs/metric_sources/pyiqa_0.1.10_LICENSE": "d0f6b6b34a6e81202834aa8233f5b304689115b900078ac62aff510f3b4a944c",
+    "scripts/score_predictions.py": "24dce7ba80aa600db75e39eeca69c17c0147889309de52eaa718790185c8b052",
+    "scripts/evaluation_metrics.py": "87e449fe316b8aadd9e7250c01768cc3b9b40ee3c4109dc67845aa830a28688a",
+    "int8/Nikon_005_LR4.png": "5b5a40f59ccb6e4c5267ba6220fbf35a74df04dee46cce560f1262d0dd76cadd",
+    "int8/Canon_004_LR4.png": "79530bbae3bb906ff6cc82518e93a3a1272f80d5bdae7d010f4e3ad084ef4ddb",
+    "int8/Nikon_004_LR4.png": "ab6b22b30333f389289325753e341dfea39dc90e8dc543d70727bf3744ddd8af",
+    "int8/Canon_005_LR4.png": "5510c30503f44575e949ce394b2e412c2dff05fec39bcdfbf479f4dafa912d36",
+    "int8/Canon_003_LR4.png": "6d2784ff69f730876cf203af391e444dc8ceaa4eeffbd1e86f97dfff1c8e2b4c",
+    "int8/Nikon_002_LR4.png": "eff65b1f28090edbcf7d07c16d5f4b136880d8dce76eb8021539846bdd7bad1f",
+    "int8/Canon_002_LR4.png": "89ceb7bc91f6adcf326c3f30eb98162cfd37bb2d5d5347c238b53a8f5791b902",
+    "int8/Nikon_003_LR4.png": "4e89023a1c2a1c9d028c911770692a628ec4cc231bad6469a7915b4fe3a6f14c",
+    "int8/Nikon_001_LR4.png": "1100522e85754b1cf8890aadd3b2798f4ec2f98d7ee2536088ee881f97e9bb6d",
+    "int8/Canon_001_LR4.png": "575080f6752e5210572f411cfad7721140bee9ffed766e274d765f3ef2247e23",
+    "int8/txt/Canon_004_LR4.txt": "d71b27db39236b9ceb7cbf7054a5f73e27d37a858ac7e0f4fde23a42355e6e95",
+    "int8/txt/Nikon_005_LR4.txt": "8ce2e2cee4ee444cf586350cb115ff9c08dff2678678ff48dc5ea0ec0757919a",
+    "int8/txt/Canon_005_LR4.txt": "7b06fe33eef098be80fdcb28faf4c610e69a52f4b2cf539a105d938cda4c8aed",
+    "int8/txt/Nikon_004_LR4.txt": "6db2ed33196f30aa1ed11a01ddb899c35b3b6357ad36b3040b0b9c195faca8c0",
+    "int8/txt/Nikon_001_LR4.txt": "b82d91a9ea52c124ffa682a2c7a8d53920e9ffb166d08820c497323a4cae513a",
+    "int8/txt/Canon_001_LR4.txt": "cd547245c7b7c07642447296432e274af6c688bbbffcf61aa709a8d041db288b",
+    "int8/txt/Nikon_002_LR4.txt": "24fa6fc4a7e1b9d959b8f1b12bb13b6a5cc58d6084de0fba3fa33912e78c36af",
+    "int8/txt/Canon_003_LR4.txt": "55439143e1897c372496e9ffd7fae1a1a0b3d8932896c09f7f33d9bded10cec9",
+    "int8/txt/Nikon_003_LR4.txt": "02a201f4b69076f01a815482589ff10bcd97ed39871b76e0be4a67ddc27a46b3",
+    "int8/txt/Canon_002_LR4.txt": "30da5214bce8e13e83682b78747c23b2ed0a78260a36bda5c47ef8c9c6678e32",
+    "manifests/realsr_pilot10.json": "88199a7370635a695e172d4771670e5238ba8bf0e0dda12f8e4f92ef9e5ee637",
+    "shared_quality/summary.json": "fa994a23cb7db35b9a909bd537c734239117a6de9b1c89499174dde653742c97",
+    "shared_quality/per_image.json": "cfb0f29ca1e82c6d7d10bc78ce7a02627bff6c631ee7339519b5fcf014fa58f5",
+    "shared_quality/environment.json": "fc6b1aad9198aad70891fac18e7a249a66420db16ceacc315f5393120df58e4d"
+  },
+  "archive_paths_validated": true,
+  "excluded": "__pycache__ entries",
+  "config_verified": {
+    "commit": "cdd3b7b04850fa9bb7faf8f2187edd279cc96507",
+    "manifest_sha256": "88199a7370635a695e172d4771670e5238ba8bf0e0dda12f8e4f92ef9e5ee637",
+    "seed": 42,
+    "precision": "fp16",
+    "upscale": 4,
+    "process_size": 512,
+    "align_method": "adain",
+    "merge_lora": true,
+    "warmup": 2,
+    "repeats": 5
+  },
+  "timing_identity_limitation": "Raw benchmark images have indices, not filenames. Filename mapping is inferred from pinned sorted-PNG runner order and cross-checked against every saved caption; not cryptographic proof of runtime execution.",
+  "variants": {
+    "baseline": {
+      "predictions": 10,
+      "timings": 50,
+      "median_of_image_medians_ms": 367.1780849999777,
+      "records": [
+        {
+          "filename": "Canon_001_LR4.png",
+          "prediction_sha256": "d52697fd8f5072d4a19f72539a62620ed6261ea5b49014485326c83e4d1105f2",
+          "prompt": "wall, building, cigarette, pole, sign, smoke, street sign, tile wall, ,",
+          "latency_ms": [
+            361.7852260000518,
+            361.8557710000232,
+            361.4046690000805,
+            366.46911799994086,
+            359.03289999998833
+          ],
+          "median_latency_ms": 361.7852260000518
+        },
+        {
+          "filename": "Canon_002_LR4.png",
+          "prediction_sha256": "47bb89b4ca16e38df9610521dc44b8c6e1dc1fcac1124e4ef1cdc1c12ee12454",
+          "prompt": ", ,",
+          "latency_ms": [
+            373.73222200005785,
+            375.92732600001,
+            370.53980799998953,
+            367.42725099998097,
+            376.32839799994144
+          ],
+          "median_latency_ms": 373.73222200005785
+        },
+        {
+          "filename": "Canon_003_LR4.png",
+          "prediction_sha256": "5c22c9d26a32badb9abece811ce4285721db970bf93972116a51f79c5113baca",
+          "prompt": "red, text, writing, ,",
+          "latency_ms": [
+            384.26600700006475,
+            364.241346999961,
+            378.4213769999951,
+            363.07207100003325,
+            352.86604700002044
+          ],
+          "median_latency_ms": 364.241346999961
+        },
+        {
+          "filename": "Canon_004_LR4.png",
+          "prediction_sha256": "aedcc3a4cd1a7c727e14972ba9cfc9f1ccb214f5116c8e4579c6118bd30290a0",
+          "prompt": "attach, parking sign, pole, road sign, sign, speed limit sign, street sign, traffic sign, warning sign, writing, yellow, ,",
+          "latency_ms": [
+            362.7204709999887,
+            364.6303470000021,
+            361.3590119999799,
+            380.47185499999614,
+            366.69974100004765
+          ],
+          "median_latency_ms": 364.6303470000021
+        },
+        {
+          "filename": "Canon_005_LR4.png",
+          "prediction_sha256": "8be36f42e9dcdd5f61308007d6fe1eaf84fe7b47b9f6083e78297b48711e045d",
+          "prompt": "clock, bell tower, building, church, church tower, peak, tower, sky, spire, tree, white, ,",
+          "latency_ms": [
+            364.11332200009383,
+            364.12508299997626,
+            364.69870899998114,
+            366.255492999926,
+            372.9635900000403
+          ],
+          "median_latency_ms": 364.69870899998114
+        },
+        {
+          "filename": "Nikon_001_LR4.png",
+          "prediction_sha256": "9d8048da220fb33bd21b651f464929709e4682974881e8f8c5df58fa9b1fb138",
+          "prompt": "circuit board, electronic, ,",
+          "latency_ms": [
+            366.393460999916,
+            368.0351939999582,
+            371.409921999998,
+            377.21517300008145,
+            363.92056799991224
+          ],
+          "median_latency_ms": 368.0351939999582
+        },
+        {
+          "filename": "Nikon_002_LR4.png",
+          "prediction_sha256": "a1dce4538af0bc00e64da38ef9c815eac9e3b285bc006fcce7d1d872984d662c",
+          "prompt": "bird, branch, parrot, perch, sit, tree branch, ,",
+          "latency_ms": [
+            382.38582299993595,
+            373.7030830000094,
+            374.10256700002265,
+            381.4585809999471,
+            373.5862089999955
+          ],
+          "median_latency_ms": 374.10256700002265
+        },
+        {
+          "filename": "Nikon_003_LR4.png",
+          "prediction_sha256": "92e5794b815015c904b1de5202cbc858831fd91b900f94a3f690e43ff0e4df2f",
+          "prompt": "black, building, office building, ,",
+          "latency_ms": [
+            367.48790499996176,
+            364.6100070000102,
+            362.2895180000114,
+            367.82312599996203,
+            366.32097599999724
+          ],
+          "median_latency_ms": 366.32097599999724
+        },
+        {
+          "filename": "Nikon_004_LR4.png",
+          "prediction_sha256": "38ac2deadea5e7da651909f0f0283db32e0a33e4bd9617a1a222099ace3bbb53",
+          "prompt": "animal, plant, tree, ,",
+          "latency_ms": [
+            371.41352100002223,
+            371.06426399998327,
+            373.2892619999575,
+            370.6191229999831,
+            375.1923769999621
+          ],
+          "median_latency_ms": 371.41352100002223
+        },
+        {
+          "filename": "Nikon_005_LR4.png",
+          "prediction_sha256": "9b511d1d3a916dfe8e9e9ccd86241262c33f047be09404cd9900bc5bc9a61fb5",
+          "prompt": "bench, park bench, ,",
+          "latency_ms": [
+            369.5272950000117,
+            371.9010070000195,
+            372.65132499999254,
+            371.3484759999801,
+            367.34611300005326
+          ],
+          "median_latency_ms": 371.3484759999801
+        }
+      ],
+      "model_tensor_bytes": 2579905470,
+      "unet_tensor_bytes": 1731821448
+    },
+    "int8": {
+      "predictions": 10,
+      "timings": 50,
+      "median_of_image_medians_ms": 404.6246999999994,
+      "records": [
+        {
+          "filename": "Canon_001_LR4.png",
+          "prediction_sha256": "575080f6752e5210572f411cfad7721140bee9ffed766e274d765f3ef2247e23",
+          "prompt": "wall, building, cigarette, pole, sign, smoke, street sign, tile wall, ,",
+          "latency_ms": [
+            399.4490389999328,
+            400.58024400002523,
+            397.96689600007085,
+            399.3628059999992,
+            400.6367340000452
+          ],
+          "median_latency_ms": 399.4490389999328
+        },
+        {
+          "filename": "Canon_002_LR4.png",
+          "prediction_sha256": "89ceb7bc91f6adcf326c3f30eb98162cfd37bb2d5d5347c238b53a8f5791b902",
+          "prompt": ", ,",
+          "latency_ms": [
+            403.0342529999871,
+            404.5074859999431,
+            404.1640010000265,
+            407.12691500004894,
+            404.5693380001012
+          ],
+          "median_latency_ms": 404.5074859999431
+        },
+        {
+          "filename": "Canon_003_LR4.png",
+          "prediction_sha256": "6d2784ff69f730876cf203af391e444dc8ceaa4eeffbd1e86f97dfff1c8e2b4c",
+          "prompt": "red, text, writing, ,",
+          "latency_ms": [
+            390.59275400006754,
+            405.3874649999898,
+            399.94807200002924,
+            409.10612400000446,
+            400.8523759999889
+          ],
+          "median_latency_ms": 400.8523759999889
+        },
+        {
+          "filename": "Canon_004_LR4.png",
+          "prediction_sha256": "79530bbae3bb906ff6cc82518e93a3a1272f80d5bdae7d010f4e3ad084ef4ddb",
+          "prompt": "attach, parking sign, pole, road sign, sign, speed limit sign, street sign, traffic sign, warning sign, writing, yellow, ,",
+          "latency_ms": [
+            424.83644100002493,
+            409.51972400000614,
+            398.51113999998233,
+            409.527126999933,
+            406.23119999997925
+          ],
+          "median_latency_ms": 409.51972400000614
+        },
+        {
+          "filename": "Canon_005_LR4.png",
+          "prediction_sha256": "5510c30503f44575e949ce394b2e412c2dff05fec39bcdfbf479f4dafa912d36",
+          "prompt": "clock, bell tower, building, church, church tower, peak, tower, sky, spire, tree, white, ,",
+          "latency_ms": [
+            405.2567710000403,
+            404.8007659999939,
+            400.8745099999942,
+            402.9085140000461,
+            403.3390250000366
+          ],
+          "median_latency_ms": 403.3390250000366
+        },
+        {
+          "filename": "Nikon_001_LR4.png",
+          "prediction_sha256": "1100522e85754b1cf8890aadd3b2798f4ec2f98d7ee2536088ee881f97e9bb6d",
+          "prompt": "circuit board, electronic, ,",
+          "latency_ms": [
+            405.1970000000438,
+            403.14976900003785,
+            403.17993399992247,
+            407.4490100000503,
+            402.75337000002764
+          ],
+          "median_latency_ms": 403.17993399992247
+        },
+        {
+          "filename": "Nikon_002_LR4.png",
+          "prediction_sha256": "eff65b1f28090edbcf7d07c16d5f4b136880d8dce76eb8021539846bdd7bad1f",
+          "prompt": "bird, branch, parrot, perch, sit, tree branch, ,",
+          "latency_ms": [
+            404.48612300008335,
+            406.8383400000357,
+            403.13101900005677,
+            405.85864299998775,
+            404.74191400005566
+          ],
+          "median_latency_ms": 404.74191400005566
+        },
+        {
+          "filename": "Nikon_003_LR4.png",
+          "prediction_sha256": "4e89023a1c2a1c9d028c911770692a628ec4cc231bad6469a7915b4fe3a6f14c",
+          "prompt": "black, building, office building, ,",
+          "latency_ms": [
+            411.2264180000693,
+            406.82192200006284,
+            405.8981069999845,
+            409.08406100004413,
+            419.8566600000504
+          ],
+          "median_latency_ms": 409.08406100004413
+        },
+        {
+          "filename": "Nikon_004_LR4.png",
+          "prediction_sha256": "ab6b22b30333f389289325753e341dfea39dc90e8dc543d70727bf3744ddd8af",
+          "prompt": "animal, plant, tree, ,",
+          "latency_ms": [
+            418.18017099990357,
+            413.1933910000498,
+            419.98224499991466,
+            405.31396700009736,
+            405.1785870000231
+          ],
+          "median_latency_ms": 413.1933910000498
+        },
+        {
+          "filename": "Nikon_005_LR4.png",
+          "prediction_sha256": "5b5a40f59ccb6e4c5267ba6220fbf35a74df04dee46cce560f1262d0dd76cadd",
+          "prompt": "bench, park bench, ,",
+          "latency_ms": [
+            407.5580319999972,
+            407.55372199998874,
+            406.60829199998716,
+            393.88810700006616,
+            409.7426360000327
+          ],
+          "median_latency_ms": 407.55372199998874
+        }
+      ],
+      "model_tensor_bytes": 2279724990,
+      "unet_tensor_bytes": 1431640968
+    }
+  },
+  "discrepancies": []
+}

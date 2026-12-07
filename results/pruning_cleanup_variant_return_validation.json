@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "percent": 0,
+      "new_path_returned_dict": true,
+      "actual_output_path_correct": true,
+      "sealed_resume_valid": true
+    },
+    {
+      "percent": 5,
+      "new_path_returned_dict": true,
+      "actual_output_path_correct": true,
+      "sealed_resume_valid": true
+    },
+    {
+      "percent": 10,
+      "new_path_returned_dict": true,
+      "actual_output_path_correct": true,
+      "sealed_resume_valid": true
+    },
+    {
+      "percent": 20,
+      "new_path_returned_dict": true,
+      "actual_output_path_correct": true,
+      "sealed_resume_valid": true
+    }
+  ],
+  "gpu_inference_rerun": false,
+  "method": "New-stage controller called with explicit fake subprocess copying real archived outputs; metadata fixtures are not execution evidence."
+}

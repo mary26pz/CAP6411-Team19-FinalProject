@@ -1,0 +1,89 @@
+{
+  "timestamp_utc": "2026-12-07T00:11:27.435787+00:00",
+  "command_argv": [
+    "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/.venv/bin/python",
+    "team19/scripts/evaluate_span.py",
+    "--device",
+    "mps",
+    "--limit",
+    "1",
+    "--output",
+    "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/team19/results/realsr_pilot10_validation"
+  ],
+  "cwd": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project",
+  "sys_executable": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/.venv/bin/python",
+  "python": "3.11.18 (main, Oct 25 2026, 19:41:29) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "machine": "arm64",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "macos": "15.6.1",
+  "device": "mps",
+  "mps_available": true,
+  "torch_version": "2.15.0",
+  "torch_file": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/.venv/lib/python3.11/site-packages/torch/__init__.py",
+  "numpy_version": "2.4.6",
+  "pillow_version": "13.0.0",
+  "packages": {
+    "setuptools": "84.2.1",
+    "pip": "26.3",
+    "networkx": "3.6.1",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "fsspec": "2026.9.0",
+    "Jinja2": "3.1.6",
+    "filelock": "4.2.7",
+    "typing_extensions": "4.16.0",
+    "MarkupSafe": "3.0.4",
+    "torch": "2.15.0"
+  },
+  "cpu_metric_threads": 1,
+  "architecture_commit": "c77a5917759f09e66fbc7124220c5afc5ee221e5",
+  "architecture_git_status": "",
+  "architecture_path": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/SPAN/basicsr/archs/span_arch.py",
+  "architecture_sha256": "9ff5a8d5b570877a5cdb09e0ca31c9313b2a07177fb63d91d1c02d05c3118cd1",
+  "architecture_adaptation": "Only registry import/decorator removed in memory; forward and repeated weight fusion unchanged.",
+  "checkpoint_path": "/Users/aishafathalla/Desktop/Fall26_classes/cv_systems/project/span_unzipped/spanx4_ch48.pth",
+  "checkpoint_sha256": "28fef8c6c845a0169afed9f9f566679990ef4c03fef9885298655fb5e4036402",
+  "checkpoint_file_bytes": 18029841,
+  "checkpoint_container": "params_ema",
+  "strict_load": true,
+  "configuration": {
+    "feature_channels": 48,
+    "upscale": 4,
+    "img_range": 255.0,
+    "rgb_mean": [
+      0.4488,
+      0.4371,
+      0.404
+    ],
+    "batch": 1,
+    "dtype": "float32"
+  },
+  "manifest_sha256": "88199a7370635a695e172d4771670e5238ba8bf0e0dda12f8e4f92ef9e5ee637",
+  "dataset_source_commit": "cdd3b7b04850fa9bb7faf8f2187edd279cc96507",
+  "evaluator_sha256": "e92cc3cc69be755b295a9d569039cb7b076c47dee20c4a340c8531091e2265e9",
+  "metrics_module_sha256": "87e449fe316b8aadd9e7250c01768cc3b9b40ee3c4109dc67845aa830a28688a",
+  "metric_protocol": "docs/evaluation_protocol.md; both methods measured from reloaded RGB uint8 PNGs",
+  "lpips": {
+    "available": false,
+    "value": null,
+    "reason": "Automatic approval review rejected proposed torchvision 0.29.2 alongside torch 2.15.0 as potentially incompatible; no packages installed."
+  },
+  "timing": {
+    "warmups_per_image": 5,
+    "measured_forwards_per_image": 30,
+    "synchronize_before_after_each_forward": true,
+    "scope": "FP32 batch-1 inference_mode forward including existing repeated fusion; excludes loading, preprocessing, transfer, metrics and PNG saving."
+  },
+  "footprint": {
+    "parameter_count": 2236728,
+    "parameter_bytes": 8946912,
+    "buffer_bytes": 0,
+    "unique_parameter_buffer_logical_bytes": 8946912,
+    "unique_parameter_tensors": 204,
+    "unique_buffer_tensors": 0,
+    "definition": "Unique registered parameter/buffer tensor objects, numel * element_size. Excludes activations, allocator overhead and unregistered attributes (mean and fusion aliases). Not peak GPU memory.",
+    "peak_gpu_memory_bytes": null
+  }
+}

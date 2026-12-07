@@ -1,0 +1,81 @@
+{
+  "ratio": 0.05,
+  "seed": 42,
+  "warmup": 2,
+  "repeats": 5,
+  "precision": "fp16",
+  "merge_lora": true,
+  "gpu": "Tesla T4",
+  "torch": "2.0.1+cu117",
+  "images": [
+    {
+      "filename": "Canon_001_LR4.png",
+      "index": 0,
+      "prompt": "wall, building, cigarette, pole, sign, smoke, street sign, tile wall, ,",
+      "input_tensor_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "latency_ms": [
+        370.3276040005221,
+        371.61603799995646,
+        375.5863659998795,
+        373.1996930000605,
+        375.944114000049
+      ],
+      "median_latency_ms": 373.1996930000605,
+      "peak_allocated_bytes": 4241089536,
+      "peak_reserved_bytes": 4882169856,
+      "allocated_bytes_per_forward": [
+        4241089536,
+        4241089536,
+        4241089536,
+        4241089536,
+        4241089536
+      ],
+      "reserved_bytes_per_forward": [
+        4882169856,
+        4882169856,
+        4882169856,
+        4882169856,
+        4882169856
+      ]
+    }
+  ],
+  "source_sha256": {
+    "updated_osediff.py": "a0c64a064d0c2bdc029567587947f2215b67785674f6c2253b1175d8e8768fe4",
+    "updated_test_osediff.py": "9e2053d07f581c3efb6544c04581c370f2bbe446bcceaa46ab0b596763a5bbf5",
+    "upstream_osediff.py": "5f7b607067381dd517614b8980e91c8a7d11b6d4133f82fe612de9694fff1073",
+    "upstream_test_osediff.py": "5fa36ba75eadc2922a13283912f1a4784dba5a32934c3d16f1eb179eb18aaabd",
+    "pruning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pruning/benchmark_runner.py": "583e6f80a942e68c62552118ebd41c0af230a728ab7382ccf5e2682022ac0747",
+    "pruning/feed_forward_pruning.py": "45868c69f8fe4e39752b4ebc12a9ec2f2d600d1864e8bf5ac7e4aa7f359e0836",
+    "pruning/benchmark.py": "cacb3cca3a9d92fa36f6588dbbfbc1035d11ab971e09ffb63045cfca3ddd7f61"
+  },
+  "timing_scope": "OSEDiff model forward only; seed reset before interval; CUDA synchronize before/after. Excludes RAM captioning, input preprocessing/transfers, loading, saving and metrics.",
+  "memory_scope": "CUDA process allocator peak during measured forward including resident models; not total hardware usage. Logical tensor bytes exclude the separate RAM caption model.",
+  "model_tensor_bytes": 2565027006,
+  "unet_tensor_bytes": 1716942984,
+  "model_parameter_count": 1282513195,
+  "unet_parameter_count": 858471492,
+  "ffn_widths": {
+    "down_blocks.0.attentions.0.transformer_blocks.0.ff": 1216,
+    "down_blocks.0.attentions.1.transformer_blocks.0.ff": 1216,
+    "down_blocks.1.attentions.0.transformer_blocks.0.ff": 2432,
+    "down_blocks.1.attentions.1.transformer_blocks.0.ff": 2432,
+    "down_blocks.2.attentions.0.transformer_blocks.0.ff": 4864,
+    "down_blocks.2.attentions.1.transformer_blocks.0.ff": 4864,
+    "up_blocks.1.attentions.0.transformer_blocks.0.ff": 4864,
+    "up_blocks.1.attentions.1.transformer_blocks.0.ff": 4864,
+    "up_blocks.1.attentions.2.transformer_blocks.0.ff": 4864,
+    "up_blocks.2.attentions.0.transformer_blocks.0.ff": 2432,
+    "up_blocks.2.attentions.1.transformer_blocks.0.ff": 2432,
+    "up_blocks.2.attentions.2.transformer_blocks.0.ff": 2432,
+    "up_blocks.3.attentions.0.transformer_blocks.0.ff": 1216,
+    "up_blocks.3.attentions.1.transformer_blocks.0.ff": 1216,
+    "up_blocks.3.attentions.2.transformer_blocks.0.ff": 1216,
+    "mid_block.attentions.0.transformer_blocks.0.ff": 4864
+  }
+}

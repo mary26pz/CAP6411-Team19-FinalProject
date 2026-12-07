@@ -1,0 +1,75 @@
+/content/osediff-venv/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/content/osediff-venv/lib/python3.10/site-packages/timm/models/hub.py:4: FutureWarning: Importing from timm.models.hub is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/content/osediff-venv/lib/python3.10/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/content/osediff-venv/lib/python3.10/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+===> MERGE LORA <===
+down_blocks.0.attentions.0.transformer_blocks.0.ff: removed 64 neurons
+down_blocks.0.attentions.1.transformer_blocks.0.ff: removed 64 neurons
+down_blocks.1.attentions.0.transformer_blocks.0.ff: removed 128 neurons
+down_blocks.1.attentions.1.transformer_blocks.0.ff: removed 128 neurons
+down_blocks.2.attentions.0.transformer_blocks.0.ff: removed 256 neurons
+down_blocks.2.attentions.1.transformer_blocks.0.ff: removed 256 neurons
+up_blocks.1.attentions.0.transformer_blocks.0.ff: removed 256 neurons
+up_blocks.1.attentions.1.transformer_blocks.0.ff: removed 256 neurons
+up_blocks.1.attentions.2.transformer_blocks.0.ff: removed 256 neurons
+up_blocks.2.attentions.0.transformer_blocks.0.ff: removed 128 neurons
+up_blocks.2.attentions.1.transformer_blocks.0.ff: removed 128 neurons
+up_blocks.2.attentions.2.transformer_blocks.0.ff: removed 128 neurons
+up_blocks.3.attentions.0.transformer_blocks.0.ff: removed 64 neurons
+up_blocks.3.attentions.1.transformer_blocks.0.ff: removed 64 neurons
+up_blocks.3.attentions.2.transformer_blocks.0.ff: removed 64 neurons
+mid_block.attentions.0.transformer_blocks.0.ff: removed 256 neurons
+Original parameters: 865,910,724
+Pruned parameters:   858,471,492
+Parameter reduction: 0.86%
+Total FFN neurons removed: 2496
+/encoder/layer/0/crossattention/self/query is tied
+/encoder/layer/0/crossattention/self/key is tied
+/encoder/layer/0/crossattention/self/value is tied
+/encoder/layer/0/crossattention/output/dense is tied
+/encoder/layer/0/crossattention/output/LayerNorm is tied
+/encoder/layer/0/intermediate/dense is tied
+/encoder/layer/0/output/dense is tied
+/encoder/layer/0/output/LayerNorm is tied
+/encoder/layer/1/crossattention/self/query is tied
+/encoder/layer/1/crossattention/self/key is tied
+/encoder/layer/1/crossattention/self/value is tied
+/encoder/layer/1/crossattention/output/dense is tied
+/encoder/layer/1/crossattention/output/LayerNorm is tied
+/encoder/layer/1/intermediate/dense is tied
+/encoder/layer/1/output/dense is tied
+/encoder/layer/1/output/LayerNorm is tied
+Loading default thretholds from .txt....
+--------------
+/content/OSEDiff/preset/models/ram_swin_large_14m.pth
+--------------
+load checkpoint from /content/OSEDiff/preset/models/ram_swin_large_14m.pth
+vit: swin_l
+load lora from /content/OSEDiff/preset/models/DAPE.pth
+There are 1 images.
+b'process /content/paired_input_6768afd2/data/test_LR/Canon_001_LR4.png, tag: wall, building, cigarette, pole, sign, smoke, street sign, tile wall, ,'
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled Latent]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled Latent]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled Latent]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled Latent]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled Latent]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled Latent]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
+[Tiled Latent]: the input size is tiny and unnecessary to tile.
+[Tiled VAE]: the input size is tiny and unnecessary to tile.
